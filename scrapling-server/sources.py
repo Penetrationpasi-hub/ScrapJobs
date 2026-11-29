@@ -127,7 +127,7 @@ def registry() -> dict[str, Source]:
             re.compile(source.company_pattern)
         if source.company_capture:
             re.compile(source.company_capture)
-        if source.adapter not in {"html", "workday", "myjobboard", "easyhr", "hahn", "benz_sections", "eisenmann_sections", "judo_filter", "harro_next", "bite", "carsonal", "murr", "dvinci", "rems_list", "personio", "sitemap", "datafeed", "persona_sitemap", "persy_exchange", "waiblingen_page", "phenom_widgets", "lidl_sitemap", "kaufland_sitemap", "trabajo_search", "penny_search", "rewe_search", "aldi_map", "dm_sitemap", "toom_search"}:
+        if source.adapter not in {"html", "workday", "myjobboard", "easyhr", "hahn", "benz_sections", "eisenmann_sections", "judo_filter", "harro_next", "bite", "carsonal", "murr", "dvinci", "rems_list", "personio", "sitemap", "datafeed", "persona_sitemap", "persy_exchange", "waiblingen_page", "phenom_widgets", "lidl_sitemap", "kaufland_sitemap", "trabajo_search", "penny_search", "rewe_search", "aldi_map", "dm_sitemap", "toom_search", "swr_categories"}:
             raise ValueError("Unknown employer adapter")
         if source.api:
             api = urlparse(source.api)
@@ -158,6 +158,9 @@ def registry() -> dict[str, Source]:
         if source.adapter == "murr" and (source.key != "murrelektronik"
                 or source.search != "https://www.murrelektronik.com/de/landingpages/karriere/stellenangebote/"):
             raise ValueError("Murrelektronik reader is bound to its public job list")
+        if source.adapter == "swr_categories" and (source.key != "swr" or source.hosts != ("www.swr.de",)
+                or source.search != "https://www.swr.de/unternehmen/karriere/stellenangebote-110.html" or source.api):
+            raise ValueError("SWR reader is bound to the public job pages of www.swr.de")
         if source.adapter == "persona_sitemap" and (source.key != "persona" or source.hosts != ("www.persona.de",)
                 or source.search != "https://www.persona.de/jobs" or source.api != "https://www.persona.de/sitemap-de.xml"):
             raise ValueError("persona reader is bound to the public job sitemap of www.persona.de")

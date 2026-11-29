@@ -344,6 +344,9 @@ def adapter_jobs(source, req, get, report):
     elif source.adapter == "waiblingen_page":
         from waiblingen_adapter import waiblingen
         yield from waiblingen(source, req, get, report)
+    elif source.adapter == "swr_categories":
+        from swr_adapter import swr
+        yield from swr(source, req, get, report)
     elif source.adapter == "aldi_map":
         from aldi_adapter import aldi
         yield from aldi(source, req, get, report)

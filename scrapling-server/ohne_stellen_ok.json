@@ -1,10 +1,9 @@
 {
   "mercedes_benz": "kein Adapter für das Portal (unsupported)",
   "sana_karl_olga": "kein Adapter für das Portal (unsupported)",
-  "swr": "kein Adapter für das Portal (unsupported)",
   "kuebler": "kein Adapter für das Portal (unsupported)",
   "bosch": "Host jobs.bosch.com nicht freigegeben (unsafe_target)",
-  "scutum": "Host nicht freigegeben (unsafe_target)",
+  "scutum": "www.scutum-sicherheit.de leitet auf www.scutum-group.com/de/rekrutierung weiter; dort nur Initiativbewerbung, keine Stellenanzeigen (Stand 2026-11-29)",
   "stadtwerke_schorndorf": "robots.txt sperrt die Karriereseite (robots_denied)",
   "swoboda": "alle Stellen außerhalb des Umkreises (Wiggensbach, Allgäu)",
   "aldi_sued": "karriere.aldi-sued.de antwortet GitHub-Runnern mit HTTP 403 (robots_unavailable, seit 23.11.2026); von anderen Netzen erreichbar"
