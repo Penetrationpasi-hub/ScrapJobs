@@ -21,7 +21,7 @@ def block(slug, title, body, link="Bewirb Dich jetzt!"):
 LONG = " Umfang: Vollzeit Start ab: sofort Entgeltgruppe: E 9 TVöD Wir bieten vielfältige Fort- und Weiterbildungsangebote und mehr. " * 2
 PAGE = ("<html><head><style>.a{color:red}</style><script>var x = '<a href=\"" + BASE + "evil\">Bewirb</a>';</script></head><body>"
         + block("bewerbung-abwassermeister", "Abwassermeister (m/w/d)", "im Eigenbetrieb Stadtentwässerung." + LONG)
-        + block("bewerbung-elektriker", "Elektriker (m/w/d)", "Bewirb Dich bitte bis zum 27.11.2026." + LONG, link="Bewerben Sie sich jetzt!")
+        + block("bewerbung-elektriker", "Elektriker (m/w/d)", "Bewirb Dich bitte bis zum 27.11.2099." + LONG, link="Bewerben Sie sich jetzt!")
         + block("bewerbung-alt", "Hausmeister (m/w/d)", "Bewirb Dich bitte bis zum 01.01.2020." + LONG)
         + block("impressum-stadt-waiblingen", "Servicelinks", "Datenschutz Impressum", link="Impressum")
         + '<div class="con-kit-molecule-textBlock"><div data-atom="header"><h2>Menü</h2></div>'
@@ -50,7 +50,7 @@ def state_page(*molecules, extra=""):
 
 
 STATE = state_page(
-    state_molecule("bewerbung-abwassermeister", "Abwassermeister (m/w/d)", "im Eigenbetrieb Stadtentwässerung. Bewirb Dich bitte bis zum 27.11.2026."),
+    state_molecule("bewerbung-abwassermeister", "Abwassermeister (m/w/d)", "im Eigenbetrieb Stadtentwässerung. Bewirb Dich bitte bis zum 27.11.2099."),
     state_molecule("bewerbung-alt", "Hausmeister (m/w/d)", "Bewirb Dich bitte bis zum 01.01.2020."),
     state_molecule("alle-stellen", "Lust auf eine Aufgabe?", "Unsere Einsatzmöglichkeiten bei der Stadt Waiblingen und mehr.", umfang="Adresse:"),
     state_molecule("offene-stellen", "Offene Stellen", "Stellenliste", umfang="Umfang:"))
@@ -84,7 +84,7 @@ class WaiblingenTest(unittest.TestCase):
         rows = list(postings(PAGE))
         self.assertEqual([r[0].rsplit("/", 1)[1] for r in rows],
                          ["bewerbung-abwassermeister", "bewerbung-elektriker", "bewerbung-alt"])
-        self.assertEqual(rows[1][3], "2026-11-27T23:59:59+01:00")
+        self.assertEqual(rows[1][3], "2099-11-27T23:59:59+01:00")
 
     def test_jobs_with_fixed_employer_and_place_and_expired_ones_dropped(self):
         result = run()
@@ -106,7 +106,7 @@ class WaiblingenTest(unittest.TestCase):
         self.assertIn("Umfang: 100 %", rows[0][2])
         self.assertIn("Was Dich erwartet", rows[0][2])
         self.assertNotIn("07151", rows[0][2])  # Ansprechpartner-Telefon nicht übernehmen
-        self.assertEqual(rows[0][3], "2026-11-27T23:59:59+01:00")
+        self.assertEqual(rows[0][3], "2099-11-27T23:59:59+01:00")
         result = run(page=STATE)
         self.assertEqual([j["title"] for j in result["jobs"]], ["Abwassermeister (m/w/d)"])  # Hausmeister abgelaufen
 
