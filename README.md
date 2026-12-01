@@ -58,8 +58,10 @@ Standardmäßig **ausgeschlossen**: Indeed, StepStone, bluum BW, jobsucheBW und 
 (`/stellenangebote-<begriff>/<ort>`, weitere Seiten über `?page=N`). Ohne Suchbegriff liest der Katalog
 die Ortsliste `/stellenangebote/<Ort>` je `catalog_locations` (Waiblingen, Schorndorf, Backnang,
 Winnenden, Fellbach, Schwaikheim, Murrhardt, Welzheim), nicht die bundesweite Liste. Der Adapter liest
-den Ort je Treffer und ruft nur Anzeigen im Umkreis einzeln ab; der Umkreis wird nochmals an der
-verifizierten JobPosting-Adresse geprüft. Arbeitgeber ist der echte Inserent, nicht Trabajo. Wie
+den Ort je Treffer (`span.serp-meta-location`) und ruft nur Anzeigen im Umkreis einzeln ab; der Umkreis
+wird nochmals an der verifizierten JobPosting-Adresse geprüft. Anzeigen ohne erkennbaren Ort (bundesweit
+nur „DE“) werden nicht übernommen; Trabajos lange Regionsliste wird auf den Ort gekürzt
+(„Waiblingen Rems-Murr-Kreis DE“). Arbeitgeber ist der echte Inserent, nicht Trabajo. Wie
 jobsucheBW nur mit ausdrücklicher Freigabe (`SCRAPJOBS_SOURCES=trabajo` bzw.
 `SCRAPLING_APPROVED_SOURCES`), nie über die Gruppe `employers`.
 Im Katalog gelten je Ort die konfigurierten Katalogbudgets (standardmäßig bis zu

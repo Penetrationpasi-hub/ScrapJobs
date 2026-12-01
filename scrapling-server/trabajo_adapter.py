@@ -10,8 +10,10 @@ nearby jobs from it would require downloading and probing an arbitrary number of
 
 The result page is only used to discover and rank links. Detail pages are still
 passed through the common verified JobPosting extraction. The teaser location
-avoids detail requests outside the requested radius; the location on the
-verified detail page is checked once more before yielding the job.
+(``span.serp-meta-location`` since the 2026 layout) avoids detail requests
+outside the requested radius; the location on the verified detail page is
+checked once more before yielding the job, and with a requested place an ad
+whose location cannot be resolved is dropped.
 """
 import re
 import unicodedata
@@ -88,12 +90,32 @@ def _next_page(html, final, source):
     return min(candidates)[1] if candidates else None
 
 
+def _near(origin, radius):
+    """Teaser veto: False only for a listed place that is known and outside the radius."""
+    def near(place):
+        distance = geo.distance_km_loose(origin, place)
+        return None if distance is None else distance <= radius
+    return near
+
+
 def _in_radius(job, origin, radius):
-    """Return False only for a known, verified location outside the radius."""
+    """Verified location inside the radius? Without a requested place every job counts; with one, a
+    location that cannot be resolved (nationwide "DE" ads, remote postings) does not."""
     if origin is None:
         return True
-    distance = geo.distance_km(origin, job.get("location", ""))
-    return distance is None or distance <= radius
+    distance = geo.distance_km_loose(origin, job.get("location", ""))
+    return distance is not None and distance <= radius
+
+
+def _tidy_location(location):
+    """Trabajo's addressRegion lists every administrative level ("Rems-Murr-Kreis; Region Stuttgart,
+    Württemberg; Regierungsbezirk Stuttgart; Württemberg"). Keep the part before the first ";" and the
+    country: "Waiblingen Rems-Murr-Kreis DE"."""
+    if ";" not in (location or ""):
+        return location
+    head, tail = location.split(";", 1)
+    country = re.search(r"\s([A-Z]{2})$", tail.strip())
+    return f"{head.strip()} {country.group(1)}" if country else head.strip()
 
 
 def trabajo(source, req, get, report):
@@ -101,7 +123,7 @@ def trabajo(source, req, get, report):
     location = getattr(req, "location", "")
     origin = geo.center(location) if location else None
     radius = getattr(req, "radius_km", 25)
-    near = (lambda place: geo.in_range(origin, place, radius)) if origin else None
+    near = _near(origin, radius) if origin else None
     # Internal catalog requests supply larger budgets; the public Search model
     # does not accept these fields and retains the source's live defaults.
     limit = getattr(req, "max_details", source.max_details)
@@ -142,6 +164,7 @@ def trabajo(source, req, get, report):
             if why and "sample" not in report:
                 report["sample"] = raw + " " + "; ".join(why)
             continue
+        job["location"] = _tidy_location(job.get("location", ""))
         if not _in_radius(job, origin, radius):
             report["filtered"] += 1
             continue

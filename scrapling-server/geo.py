@@ -138,6 +138,18 @@ def distance_km(origin, place_text):
     return best
 
 
+def distance_km_loose(origin, place_text):
+    """Wie distance_km, mit Rückfall auf einzelne Wörter („Winnenden BW DE“, Trabajos
+    „Waiblingen Rems-Murr-Kreis; Region Stuttgart, …“); None, wenn kein Ort erkennbar ist."""
+    distance = distance_km(origin, place_text)
+    if distance is not None:
+        return distance
+    found = [distance_km(origin, word) for word in re.findall(r"[A-ZÄÖÜ][\wäöüß.-]{2,}", place_text or "")
+             if norm(word) not in REGION_WORDS]
+    found = [value for value in found if value is not None]
+    return min(found) if found else None
+
+
 def in_range(origin, place_text, radius_km):
     """True/False when the listed place can be resolved, None when unknown or multi-site ("…+")."""
     text = (place_text or "").strip()

@@ -11,6 +11,7 @@ from types import SimpleNamespace
 from unittest import mock
 
 import crawler
+from extraction import discovery
 from safe_http import FetchError
 from sources import AGGREGATOR_SOURCES, approved_sources, registry
 from trabajo_adapter import search_url, slug, trabajo
@@ -36,15 +37,19 @@ def ad_url(name):
 
 
 def teaser(name):
+    """Teaser in the 2026 layout (serp-card-compact): employer link and place in .serp-meta-line."""
     _, title, company, place, _ = ADS[name]
-    return (f'<li class="nf-job list-group-item mb-3 job-item" data-url="{ad_url(name)}" title="{title}">'
-            f'<h3 class="mb-0 h2"><a href="{ad_url(name)}" title="{title}">{title}</a></h3>'
-            '<div class="nf-job-list-desc mt-4"><div class="nf-job-list-info d-flex flex-wrap mb-2">'
-            f'<span><i class="lnr lnr-map-marker mr-2"></i>{place}</span>'
-            f'<span><i class="lnr lnr-briefcase mr-2"></i>{company}</span>'
-            '<span><i class="lnr lnr-clock mr-2"></i>Vollzeit</span></div>'
-            '<p class="mb-0">Du erfüllst Kundenwünsche und behältst als Verkaufstalent den Überblick.</p>'
-            "</div></li>")
+    city = place.split(",")[0]
+    return (f'<li class="nf-job list-group-item job-item serp-card-compact" data-url="{ad_url(name)}" '
+            f'title="{title} in {city}"><div class="serp-row-1"><div class="flex-grow-1">'
+            f'<h3 class="serp-row-title"><a href="{ad_url(name)}">{title}</a></h3>'
+            '<div class="serp-card-meta-row"><span class="serp-meta-line">'
+            f'<a href="{BASE}/company/{slug(company)}" class="to-company-link">{company}</a>'
+            f'<span class="serp-meta-sep">, </span><span class="serp-meta-location">{city}</span>'
+            '</span></div></div></div><div class="to-badges"><span class="to-badge">Vollzeit</span></div>'
+            '<div class="serp-row-4"><p class="serp-excerpt">Du erfüllst Kundenwünsche und behältst als '
+            f'Verkaufstalent den Überblick.</p><a href="{ad_url(name)}" class="quick-apply-btn" rel="nofollow">'
+            "Schnellbewerbung →</a></div></li>")
 
 
 def results(*names, page=1, last=2):
@@ -194,6 +199,33 @@ class TrabajoCrawl(unittest.TestCase):
         with mock.patch.dict(DETAILS, {ad_url("waiblingen"): posting("waiblingen", jobLocation={
                 "@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Hamburg",
                                               "postalCode": "20095", "addressCountry": "DE"}})}):
+            result = run()
+        self.assertEqual([job["company"] for job in result["jobs"]], ["Takko Holding"])
+        self.assertEqual(result["sources"][0]["filtered"], 1)
+
+    def test_teaser_place_in_the_current_layout_keeps_far_ads_out(self):
+        # The place sits in span.serp-meta-location; Hamburg is known from the teaser and never fetched.
+        places = []
+        discovery(results("waiblingen", "hamburg"), SEARCH, registry()["trabajo"], "",
+                  lambda place: places.append(place))
+        self.assertEqual(places, ["Waiblingen", "Hamburg"])
+        run()
+        self.assertNotIn(ad_url("hamburg"), Fake.fetched)
+
+    def test_trabajo_region_list_is_resolved_and_shortened(self):
+        # Live detail pages list every administrative level in addressRegion.
+        region = "Rems-Murr-Kreis; Region Stuttgart, Württemberg; Regierungsbezirk Stuttgart; Württemberg"
+        with mock.patch.dict(DETAILS, {ad_url("waiblingen"): posting("waiblingen", jobLocation={
+                "@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Waiblingen",
+                                              "addressRegion": region, "addressCountry": "DE"}})}):
+            result = run()
+        self.assertEqual([job["location"] for job in result["jobs"]],
+                         ["Waiblingen Rems-Murr-Kreis DE", "70734 Fellbach Baden-Württemberg DE"])
+
+    def test_ad_without_a_resolvable_place_is_dropped_in_a_place_search(self):
+        # Nationwide or remote postings only name the country; they are not in the radius.
+        with mock.patch.dict(DETAILS, {ad_url("waiblingen"): posting("waiblingen", jobLocation={
+                "@type": "Place", "address": {"@type": "PostalAddress", "addressCountry": "DE"}})}):
             result = run()
         self.assertEqual([job["company"] for job in result["jobs"]], ["Takko Holding"])
         self.assertEqual(result["sources"][0]["filtered"], 1)

@@ -216,13 +216,7 @@ def overview(catalog):
 
 def area_distance(origin, place):
     """Entfernung (km) zum nächsten erkennbaren Ort; Fallback auf einzelne Wörter („Winnenden BW DE“), None wenn unbekannt."""
-    distance = geo.distance_km(origin, place)
-    if distance is not None:
-        return distance
-    found = [geo.distance_km(origin, word) for word in re.findall(r"[A-ZÄÖÜ][\wäöüß.-]{2,}", place or "")
-             if geo.norm(word) not in geo.REGION_WORDS]
-    found = [value for value in found if value is not None]
-    return min(found) if found else None
+    return geo.distance_km_loose(origin, place)
 
 
 def in_area(row, origin=None):
