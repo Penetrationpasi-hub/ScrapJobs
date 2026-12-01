@@ -1213,3 +1213,75 @@ lauf,datum,quelle,label,adapter,status,stellen_lauf,neu,im_katalog,detail
 2026-11-30T23:44:27+00:00,2026-11-30,iits,iits-consulting,personio,done,7,0,7,
 2026-11-30T23:44:27+00:00,2026-11-30,zvw,Zeitungsverlag Waiblingen,html,done,1,0,2,
 2026-11-30T23:44:27+00:00,2026-11-30,rems_murr_jobs,Rems-Murr-JOBS,html,done,138,28,167,teilweise: rems_murr_jobs timeout nach 138 Stellen
+2026-12-01T15:44:25+00:00,2026-12-01,festo,Festo,html,done,13,0,14,
+2026-12-01T15:44:25+00:00,2026-12-01,bosch,Bosch,html,unsafe_target,0,0,0,Host nicht freigegeben: jobs.bosch.com
+2026-12-01T15:44:25+00:00,2026-12-01,aldi_sued,ALDI SÜD,aldi_map,robots_unavailable,0,0,0,HTTP 403 von karriere.aldi-sued.de (auch nach 2 Wiederholungen)
+2026-12-01T15:44:25+00:00,2026-12-01,dm,dm-drogerie markt,dm_sitemap,done,257,0,260,
+2026-12-01T15:44:25+00:00,2026-12-01,toom,toom Baumarkt,toom_search,done,26,0,26,
+2026-12-01T15:44:25+00:00,2026-12-01,rewe,REWE,rewe_search,done,218,11,221,
+2026-12-01T15:44:25+00:00,2026-12-01,penny,PENNY,penny_search,done,115,0,152,
+2026-12-01T15:44:25+00:00,2026-12-01,mercedes_benz,Mercedes-Benz,html,unsupported,0,0,0,"keine Anzeigenlinks auf https://jobs.mercedes-benz.com/ (3099 Zeichen, 0 Links, Titel «»)"
+2026-12-01T15:44:25+00:00,2026-12-01,stihl,STIHL,sitemap,done,119,0,119,5 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,mahle,MAHLE / MAHLE Aftermarket,html,done,32,5,39,
+2026-12-01T15:44:25+00:00,2026-12-01,diakonie_stetten,Diakonie Stetten,sitemap,done,59,0,60,
+2026-12-01T15:44:25+00:00,2026-12-01,robert_bosch_krankenhaus,Robert Bosch Krankenhaus,html,done,9,0,9,
+2026-12-01T15:44:25+00:00,2026-12-01,kaercher,Kärcher,html,done,75,1,80,
+2026-12-01T15:44:25+00:00,2026-12-01,rems_murr_kliniken,Rems-Murr-Kliniken · Winnenden / Schorndorf,html,done,10,0,10,
+2026-12-01T15:44:25+00:00,2026-12-01,landratsamt_rmk,Landratsamt Rems-Murr-Kreis,html,done,22,2,22,
+2026-12-01T15:44:25+00:00,2026-12-01,paulinenpflege,Paulinenpflege Winnenden,html,done,11,0,11,
+2026-12-01T15:44:25+00:00,2026-12-01,ksk_waiblingen,Kreissparkasse Waiblingen,html,done,5,1,9,
+2026-12-01T15:44:25+00:00,2026-12-01,stadt_waiblingen,Stadt Waiblingen,waiblingen_page,done,14,0,14,
+2026-12-01T15:44:25+00:00,2026-12-01,tesat,TESAT-Spacecom,workday,done,32,0,32,
+2026-12-01T15:44:25+00:00,2026-12-01,airbus,"Airbus (Stuttgart, Laupheim, Backnang)",workday,done,5,0,5,7 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,zfp_winnenden,Klinikum Schloß Winnenden,bite,done,10,1,11,
+2026-12-01T15:44:25+00:00,2026-12-01,volksbank_stuttgart,Volksbank Stuttgart,html,done,8,0,8,
+2026-12-01T15:44:25+00:00,2026-12-01,klinikum_stuttgart,Klinikum Stuttgart · Bad Cannstatt,sitemap,done,67,3,67,
+2026-12-01T15:44:25+00:00,2026-12-01,stadt_schorndorf,Stadt Schorndorf,html,done,5,0,5,
+2026-12-01T15:44:25+00:00,2026-12-01,frech,Oskar Frech / Frech-Gruppe,html,done,2,0,2,
+2026-12-01T15:44:25+00:00,2026-12-01,peter_hahn,Peter Hahn,sitemap,done,1,0,1,
+2026-12-01T15:44:25+00:00,2026-12-01,syntegon,Syntegon,sitemap,done,5,0,5,9 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,catalent,Catalent,phenom_widgets,done,8,0,8,
+2026-12-01T15:44:25+00:00,2026-12-01,sana_karl_olga,Sana · Karl-Olga-Krankenhaus,html,unsupported,0,0,0,"keine Anzeigenlinks auf https://jobs.sana.de/de/sites/CX_4025/jobs?lastSelectedFacet=ORGANIZATIONS&selectedOrganizationsFacet=300000012347373 (13309 Zeichen, 0 Links, Titel «Sana»)"
+2026-12-01T15:44:25+00:00,2026-12-01,loeffelhardt,Emil Löffelhardt,datafeed,done,10,0,12,10 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,rems,REMS,rems_list,done,3,0,3,1 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,stoba,stoba Backnang,html,done,5,0,5,
+2026-12-01T15:44:25+00:00,2026-12-01,deutsche_post,Deutsche Post / DHL,phenom_widgets,done,59,1,59,
+2026-12-01T15:44:25+00:00,2026-12-01,db_audiotechnik,d&b audiotechnik,workday,done,7,0,7,1 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,swr,SWR Stuttgart,html,unsupported,0,0,0,"keine Anzeigenlinks auf https://www.swr.de/unternehmen/karriere/stellenangebote-110.html (125234 Zeichen, 103 Links, Titel «Jobs SWR | Stellenangebote»)"
+2026-12-01T15:44:25+00:00,2026-12-01,tti,TTI / AEG / Milwaukee,workday,done,21,0,21,82 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,burger_schloz,Burger Schloz Automobile,carsonal,done,9,0,9,
+2026-12-01T15:44:25+00:00,2026-12-01,kloepfer,Klöpfer,html,done,4,0,4,
+2026-12-01T15:44:25+00:00,2026-12-01,judo,JUDO Wasseraufbereitung,judo_filter,done,40,0,40,
+2026-12-01T15:44:25+00:00,2026-12-01,riva,RIVA-Gruppe / Mpire,personio,done,18,0,18,
+2026-12-01T15:44:25+00:00,2026-12-01,wirmachendruck,WIRmachenDRUCK,dvinci,done,11,0,12,1 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,eisenmann,Eisenmann Services / Personal-Service,eisenmann_sections,done,3,0,3,
+2026-12-01T15:44:25+00:00,2026-12-01,baeckerei_maurer,Bäckerei Maurer,html,done,15,0,15,
+2026-12-01T15:44:25+00:00,2026-12-01,elanders,Elanders Waiblingen,html,done,10,0,10,
+2026-12-01T15:44:25+00:00,2026-12-01,scutum,Scutum Sicherheit,html,unsafe_target,0,0,0,Host nicht freigegeben: www.scutum-group.com
+2026-12-01T15:44:25+00:00,2026-12-01,brunold,Brunold Automobile,html,done,1,0,1,
+2026-12-01T15:44:25+00:00,2026-12-01,kuebler,KÜBLER Workwear,html,unsupported,0,0,0,"keine Anzeigenlinks auf https://kuebler.karriere.vision/jobs (1683 Zeichen, 0 Links, Titel «Online-Bewerbermanagement»)"
+2026-12-01T15:44:25+00:00,2026-12-01,swoboda,Swoboda,html,done,0,0,0,14 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,mulfinger,Autohaus Walter Mulfinger,html,done,4,1,4,1 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,foehl,Adolf Föhl,html,done,7,0,7,
+2026-12-01T15:44:25+00:00,2026-12-01,stadtwerke_waiblingen,Stadtwerke Waiblingen,myjobboard,done,9,0,9,
+2026-12-01T15:44:25+00:00,2026-12-01,fessmann,FESSMANN,html,done,2,0,2,
+2026-12-01T15:44:25+00:00,2026-12-01,soehnle,Soehnle Industrial Solutions,html,done,14,0,14,
+2026-12-01T15:44:25+00:00,2026-12-01,benz_sport,Gotthilf Benz Turngeräte,benz_sections,done,6,0,6,
+2026-12-01T15:44:25+00:00,2026-12-01,riani,RIANI,html,done,5,0,5,2 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,dusyma,Dusyma,easyhr,done,8,0,8,
+2026-12-01T15:44:25+00:00,2026-12-01,stadtwerke_schorndorf,Stadtwerke Schorndorf,html,robots_denied,0,0,0,
+2026-12-01T15:44:25+00:00,2026-12-01,awrm,Abfallwirtschaft Rems-Murr,html,done,2,0,2,
+2026-12-01T15:44:25+00:00,2026-12-01,murrelektronik,Murrelektronik,murr,done,28,0,28,2 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,pfisterer,PFISTERER,html,done,20,0,20,7 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,hahn_automobile,Hahn Automobile,hahn,done,9,1,9,
+2026-12-01T15:44:25+00:00,2026-12-01,klingele,Klingele Paper & Packaging,html,done,6,0,6,30 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,harro_hoefliger,Harro Höfliger,harro_next,done,10,4,14,
+2026-12-01T15:44:25+00:00,2026-12-01,socco,SOCCO,html,done,17,0,17,8 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,persona,persona service,persona_sitemap,done,210,4,235,620 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,lidl,Lidl,lidl_sitemap,done,1163,8,1183,417 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,kaufland,Kaufland,kaufland_sitemap,done,313,0,315,304 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,gpm,GPM Personalservice,persy_exchange,done,165,0,165,12 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,liebert,Liebert GmbH,persy_exchange,done,64,0,68,7 außerhalb 50 km um Waiblingen
+2026-12-01T15:44:25+00:00,2026-12-01,iits,iits-consulting,personio,done,7,0,7,
+2026-12-01T15:44:25+00:00,2026-12-01,zvw,Zeitungsverlag Waiblingen,html,no_verified_jobs,0,0,2,"verworfen, z. B. https://rems-murr-jobs.de/job/mitarbeiter-mwd-zur-verteilung-der-tageszeitungen-endersbach-1195764 (ld+json 3, JobPosting 1, 241555 Zeichen, Titel «Mitarbeiter (m/w/d) zur Verteilung "
+2026-12-01T15:44:25+00:00,2026-12-01,rems_murr_jobs,Rems-Murr-JOBS,html,done,137,8,146,teilweise: rems_murr_jobs timeout nach 137 Stellen
