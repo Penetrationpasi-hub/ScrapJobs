@@ -78,3 +78,11 @@ PLZ→Ort (`geo.py`), `murr_adapter.py`, `personio_adapter.py` (Quellenname als 
 `employers.json`: persona, gpm, liebert, iits neu; stadt_waiblingen, catalent, deutsche_post, rems_murr_jobs, jobsuche_bw aktualisiert.
 Bewusst NICHT übernommen: Schritt2-Stand von `zvw` und `db_audiotechnik` (Sammler liest ZVW über rems-murr-jobs.de, d&b über Workday).
 Tests: 328 grün.
+
+## SWR-Adapter (`swr_rss`)
+Neue Datei `swr_adapter.py` (liest die öffentlichen RSS-Feeds `www.swr.de/~rss/…` der Karriereseiten und prüft jede
+Anzeige auf der Einzelseite: persis-ID, Überschrift, Topline, Ort aus ECKDATEN, Beschreibung ohne Kontaktdaten) mit
+`test_swr.py`. `employer_adapters.adapter_jobs` ruft `swr_rss` auf; `sources.py` bindet ihn an Schlüssel `swr`, Host
+`www.swr.de` und `api = https://www.swr.de/~rss/unternehmen/karriere/stellenangebote-110.xml`.
+`employers.json`: `swr` → `"adapter":"swr_rss"`, `api` wie oben, `"company_pattern":"^S(?:ü|ue)dwestrundfunk$"`.
+Im Live-Dienst nur nach eigener Freigabe von `swr`. Tests: 417 grün.

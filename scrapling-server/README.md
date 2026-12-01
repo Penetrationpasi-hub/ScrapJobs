@@ -131,6 +131,20 @@ robots-Sperren bleiben Abbruch. Mit Offline-Tests auf synthetischen Seiten
 geprüft, nicht in einem Render-Lauf. Freigabe: `murrelektronik` in
 `SCRAPLING_APPROVED_SOURCES` (oder Gruppe `employers`).
 
+**SWR (`swr`, Adapter `swr_rss`):** Die Stellenliste `www.swr.de/unternehmen/karriere/stellenangebote-110.html`
+zeigt nur Kategorie-Kacheln, die Anzeigen stehen nicht im HTML (bisher `unsupported`). Jede Seite von
+www.swr.de hat aber einen öffentlichen RSS-Feed unter `/~rss/<pfad>.xml`. Gelesen werden der Feed der Listenseite
+und der Praktika-Übersicht, daraus höchstens zehn Feeds der Kategorieseiten (`stellenangebote-<bereich>-100.html`),
+daraus die Einzelanzeigen `stellenausschreibung-<titel>-100.html` (neueste zuerst, Suchwort im Titel vorn).
+Fremde Links (SWR Media Services, LinkedIn, Infoseiten) werden nicht abgerufen. Die Anzeige hat kein JobPosting;
+Belege sind die persis-Anzeigen-ID (`swr:id` = `persisJobAdvertisement:<nr>`), genau eine Überschrift
+`h1.headline` und die Topline „Der Südwestrundfunk sucht Sie als“. Ort aus der Zeile „Standort“ der
+ECKDATEN-Tabelle, Datum aus `datePublished`. Die Beschreibung endet vor den ECKDATEN, Kontaktnamen und
+E-Mail-Adressen gelangen nicht in den Katalog. `robots.txt` sperrt für `*` nur `/api/`, `/cms/`, `/reactions/`,
+`/search/suggest/` und pjax-Varianten. Struktur an Originalseiten geprüft (Feeds, eine Einzelanzeige, abgerufen
+außerhalb des Workers am 2026-12-01); ein Live-Lauf aus Render/GitHub steht aus. Viele Anzeigen liegen außerhalb
+des Suchgebiets (Baden-Baden, Karlsruhe, Mainz …), deshalb bleibt `swr` vorerst in `ohne_stellen_ok.json`.
+
 Die App bietet einen Arbeitgeberfilter, einen Auswahlzähler und „Auswahl leeren“.
 **Maximal vier Quellen je explizitem Lauf** bleiben auch serverseitig erzwungen.
 Maximal 30 Anzeigen, 40 Dokumentabrufe, 240 Sekunden sowie die bisherigen

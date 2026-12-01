@@ -350,6 +350,9 @@ def adapter_jobs(source, req, get, report):
     elif source.adapter == "dm_sitemap":
         from dm_adapter import dm
         yield from dm(source, req, get, report)
+    elif source.adapter == "swr_rss":
+        from swr_adapter import swr
+        yield from swr(source, req, get, report)
     elif source.adapter == "toom_search":
         from toom_adapter import toom
         yield from toom(source, req, get, report)

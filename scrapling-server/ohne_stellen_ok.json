@@ -1,7 +1,7 @@
 {
   "mercedes_benz": "kein Adapter für das Portal (unsupported)",
   "sana_karl_olga": "kein Adapter für das Portal (unsupported)",
-  "swr": "kein Adapter für das Portal (unsupported)",
+  "swr": "Adapter swr_rss; Anzeigen oft außerhalb 50 km (Baden-Baden, Karlsruhe, Mainz …), Stuttgart nicht immer offen",
   "kuebler": "kein Adapter für das Portal (unsupported)",
   "bosch": "Host jobs.bosch.com nicht freigegeben (unsafe_target)",
   "scutum": "Host nicht freigegeben (unsafe_target)",
