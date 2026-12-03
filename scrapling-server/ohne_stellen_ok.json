@@ -7,5 +7,6 @@
   "scutum": "Host nicht freigegeben (unsafe_target)",
   "stadtwerke_schorndorf": "robots.txt sperrt die Karriereseite (robots_denied)",
   "swoboda": "alle Stellen außerhalb des Umkreises (Wiggensbach, Allgäu)",
-  "aldi_sued": "karriere.aldi-sued.de antwortet GitHub-Runnern mit HTTP 403 (robots_unavailable, seit 23.11.2026); von anderen Netzen erreichbar"
+  "aldi_sued": "karriere.aldi-sued.de antwortet GitHub-Runnern mit HTTP 403 (robots_unavailable, seit 23.11.2026); von anderen Netzen erreichbar",
+  "zvw": "Suche „Zeitungsverlag“ auf Rems-Murr-JOBS wird von Zusteller-Anzeigen anderer Arbeitgeber vermutlich verdrängt (seit 01.12.2026); die ZVW-Anzeigen kommen über die vollständig gelesene Quelle rems_murr_jobs in den Katalog"
 }
