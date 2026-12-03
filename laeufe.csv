@@ -1357,3 +1357,75 @@ lauf,datum,quelle,label,adapter,status,stellen_lauf,neu,im_katalog,detail
 2026-12-02T02:21:05+00:00,2026-12-02,iits,iits-consulting,personio,done,7,0,7,
 2026-12-02T02:21:05+00:00,2026-12-02,zvw,Zeitungsverlag Waiblingen,html,no_verified_jobs,0,0,2,"verworfen, z. B. https://rems-murr-jobs.de/job/mitarbeiter-mwd-zur-verteilung-der-tageszeitungen-endersbach-1195764 (ld+json 3, JobPosting 1, 241555 Zeichen, Titel «Mitarbeiter (m/w/d) zur Verteilung "
 2026-12-02T02:21:05+00:00,2026-12-02,rems_murr_jobs,Rems-Murr-JOBS,html,done,130,0,146,teilweise: rems_murr_jobs timeout nach 130 Stellen
+2026-12-03T06:25:21+00:00,2026-12-03,festo,Festo,html,done,13,0,14,
+2026-12-03T06:25:21+00:00,2026-12-03,bosch,Bosch,html,unsafe_target,0,0,0,Host nicht freigegeben: jobs.bosch.com
+2026-12-03T06:25:21+00:00,2026-12-03,aldi_sued,ALDI SÜD,aldi_map,robots_unavailable,0,0,0,HTTP 403 von karriere.aldi-sued.de (auch nach 2 Wiederholungen)
+2026-12-03T06:25:21+00:00,2026-12-03,dm,dm-drogerie markt,dm_sitemap,done,255,1,263,
+2026-12-03T06:25:21+00:00,2026-12-03,toom,toom Baumarkt,toom_search,done,27,1,27,
+2026-12-03T06:25:21+00:00,2026-12-03,rewe,REWE,rewe_search,done,186,2,224,
+2026-12-03T06:25:21+00:00,2026-12-03,penny,PENNY,penny_search,done,151,0,152,
+2026-12-03T06:25:21+00:00,2026-12-03,mercedes_benz,Mercedes-Benz,html,unsupported,0,0,0,"keine Anzeigenlinks auf https://jobs.mercedes-benz.com/ (3099 Zeichen, 0 Links, Titel «»)"
+2026-12-03T06:25:21+00:00,2026-12-03,stihl,STIHL,sitemap,done,116,0,119,5 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,mahle,MAHLE / MAHLE Aftermarket,html,done,32,1,48,
+2026-12-03T06:25:21+00:00,2026-12-03,diakonie_stetten,Diakonie Stetten,sitemap,done,57,0,60,
+2026-12-03T06:25:21+00:00,2026-12-03,robert_bosch_krankenhaus,Robert Bosch Krankenhaus,html,done,9,1,10,
+2026-12-03T06:25:21+00:00,2026-12-03,kaercher,Kärcher,html,done,73,3,83,
+2026-12-03T06:25:21+00:00,2026-12-03,rems_murr_kliniken,Rems-Murr-Kliniken · Winnenden / Schorndorf,html,done,10,0,10,
+2026-12-03T06:25:21+00:00,2026-12-03,landratsamt_rmk,Landratsamt Rems-Murr-Kreis,html,done,24,2,24,
+2026-12-03T06:25:21+00:00,2026-12-03,paulinenpflege,Paulinenpflege Winnenden,html,done,12,1,13,
+2026-12-03T06:25:21+00:00,2026-12-03,ksk_waiblingen,Kreissparkasse Waiblingen,html,done,5,0,9,
+2026-12-03T06:25:21+00:00,2026-12-03,stadt_waiblingen,Stadt Waiblingen,waiblingen_page,done,15,1,15,
+2026-12-03T06:25:21+00:00,2026-12-03,tesat,TESAT-Spacecom,workday,done,32,0,32,
+2026-12-03T06:25:21+00:00,2026-12-03,airbus,"Airbus (Stuttgart, Laupheim, Backnang)",workday,done,5,0,5,8 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,zfp_winnenden,Klinikum Schloß Winnenden,bite,done,10,1,12,
+2026-12-03T06:25:21+00:00,2026-12-03,volksbank_stuttgart,Volksbank Stuttgart,html,done,8,0,8,
+2026-12-03T06:25:21+00:00,2026-12-03,klinikum_stuttgart,Klinikum Stuttgart · Bad Cannstatt,sitemap,done,68,2,69,
+2026-12-03T06:25:21+00:00,2026-12-03,stadt_schorndorf,Stadt Schorndorf,html,done,5,0,5,
+2026-12-03T06:25:21+00:00,2026-12-03,frech,Oskar Frech / Frech-Gruppe,html,done,2,0,2,
+2026-12-03T06:25:21+00:00,2026-12-03,peter_hahn,Peter Hahn,sitemap,done,1,0,1,
+2026-12-03T06:25:21+00:00,2026-12-03,syntegon,Syntegon,sitemap,done,4,0,5,10 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,catalent,Catalent,phenom_widgets,done,10,0,10,
+2026-12-03T06:25:21+00:00,2026-12-03,sana_karl_olga,Sana · Karl-Olga-Krankenhaus,html,unsupported,0,0,0,"keine Anzeigenlinks auf https://jobs.sana.de/de/sites/CX_4025/jobs?lastSelectedFacet=ORGANIZATIONS&selectedOrganizationsFacet=300000012347373 (13309 Zeichen, 0 Links, Titel «Sana»)"
+2026-12-03T06:25:21+00:00,2026-12-03,loeffelhardt,Emil Löffelhardt,datafeed,done,10,0,12,10 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,rems,REMS,rems_list,done,3,0,3,1 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,stoba,stoba Backnang,html,done,5,0,5,
+2026-12-03T06:25:21+00:00,2026-12-03,deutsche_post,Deutsche Post / DHL,phenom_widgets,done,58,0,59,
+2026-12-03T06:25:21+00:00,2026-12-03,db_audiotechnik,d&b audiotechnik,workday,done,7,0,7,1 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,swr,SWR Stuttgart,html,unsupported,0,0,0,"keine Anzeigenlinks auf https://www.swr.de/unternehmen/karriere/stellenangebote-110.html (125234 Zeichen, 103 Links, Titel «Jobs SWR | Stellenangebote»)"
+2026-12-03T06:25:21+00:00,2026-12-03,tti,TTI / AEG / Milwaukee,workday,done,22,2,23,79 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,burger_schloz,Burger Schloz Automobile,carsonal,done,9,0,9,
+2026-12-03T06:25:21+00:00,2026-12-03,kloepfer,Klöpfer,html,done,4,0,4,
+2026-12-03T06:25:21+00:00,2026-12-03,judo,JUDO Wasseraufbereitung,judo_filter,done,40,0,40,
+2026-12-03T06:25:21+00:00,2026-12-03,riva,RIVA-Gruppe / Mpire,personio,done,18,0,18,
+2026-12-03T06:25:21+00:00,2026-12-03,wirmachendruck,WIRmachenDRUCK,dvinci,done,11,0,12,1 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,eisenmann,Eisenmann Services / Personal-Service,eisenmann_sections,done,3,0,3,
+2026-12-03T06:25:21+00:00,2026-12-03,baeckerei_maurer,Bäckerei Maurer,html,done,15,0,15,
+2026-12-03T06:25:21+00:00,2026-12-03,elanders,Elanders Waiblingen,html,done,10,0,10,
+2026-12-03T06:25:21+00:00,2026-12-03,scutum,Scutum Sicherheit,html,unsafe_target,0,0,0,Host nicht freigegeben: www.scutum-group.com
+2026-12-03T06:25:21+00:00,2026-12-03,brunold,Brunold Automobile,html,done,1,0,1,
+2026-12-03T06:25:21+00:00,2026-12-03,kuebler,KÜBLER Workwear,html,unsupported,0,0,0,"keine Anzeigenlinks auf https://kuebler.karriere.vision/jobs (1683 Zeichen, 0 Links, Titel «Online-Bewerbermanagement»)"
+2026-12-03T06:25:21+00:00,2026-12-03,swoboda,Swoboda,html,done,0,0,0,14 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,mulfinger,Autohaus Walter Mulfinger,html,done,4,0,4,1 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,foehl,Adolf Föhl,html,done,7,0,7,
+2026-12-03T06:25:21+00:00,2026-12-03,stadtwerke_waiblingen,Stadtwerke Waiblingen,myjobboard,done,9,0,9,
+2026-12-03T06:25:21+00:00,2026-12-03,fessmann,FESSMANN,html,done,2,0,2,
+2026-12-03T06:25:21+00:00,2026-12-03,soehnle,Soehnle Industrial Solutions,html,done,14,0,14,
+2026-12-03T06:25:21+00:00,2026-12-03,benz_sport,Gotthilf Benz Turngeräte,benz_sections,done,6,0,6,
+2026-12-03T06:25:21+00:00,2026-12-03,riani,RIANI,html,done,5,0,5,2 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,dusyma,Dusyma,easyhr,done,8,0,8,
+2026-12-03T06:25:21+00:00,2026-12-03,stadtwerke_schorndorf,Stadtwerke Schorndorf,html,robots_denied,0,0,0,
+2026-12-03T06:25:21+00:00,2026-12-03,awrm,Abfallwirtschaft Rems-Murr,html,done,2,0,2,
+2026-12-03T06:25:21+00:00,2026-12-03,murrelektronik,Murrelektronik,murr,done,28,0,28,2 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,pfisterer,PFISTERER,html,done,22,1,24,11 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,hahn_automobile,Hahn Automobile,hahn,done,9,1,10,
+2026-12-03T06:25:21+00:00,2026-12-03,klingele,Klingele Paper & Packaging,html,done,6,0,6,29 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,harro_hoefliger,Harro Höfliger,harro_next,done,10,3,17,
+2026-12-03T06:25:21+00:00,2026-12-03,socco,SOCCO,html,done,17,0,17,8 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,persona,persona service,persona_sitemap,done,208,6,241,616 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,lidl,Lidl,lidl_sitemap,done,1179,5,1188,419 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,kaufland,Kaufland,kaufland_sitemap,done,314,2,317,305 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,gpm,GPM Personalservice,persy_exchange,done,155,0,188,12 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,liebert,Liebert GmbH,persy_exchange,done,63,0,68,7 außerhalb 50 km um Waiblingen
+2026-12-03T06:25:21+00:00,2026-12-03,iits,iits-consulting,personio,done,5,0,7,
+2026-12-03T06:25:21+00:00,2026-12-03,zvw,Zeitungsverlag Waiblingen,html,no_verified_jobs,0,0,2,"verworfen, z. B. https://rems-murr-jobs.de/job/mitarbeiter-mwd-zur-verteilung-der-tageszeitungen-endersbach-1195764 (ld+json 3, JobPosting 1, 241559 Zeichen, Titel «Mitarbeiter (m/w/d) zur Verteilung "
+2026-12-03T06:25:21+00:00,2026-12-03,rems_murr_jobs,Rems-Murr-JOBS,html,done,136,21,167,teilweise: rems_murr_jobs timeout nach 136 Stellen
