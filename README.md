@@ -24,8 +24,10 @@ https://raw.githubusercontent.com/Penetrationpasi-hub/ScrapJobs/main/stellen.jso
    Vorstand; die Zahl entfernter Stellen steht im Detail der Quelle. Ohne erkennbaren Ort bleibt eine Stelle
    bei regionalen Arbeitgebern stehen, nicht bei bundesweiten Portalen und nicht bei Ortsangaben im Ausland.
    Die Grenzen (5000 Stellen/Einzelanzeigen, 100 Ergebnisseiten, 6000 Abrufe je Quelle) sind nur Sicherungen.
-   Zeitbudget 900 s je Quelle (Börsen mit 10 s Crawl-Delay und Sitemaps doppelt, PFISTERER vierfach);
-   ist es erschöpft, zählt das bis dahin Gelesene („teilweise: timeout nach N Stellen“). Nach 5 h Gesamtzeit
+   Zeitbudget 900 s je Quelle (Börsen mit 10 s Crawl-Delay und Sitemaps doppelt, PFISTERER vierfach,
+   Rems-Murr-JOBS 2,5 h, damit die lokale Börse vollständig gelesen wird);
+   ist es erschöpft, zählt das bis dahin Gelesene („teilweise: timeout nach N Stellen“), und „Quellen prüfen“
+   warnt (gelb, nicht rot), dass die Quelle nicht vollständig gelesen wurde. Nach 5 h Gesamtzeit
    beginnt der Lauf keine neue Quelle mehr; diese behalten ihre Stellen aus dem Vorlauf.
    **Bundesweite Sitemaps** (persona, Lidl, Kaufland): abgerufen werden nur die Anzeigen im Umkreis
    (dazu die ohne erkennbaren Ort, die nach dem Abruf geprüft werden); je Portal bis zu 1 h.

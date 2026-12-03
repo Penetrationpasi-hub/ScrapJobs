@@ -499,6 +499,11 @@ class CatalogLocationsTest(unittest.TestCase):
         self.assertEqual(batch.source_seconds("aldi_sued", SimpleNamespace(), options), 900)
         self.assertEqual((batch.MIN_DELAY["dm"], batch.MIN_DELAY["aldi_sued"]), (2, 2))
 
+    def test_rems_murr_jobs_gets_time_to_read_the_whole_board(self):
+        options = SimpleNamespace(seconds=900)
+        self.assertEqual(batch.source_seconds("rems_murr_jobs", SimpleNamespace(), options), 9000)
+        self.assertEqual(batch.source_seconds("zvw", SimpleNamespace(), options), 1800)
+
     def test_area_comes_from_the_retail_region(self):
         self.assertEqual(batch.AREA, ("Waiblingen", 50))
 

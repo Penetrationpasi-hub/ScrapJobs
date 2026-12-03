@@ -50,6 +50,14 @@ def pruefe(rows, ausnahmen):
     return fehler, entbehrlich, lauf, warnungen
 
 
+def abgeschnitten(rows):
+    """Quellen des juengsten Laufs, die Stellen geliefert haben, aber vor dem Ende ins Zeitbudget liefen."""
+    if not rows:
+        return []
+    lauf = max(r["lauf"] for r in rows)
+    return [r for r in rows if r["lauf"] == lauf and "timeout nach" in (r["detail"] or "")]
+
+
 def seit(rows, quelle):
     """Laeufe ohne Ergebnis in Folge (neueste zuerst gezaehlt)."""
     n = 0
@@ -77,6 +85,10 @@ def main(argv=None):
               f"{' - ' + r['detail'] if r['detail'] else ''} - Anbieter vorübergehend nicht erreichbar, Stellen aus dem Vorlauf bleiben.")
     for r in entbehrlich:
         print(f"::notice::{r['label']} liefert wieder Stellen - aus ohne_stellen_ok.json streichen.")
+    teilweise = abgeschnitten(rows)
+    for r in teilweise:
+        print(f"::warning::{r['label']} ({r['quelle']}) nicht vollständig gelesen: {r['detail']} - "
+              f"Zeitbudget in batch.py (SLOW_SOURCES) erhöhen.")
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a", encoding="utf-8") as fh:
@@ -92,6 +104,9 @@ def main(argv=None):
                 fh.write("\nVorübergehend nicht erreichbar (nur Warnung): " + ", ".join(r["quelle"] for r in warnungen) + "\n")
             if entbehrlich:
                 fh.write("\nVon der Ausnahmeliste streichen: " + ", ".join(r["quelle"] for r in entbehrlich) + "\n")
+            if teilweise:
+                fh.write("\nNicht vollständig gelesen (Zeitbudget, nur Warnung): "
+                         + ", ".join(f"{r['quelle']} ({r['stellen_lauf']} Stellen)" for r in teilweise) + "\n")
     print(f"{len(fehler)} Quelle(n) ohne Stellen (ohne Ausnahmen).")
     return 1 if fehler else 0
 

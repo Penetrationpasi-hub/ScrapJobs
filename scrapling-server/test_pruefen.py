@@ -38,6 +38,16 @@ class PruefenTest(unittest.TestCase):
         fehler, _, _, warnungen = pruefen.pruefe(rows, {})
         self.assertEqual(([r["quelle"] for r in fehler], [r["quelle"] for r in warnungen]), (["b"], ["a"]))
 
+    def test_abgeschnittene_quelle_wird_gemeldet(self):
+        alt = zeile("2026-11-17T1", "a")
+        alt["detail"] = "teilweise: a timeout nach 99 Stellen"
+        neu, sauber = zeile("2026-11-18T1", "a", n=136), zeile("2026-11-18T1", "b")
+        neu["detail"] = "teilweise: a timeout nach 136 Stellen"
+        self.assertEqual([r["quelle"] for r in pruefen.abgeschnitten([alt, neu, sauber])], ["a"])
+        self.assertEqual(pruefen.abgeschnitten([alt, zeile("2026-11-18T1", "a")]), [])
+        fehler, _, _, _ = pruefen.pruefe([neu], {})
+        self.assertEqual(fehler, [])  # nur Warnung, kein roter Lauf
+
     def test_laeufe_in_folge(self):
         rows = [zeile("2026-11-16T1", "a"), zeile("2026-11-17T1", "a", "timeout", 0), zeile("2026-11-18T1", "a", "timeout", 0)]
         self.assertEqual(pruefen.seit(rows, "a"), 2)

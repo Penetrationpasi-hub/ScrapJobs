@@ -54,7 +54,11 @@ FOREIGN = re.compile(r"\b(?:CH|AT|BE|FR|GB|UK|ES|IT|NL|PL|CZ|US|CN|Schweiz|Öste
 RUN_SECONDS = 5 * 3600
 # Quellen, deren robots.txt lange Wartezeiten zwischen Abrufen verlangt (PFISTERER: 10 s): Faktor auf das Zeitbudget.
 # dm: rund 270 Einzelanzeigen, im Live-Lauf 894 s (Budget je Quelle sonst 900 s).
-SLOW_SOURCES = {"pfisterer": 4, "dm": 3}
+# Rems-Murr-JOBS: rein lokale Börse, soll vollständig gelesen werden. Mit 10 s Crawl-Delay schaffte das
+# Standardbudget (2 x 900 s) nur rund 135 Anzeigen (Läufe 01.-03.12.2026: "timeout nach 136 Stellen"), ältere
+# Anzeigen wie die des Zeitungsverlags Waiblingen fielen heraus. Faktor 5 = 9000 s (2,5 h); die übrigen Quellen
+# brauchen rund 2 h 15 min, die Gesamtzeit RUN_SECONDS (5 h) begrenzt den Lauf weiterhin.
+SLOW_SOURCES = {"pfisterer": 4, "dm": 3, "rems_murr_jobs": 5}
 # Zeitlimit (s) je einzelnem Abruf, wo 8 s zu knapp sind (langsame Portale, grosse Sitemaps).
 # dm: Jobs-Sitemap rund 1 MB; mit 8 s lief sie am 23./24.11.2026 auf dem Runner in den Timeout.
 SLOW_REQUESTS = {"db_audiotechnik": 20, "dm": 30, "ksk_waiblingen": 15, "volksbank_stuttgart": 15, "landratsamt_rmk": 15}
