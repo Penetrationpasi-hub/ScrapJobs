@@ -94,8 +94,7 @@ class RemsMurrTest(unittest.TestCase):
 
 
 class ForeignRedirectTest(unittest.TestCase):
-    def test_ad_redirecting_to_sister_board_is_skipped_and_the_rest_kept(self):
-        # 04.12.2026: eine Anzeige leitete auf neckarfilsjobs.de um, die ganze Quelle endete mit unsafe_target.
+    def run_crawl(self, target):
         source = registry()["rems_murr_jobs"]
         ads = [f"https://rems-murr-jobs.de/job/elektriker-mwd-{n}" for n in (1, 2, 3)]
         moved = ads[1]
@@ -117,7 +116,8 @@ class ForeignRedirectTest(unittest.TestCase):
                     if raw.endswith("/robots.txt"):
                         return raw, "User-agent: *\nAllow: /"
                     if raw == moved:
-                        authorize("https://www.neckarfilsjobs.de/job/elektriker-mwd-2")
+                        authorize(target)
+                        return target, posting("Elektriker (m/w/d)")
                     if "/jobs" in urlsplit(raw).path:
                         return raw, listing
                     return raw, posting("Elektriker (m/w/d)")
@@ -125,8 +125,21 @@ class ForeignRedirectTest(unittest.TestCase):
 
         with patch.dict(os.environ, {"SCRAPLING_APPROVED_SOURCES": "rems_murr_jobs"}):
             result = crawl(SimpleNamespace(q="Elektriker", location="", sources=["rems_murr_jobs"]), factory)
+        return ads, result
+
+    def test_ad_redirecting_to_foreign_host_is_skipped_and_the_rest_kept(self):
+        # 04.12.2026: eine Anzeige leitete auf einen nicht freigegebenen Host um, die ganze Quelle endete mit unsafe_target.
+        ads, result = self.run_crawl("https://www.anderejobs.example/job/elektriker-mwd-2")
         report = result["sources"][0]
         self.assertEqual(report["status"], "done")
         self.assertEqual(sorted(job["url"] for job in result["jobs"]), [ads[0], ads[2]])
         self.assertEqual(report["filtered"], 1)
-        self.assertIn("neckarfilsjobs.de", report["sample"])
+        self.assertIn("anderejobs.example", report["sample"])
+
+    def test_sister_board_neckarfilsjobs_is_approved(self):
+        target = "https://neckarfilsjobs.de/job/elektriker-mwd-2"
+        self.assertIn("neckarfilsjobs.de", registry()["rems_murr_jobs"].hosts)
+        self.assertNotIn("www.neckarfilsjobs.de", registry()["rems_murr_jobs"].hosts)
+        ads, result = self.run_crawl(target)
+        self.assertEqual(result["sources"][0]["status"], "done")
+        self.assertEqual(sorted(job["url"] for job in result["jobs"]), sorted([ads[0], target, ads[2]]))
