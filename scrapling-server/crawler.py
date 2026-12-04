@@ -188,6 +188,12 @@ def crawl(req, transport_factory=Transport):
                         report["filtered"] += 1
                         report.setdefault("sample", url + " (nicht gefunden)")
                         continue
+                    # Einzelne Anzeige leitet auf einen fremden Host um (Rems-Murr-JOBS -> neckarfilsjobs.de,
+                    # Schwesterbörse): nicht abrufen, die Anzeige zählt als verworfen; die übrigen bleiben.
+                    if error.code == "unsafe_target" and str(error.detail or "").startswith("Host nicht freigegeben"):
+                        report["filtered"] += 1
+                        report.setdefault("sample", url + " (" + error.detail + ")")
+                        continue
                     raise
                 why = []
                 job = extract(html, final, source, req.q, why=why) if is_detail(final, source) else None
