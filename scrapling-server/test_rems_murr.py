@@ -91,3 +91,42 @@ class RemsMurrTest(unittest.TestCase):
         self.assertEqual(len(result["jobs"]), 1)
         self.assertEqual(pauses, [10, 10])
         self.assertEqual(result["documents"], 3)
+
+
+class ForeignRedirectTest(unittest.TestCase):
+    def test_ad_redirecting_to_sister_board_is_skipped_and_the_rest_kept(self):
+        # 04.12.2026: eine Anzeige leitete auf neckarfilsjobs.de um, die ganze Quelle endete mit unsafe_target.
+        source = registry()["rems_murr_jobs"]
+        ads = [f"https://rems-murr-jobs.de/job/elektriker-mwd-{n}" for n in (1, 2, 3)]
+        moved = ads[1]
+        listing = "".join(f'<a href="{ad}">Elektriker</a>' for ad in ads)
+
+        def posting(title):
+            return '<script type="application/ld+json">' + json.dumps({
+                "@type": "JobPosting", "title": title, "hiringOrganization": {"name": "Testarbeitgeber GmbH"},
+                "jobLocation": {"address": {"addressLocality": "Backnang", "postalCode": "71522", "addressCountry": "DE"}},
+                "description": "Konkrete Aufgaben und Anforderungen. " * 20}) + "</script>"
+
+        def factory(budget):
+            class Fixture:
+                last = {}
+
+                def get(self, raw, hosts, authorize=None, **options):
+                    if authorize:
+                        authorize(raw)
+                    if raw.endswith("/robots.txt"):
+                        return raw, "User-agent: *\nAllow: /"
+                    if raw == moved:
+                        authorize("https://www.neckarfilsjobs.de/job/elektriker-mwd-2")
+                    if "/jobs" in urlsplit(raw).path:
+                        return raw, listing
+                    return raw, posting("Elektriker (m/w/d)")
+            return Fixture()
+
+        with patch.dict(os.environ, {"SCRAPLING_APPROVED_SOURCES": "rems_murr_jobs"}):
+            result = crawl(SimpleNamespace(q="Elektriker", location="", sources=["rems_murr_jobs"]), factory)
+        report = result["sources"][0]
+        self.assertEqual(report["status"], "done")
+        self.assertEqual(sorted(job["url"] for job in result["jobs"]), [ads[0], ads[2]])
+        self.assertEqual(report["filtered"], 1)
+        self.assertIn("neckarfilsjobs.de", report["sample"])
