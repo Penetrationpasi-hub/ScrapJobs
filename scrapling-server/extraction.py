@@ -9,6 +9,8 @@ from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qsl, urlencode
 
 from scrapling import Selector
 
+from sources import JOBIQO_NETWORK
+
 
 def plain(value):
     if not isinstance(value, str):
@@ -228,7 +230,7 @@ def extract(html, raw, source, q="", now=None, why=None):
         if not any(re.search(r"(?<!\w)" + word, title_text) or re.search(r"(?<!\w)" + word + r"(?!\w)", body_text) for word in words):
             return no("Suchbegriff fehlt")
     url = canonical(raw)
-    if source.key in {"rems_murr_jobs", "zvw"} and description and len(description) > 480:
+    if (source.key in JOBIQO_NETWORK or source.key == "zvw") and description and len(description) > 480:
         description = description[:480].rsplit(" ", 1)[0] + " …"
     return {"id": "scrapling-" + hashlib.sha256(url.encode()).hexdigest()[:24],
             "title": title[:200], "company": company[:120], "location": location[:200], "url": url,

@@ -8,6 +8,8 @@ Liste zu streichen. Die Tabelle landet in $GITHUB_STEP_SUMMARY.
 Exit 1, wenn eine nicht ausgenommene Quelle keine Stellen geliefert hat.
 Ausnahme: Ausfaelle des Anbieters (upstream_error/robots_unavailable/network_error/timeout/incomplete) bei einer Quelle,
 die im Lauf davor Stellen hatte, sind nur eine Warnung - der Katalog behaelt ihre Stellen ohnehin.
+Eine Boerse des Jobiqo-Netzes mit 0 Stellen, deren Anzeigen alle schon eine andere Netz-Boerse geliefert hat
+(Detail "schon über andere Jobiqo-Börse"), ist kein Fehler.
 """
 import csv
 import json
@@ -21,6 +23,8 @@ def lies(path):
 
 
 VORUEBERGEHEND = {"upstream_error", "robots_unavailable", "network_error", "timeout", "incomplete"}
+# Wie batch.JOBIQO_DUPLICATES (hier nicht importiert: pruefen.py braucht keine Scraping-Abhaengigkeiten).
+JOBIQO_DOPPELT = "schon über andere Jobiqo-Börse"
 
 
 def vorher_stellen(rows, quelle, lauf):
@@ -40,6 +44,8 @@ def pruefe(rows, ausnahmen):
     fehler, entbehrlich, warnungen = [], [], []
     for r in sorted(jetzt, key=lambda r: r["label"].casefold()):
         leer = int(r["stellen_lauf"] or 0) == 0
+        if leer and r["status"] == "done" and JOBIQO_DOPPELT in (r["detail"] or ""):
+            continue
         if leer and r["quelle"] not in ausnahmen:
             if r["status"] in VORUEBERGEHEND and vorher_stellen(rows, r["quelle"], lauf):
                 warnungen.append(r)

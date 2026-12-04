@@ -207,11 +207,23 @@ Weil die Anzeigen auf `rems-murr-jobs.de` (10 s `Crawl-delay`) liegen, läuft `z
 **allein in einer eigenen Gruppe** (`ISOLATED_SOURCES`). In Render `zvw` ausdrücklich zu
 `SCRAPLING_APPROVED_SOURCES` ergänzen; die Gruppe `employers` schließt es nicht mehr ein.
 
-**Rems-Murr-JOBS (`rems_murr_jobs`):** freigegebene Hosts sind `rems-murr-jobs.de` und
-`neckarfilsjobs.de`. Die zweite ist die Schwesterbörse auf derselben Jobiqo-Plattform; einzelne
-Anzeigen leiten dorthin um (Lauf vom 04.12.2026). robots.txt beider Hosts (geprüft 04.12.2026):
-`Allow: /`, `Crawl-delay: 10`; sie wird wie bei allen Quellen je Host zur Laufzeit geprüft.
-Umleitungen auf andere, nicht freigegebene Hosts verwerfen nur die einzelne Anzeige.
+**Jobiqo-Partnernetz Region Stuttgart (`rems_murr_jobs`, `neckarfils_jobs`, `jobs_ludwigsburg`, `jobs_bb`):**
+Rems-Murr-JOBS, NeckarFilsJOBS (Esslingen/Göppingen), JOBSinLudwigsburg und jobsBB (Böblingen/Sindelfingen)
+laufen auf Jobiqo und teilen sich Anzeigen mit **netzweit gleichen Nummern** (`/job/<slug>-<Nummer>`);
+Partneranzeigen leiten auf die Ursprungsbörse um. Alle vier Quellen haben deshalb dieselbe Hostliste
+(`rems-murr-jobs.de`, `neckarfilsjobs.de`, `jobsinludwigsburg.de`, `jobsbb.de`). robots.txt aller vier
+Hosts (geprüft 04.12.2026): `Allow: /`, `Crawl-delay: 10`; sie wird wie bei allen Quellen je Host zur
+Laufzeit geprüft. Umleitungen auf andere Hosts verwerfen nur die einzelne Anzeige.
+
+Im Katalog (`batch.py`) lesen die vier Börsen nacheinander (Reihenfolge `JOBIQO_NETWORK`) die ganze
+Liste mit Ort Waiblingen/50 km: Der Ort jedes Teasers entscheidet, ob die Einzelanzeige abgerufen wird
+(jede Börse führt auch Partneranzeigen aus ganz Deutschland). Nummern, die eine frühere Börse im selben
+Lauf erfolgreich geliefert hat, werden nicht erneut abgerufen („N schon über andere Jobiqo-Börse“ im
+Detail; liefert eine Börse nur solche, ist das in `pruefen.py` kein Fehler). Anzeigen ohne erkennbaren
+Ort zählen nicht. Bis zu 200 Ergebnisseiten je Börse; Zeitbudget 1,5 h (Rems-Murr-JOBS) bzw. 1 h.
+In der Live-Suche läuft jede Netz-Börse allein in ihrer Gruppe (`ISOLATED_SOURCES`) und wird nur
+ausdrücklich freigegeben, nicht über `employers`. bluum BW (eigener Anzeigenpool) und RegioAlbJOBS
+gehören nicht dazu.
 
 ### Aktualisierung des bestehenden Dienstes
 

@@ -23,6 +23,10 @@ class PruefenTest(unittest.TestCase):
         self.assertEqual([r["quelle"] for r in entbehrlich], ["d"])
         self.assertEqual(lauf, "2026-11-18T10:00:00")
 
+    def test_jobiqo_boerse_nur_mit_bekannten_anzeigen_ist_kein_fehler(self):
+        row = {**zeile("2026-12-05T10:00:00", "jobs_bb", "done", 0), "detail": "0 neu, 12 schon über andere Jobiqo-Börse"}
+        self.assertEqual(pruefen.pruefe([row], {})[0], [])
+
     def test_done_ohne_stellen_ist_fehler(self):
         fehler, _, _, _ = pruefen.pruefe([zeile("2026-11-18T10:00:00", "a", "done", 0)], {})
         self.assertEqual(len(fehler), 1)
