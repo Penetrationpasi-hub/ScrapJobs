@@ -207,6 +207,12 @@ Weil die Anzeigen auf `rems-murr-jobs.de` (10 s `Crawl-delay`) liegen, läuft `z
 **allein in einer eigenen Gruppe** (`ISOLATED_SOURCES`). In Render `zvw` ausdrücklich zu
 `SCRAPLING_APPROVED_SOURCES` ergänzen; die Gruppe `employers` schließt es nicht mehr ein.
 
+**Rems-Murr-JOBS (`rems_murr_jobs`):** freigegebene Hosts sind `rems-murr-jobs.de` und
+`neckarfilsjobs.de`. Die zweite ist die Schwesterbörse auf derselben Jobiqo-Plattform; einzelne
+Anzeigen leiten dorthin um (Lauf vom 04.12.2026). robots.txt beider Hosts (geprüft 04.12.2026):
+`Allow: /`, `Crawl-delay: 10`; sie wird wie bei allen Quellen je Host zur Laufzeit geprüft.
+Umleitungen auf andere, nicht freigegebene Hosts verwerfen nur die einzelne Anzeige.
+
 ### Aktualisierung des bestehenden Dienstes
 
 1. Den neuen App-Stand von `main` manuell in Netlify deployen. Automatische
