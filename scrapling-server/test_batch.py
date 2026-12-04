@@ -114,8 +114,8 @@ class SelectionTest(unittest.TestCase):
 
     def test_isolated_boards_run_last(self):
         keys = batch.select_sources(registry())
-        tail = keys[-2:]
-        self.assertEqual(set(tail), {"rems_murr_jobs", "zvw"})
+        # Jobiqo-Netz zuletzt und in fester Reihenfolge: die erste Börse ruft gemeinsame Anzeigennummern ab.
+        self.assertEqual(keys[-5:], ["zvw", "rems_murr_jobs", "neckarfils_jobs", "jobs_ludwigsburg", "jobs_bb"])
 
     def test_unknown_source_rejected(self):
         with self.assertRaises(ValueError):
@@ -501,7 +501,9 @@ class CatalogLocationsTest(unittest.TestCase):
 
     def test_rems_murr_jobs_gets_time_to_read_the_whole_board(self):
         options = SimpleNamespace(seconds=900)
-        self.assertEqual(batch.source_seconds("rems_murr_jobs", SimpleNamespace(), options), 9000)
+        self.assertEqual(batch.source_seconds("rems_murr_jobs", SimpleNamespace(), options), 5400)
+        for key in ("neckarfils_jobs", "jobs_ludwigsburg", "jobs_bb"):
+            self.assertEqual(batch.source_seconds(key, SimpleNamespace(), options), 3600)
         self.assertEqual(batch.source_seconds("zvw", SimpleNamespace(), options), 1800)
 
     def test_area_comes_from_the_retail_region(self):
@@ -661,3 +663,51 @@ class AreaTest(unittest.TestCase):
         self.assertEqual([j["id"] for j in results["x"]["jobs"]], ["scrapling-1"])
         self.assertIn("1 außerhalb 50 km um Waiblingen", results["x"]["detail"])
         self.assertEqual([r["location"] for r in previous["stellen"]], ["Backnang"])
+
+
+class JobiqoNetworkTest(unittest.TestCase):
+    OPTIONS = SimpleNamespace(max_jobs=60, max_details=25, max_pages=100, documents=90, seconds=300, pause=0,
+                              strict_robots=False)
+    NETWORK = ("rems_murr_jobs", "neckarfils_jobs", "jobs_ludwigsburg")
+    CONFIGURED = {key: SimpleNamespace(label=key) for key in NETWORK}
+
+    @staticmethod
+    def ad(host, number):
+        return {"id": number, "title": "T", "company": "C", "location": "Waiblingen", "posted": None,
+                "url": f"https://{host}/job/elektriker-mwd-{number}"}
+
+    def run_network(self, outcomes):
+        seen = []
+
+        def fake(req, factory):
+            seen.append(req)
+            status, jobs, duplicates = outcomes[req.sources[0]].pop(0)
+            jobs = [job for job in jobs if job["url"].rsplit("-", 1)[1] not in req.known_ids]
+            return {"jobs": jobs, "sources": [{"status": status, "duplicates": duplicates}]}
+
+        with mock.patch.object(batch, "crawl", fake):
+            out = batch.collect_with_retry(list(outcomes), self.CONFIGURED, self.OPTIONS, factory=object(),
+                                           sleep=lambda s: None, log=lambda m: None, pauses=(90,))
+        return out, seen
+
+    def test_boards_read_the_area_with_more_pages_and_skip_numbers_of_earlier_boards(self):
+        out, seen = self.run_network({
+            "rems_murr_jobs": [("done", [self.ad("rems-murr-jobs.de", "1"), self.ad("rems-murr-jobs.de", "2")], 0)],
+            "neckarfils_jobs": [("done", [self.ad("neckarfilsjobs.de", "3")], 2)],
+            "jobs_ludwigsburg": [("done", [], 3)]})
+        self.assertTrue(all((r.location, r.radius_km, r.max_pages) == ("Waiblingen", 50, 200) for r in seen))
+        self.assertEqual([sorted(r.known_ids) for r in seen], [[], ["1", "2"], ["1", "2", "3"]])
+        self.assertEqual(out["neckarfils_jobs"]["detail"], "2 schon über andere Jobiqo-Börse")
+        self.assertEqual((out["jobs_ludwigsburg"]["status"], out["jobs_ludwigsburg"]["detail"]),
+                         ("done", "0 neu, 3 schon über andere Jobiqo-Börse"))
+
+    def test_numbers_of_a_failed_board_are_not_skipped_later(self):
+        out, seen = self.run_network({
+            "rems_murr_jobs": [("blocked", [], 0), ("blocked", [], 0)],
+            "neckarfils_jobs": [("done", [self.ad("neckarfilsjobs.de", "1")], 0)]})
+        self.assertEqual(out["rems_murr_jobs"]["status"], "blocked")
+        self.assertEqual(sorted(seen[1].known_ids), [])
+
+    def test_partner_ads_without_a_place_stay_out_of_the_catalog(self):
+        self.assertFalse(batch.in_area({"source": "neckarfils_jobs", "location": ""}))
+        self.assertTrue(batch.in_area({"source": "neckarfils_jobs", "location": "71332 Waiblingen"}))

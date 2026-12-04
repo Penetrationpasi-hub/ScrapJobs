@@ -16,6 +16,12 @@ from robots_exceptions import missing_robots_scope, missing_robots_statuses
 from search_outcomes import festo_no_matches
 
 
+def jobiqo_number(url):
+    """Netzweite Anzeigennummer einer Jobiqo-Einzelanzeige (/job/<slug>-<Nummer>), sonst None."""
+    match = re.search(r"/job/[^/]*-(\d+)$", urlsplit(url).path)
+    return match.group(1) if match else None
+
+
 def probe(html):
     """Kurzbeschreibung einer verworfenen Anzeigenseite für die Diagnose; Inhalte werden nicht übernommen."""
     try:
@@ -175,12 +181,17 @@ def crawl(req, transport_factory=Transport):
                     report["status"] = "unsupported"
                     if report.get("list_note"):
                         report["detail"] = "keine Anzeigenlinks auf " + report["list_note"]
+            # Nur Katalog-Lauf: Anzeigennummern, die eine andere Börse desselben Jobiqo-Netzes schon geliefert hat.
+            known_ids = getattr(req, "known_ids", None)
             for url in details[:getattr(req, "max_details", source.max_details)]:
                 if len(jobs) >= max_jobs:
                     break
                 if url in seen:
                     continue
                 seen.add(url)
+                if known_ids and jobiqo_number(url) in known_ids:
+                    report["duplicates"] = report.get("duplicates", 0) + 1
+                    continue
                 try:
                     final, html = allowed_get(url, source)
                 except FetchError as error:

@@ -64,8 +64,11 @@ EMPLOYERS = (
 )
 
 
+# Jobiqo-Partnernetz Region Stuttgart: gemeinsame Anzeigennummern, Partneranzeigen leiten auf die Ursprungsbörse um.
+# Reihenfolge = Lesereihenfolge im Katalog; eine Nummer wird nur bei der ersten Börse abgerufen.
+JOBIQO_NETWORK = ("rems_murr_jobs", "neckarfils_jobs", "jobs_ludwigsburg", "jobs_bb")
 # Boards with a robots.txt crawl delay of 10 s: each one runs alone in its own group.
-ISOLATED_SOURCES = ("rems_murr_jobs", "bluum_bw", "zvw")  # zvw reads its ads from rems-murr-jobs.de
+ISOLATED_SOURCES = (*JOBIQO_NETWORK, "bluum_bw", "zvw")  # zvw reads its ads from rems-murr-jobs.de
 # Aggregators are only searched when approved explicitly, never via the "employers" group.
 AGGREGATOR_SOURCES = ("jobsuche_bw", "trabajo")
 
