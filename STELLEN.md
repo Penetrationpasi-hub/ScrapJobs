@@ -1,84 +1,84 @@
 # Stellenkatalog
 
-Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
+Stand: 2026-12-05T18:11:25+00:00 · 4215 Stellen aus 64 von 73 Quellen
 
 ## Quellen
 
 | Quelle | Status | Stellen | Letzter Erfolg | Detail |
 | --- | --- | ---: | --- | --- |
-| Festo | done | 13 | 2026-12-04 |  |
+| Festo | done | 13 | 2026-12-05 |  |
 | Bosch | unsafe_target | 0 | – | Host nicht freigegeben: jobs.bosch.com |
-| ALDI SÜD | robots_unavailable | 0 | – | HTTP 403 von karriere.aldi-sued.de (auch nach 2 Wiederholungen) |
-| dm-drogerie markt | done | 264 | 2026-12-04 |  |
-| toom Baumarkt | done | 28 | 2026-12-04 |  |
-| REWE | done | 222 | 2026-12-04 |  |
-| PENNY | done | 153 | 2026-12-04 |  |
+| ALDI SÜD | robots_unavailable | 0 | – | HTTP 403 von karriere.aldi-sued.de (auch nach 1 Wiederholung) |
+| dm-drogerie markt | done | 265 | 2026-12-05 |  |
+| toom Baumarkt | done | 28 | 2026-12-05 |  |
+| REWE | done | 222 | 2026-12-05 |  |
+| PENNY | done | 153 | 2026-12-05 |  |
 | Mercedes-Benz | unsupported | 0 | – | keine Anzeigenlinks auf https://jobs.mercedes-benz.com/ (3257 Zeichen, 0 Links, Titel «») |
-| STIHL | done | 121 | 2026-12-04 | 5 außerhalb 50 km um Waiblingen |
-| MAHLE / MAHLE Aftermarket | done | 48 | 2026-12-04 |  |
-| Diakonie Stetten | done | 62 | 2026-12-04 |  |
-| Robert Bosch Krankenhaus | done | 12 | 2026-12-04 |  |
-| Kärcher | done | 82 | 2026-12-04 |  |
-| Rems-Murr-Kliniken · Winnenden / Schorndorf | done | 10 | 2026-12-04 |  |
-| Landratsamt Rems-Murr-Kreis | robots_unavailable | 25 | 2026-12-04 | TimeoutError rems-murr-kreis.helixjobs.com (auch nach 2 Wiederholungen) |
-| Paulinenpflege Winnenden | done | 13 | 2026-12-04 |  |
-| Kreissparkasse Waiblingen | robots_unavailable | 5 | 2026-12-04 | TimeoutError kskwn.helixjobs.com (auch nach 2 Wiederholungen) |
-| Stadt Waiblingen | done | 15 | 2026-12-04 |  |
-| TESAT-Spacecom | done | 33 | 2026-12-04 |  |
-| Airbus (Stuttgart, Laupheim, Backnang) | done | 5 | 2026-12-04 | 8 außerhalb 50 km um Waiblingen |
-| Klinikum Schloß Winnenden | done | 11 | 2026-12-04 |  |
-| Volksbank Stuttgart | robots_unavailable | 8 | 2026-12-04 | TimeoutError volksbank-stuttgart.helixjobs.com (auch nach 2 Wiederholungen) |
-| Klinikum Stuttgart · Bad Cannstatt | done | 72 | 2026-12-04 |  |
-| Stadt Schorndorf | done | 5 | 2026-12-04 |  |
-| Oskar Frech / Frech-Gruppe | done | 2 | 2026-12-04 |  |
-| Peter Hahn | done | 1 | 2026-12-04 |  |
-| Syntegon | done | 5 | 2026-12-04 | 10 außerhalb 50 km um Waiblingen |
-| Catalent | done | 10 | 2026-12-04 |  |
+| STIHL | done | 118 | 2026-12-05 | 5 außerhalb 50 km um Waiblingen |
+| MAHLE / MAHLE Aftermarket | done | 51 | 2026-12-05 |  |
+| Diakonie Stetten | done | 62 | 2026-12-05 |  |
+| Robert Bosch Krankenhaus | done | 12 | 2026-12-05 |  |
+| Kärcher | done | 83 | 2026-12-05 |  |
+| Rems-Murr-Kliniken · Winnenden / Schorndorf | done | 10 | 2026-12-05 |  |
+| Landratsamt Rems-Murr-Kreis | done | 25 | 2026-12-05 |  |
+| Paulinenpflege Winnenden | done | 12 | 2026-12-05 |  |
+| Kreissparkasse Waiblingen | done | 5 | 2026-12-05 |  |
+| Stadt Waiblingen | done | 15 | 2026-12-05 |  |
+| TESAT-Spacecom | done | 33 | 2026-12-05 |  |
+| Airbus (Stuttgart, Laupheim, Backnang) | done | 5 | 2026-12-05 | 8 außerhalb 50 km um Waiblingen |
+| Klinikum Schloß Winnenden | done | 12 | 2026-12-05 |  |
+| Volksbank Stuttgart | done | 8 | 2026-12-05 |  |
+| Klinikum Stuttgart · Bad Cannstatt | done | 72 | 2026-12-05 |  |
+| Stadt Schorndorf | done | 5 | 2026-12-05 |  |
+| Oskar Frech / Frech-Gruppe | done | 2 | 2026-12-05 |  |
+| Peter Hahn | done | 1 | 2026-12-05 |  |
+| Syntegon | done | 6 | 2026-12-05 | 10 außerhalb 50 km um Waiblingen |
+| Catalent | done | 10 | 2026-12-05 |  |
 | Sana · Karl-Olga-Krankenhaus | unsupported | 0 | – | keine Anzeigenlinks auf https://jobs.sana.de/de/sites/CX_4025/jobs?lastSelectedFacet=ORGANIZATIONS&selectedOrganizationsFacet=300000012347373 (13309 Zeichen, 0 Links, Titel «Sana») |
-| Emil Löffelhardt | done | 10 | 2026-12-04 | 10 außerhalb 50 km um Waiblingen |
-| REMS | done | 3 | 2026-12-04 | 1 außerhalb 50 km um Waiblingen |
-| stoba Backnang | done | 5 | 2026-12-04 |  |
-| Deutsche Post / DHL | done | 60 | 2026-12-04 |  |
-| d&b audiotechnik | done | 7 | 2026-12-04 | 1 außerhalb 50 km um Waiblingen |
+| Emil Löffelhardt | done | 10 | 2026-12-05 | 10 außerhalb 50 km um Waiblingen |
+| REMS | done | 3 | 2026-12-05 | 1 außerhalb 50 km um Waiblingen |
+| stoba Backnang | done | 5 | 2026-12-05 |  |
+| Deutsche Post / DHL | done | 60 | 2026-12-05 |  |
+| d&b audiotechnik | done | 7 | 2026-12-05 | 1 außerhalb 50 km um Waiblingen |
 | SWR Stuttgart | unsupported | 0 | – | keine Anzeigenlinks auf https://www.swr.de/unternehmen/karriere/stellenangebote-110.html (125232 Zeichen, 103 Links, Titel «Jobs SWR | Stellenangebote») |
-| TTI / AEG / Milwaukee | done | 24 | 2026-12-04 | 82 außerhalb 50 km um Waiblingen |
-| Burger Schloz Automobile | done | 9 | 2026-12-04 |  |
-| Klöpfer | done | 4 | 2026-12-04 |  |
-| JUDO Wasseraufbereitung | done | 40 | 2026-12-04 |  |
-| RIVA-Gruppe / Mpire | done | 18 | 2026-12-04 |  |
-| WIRmachenDRUCK | done | 12 | 2026-12-04 | 1 außerhalb 50 km um Waiblingen |
-| Eisenmann Services / Personal-Service | done | 3 | 2026-12-04 |  |
-| Bäckerei Maurer | done | 15 | 2026-12-04 |  |
-| Elanders Waiblingen | done | 10 | 2026-12-04 |  |
+| TTI / AEG / Milwaukee | done | 24 | 2026-12-05 | 83 außerhalb 50 km um Waiblingen |
+| Burger Schloz Automobile | done | 9 | 2026-12-05 |  |
+| Klöpfer | done | 4 | 2026-12-05 |  |
+| JUDO Wasseraufbereitung | done | 40 | 2026-12-05 |  |
+| RIVA-Gruppe / Mpire | done | 18 | 2026-12-05 |  |
+| WIRmachenDRUCK | done | 12 | 2026-12-05 | 1 außerhalb 50 km um Waiblingen |
+| Eisenmann Services / Personal-Service | done | 3 | 2026-12-05 |  |
+| Bäckerei Maurer | done | 15 | 2026-12-05 |  |
+| Elanders Waiblingen | done | 10 | 2026-12-05 |  |
 | Scutum Sicherheit | unsafe_target | 0 | – | Host nicht freigegeben: www.scutum-group.com |
-| Brunold Automobile | done | 1 | 2026-12-04 |  |
+| Brunold Automobile | done | 1 | 2026-12-05 |  |
 | KÜBLER Workwear | unsupported | 0 | – | keine Anzeigenlinks auf https://kuebler.karriere.vision/jobs (1683 Zeichen, 0 Links, Titel «Online-Bewerbermanagement») |
-| Swoboda | done | 0 | 2026-12-04 | 14 außerhalb 50 km um Waiblingen |
-| Autohaus Walter Mulfinger | done | 4 | 2026-12-04 | 1 außerhalb 50 km um Waiblingen |
-| Adolf Föhl | done | 7 | 2026-12-04 |  |
-| Stadtwerke Waiblingen | done | 9 | 2026-12-04 |  |
-| FESSMANN | done | 2 | 2026-12-04 |  |
-| Soehnle Industrial Solutions | done | 14 | 2026-12-04 |  |
-| Gotthilf Benz Turngeräte | done | 6 | 2026-12-04 |  |
-| RIANI | done | 5 | 2026-12-04 | 2 außerhalb 50 km um Waiblingen |
-| Dusyma | done | 8 | 2026-12-04 |  |
-| Zeitungsverlag Waiblingen | no_verified_jobs | 2 | 2026-11-30 | verworfen, z. B. https://rems-murr-jobs.de/job/mitarbeiter-mwd-zur-verteilung-der-tageszeitungen-endersbach-1195764 (ld+json 3, JobPosting 1, 241773 Zeichen, Titel «Mitarbeiter (m/w/d) zur Verteilung der Tageszeitun») → Firma passt nicht zum Muster |
+| Swoboda | done | 0 | 2026-12-05 | 14 außerhalb 50 km um Waiblingen |
+| Autohaus Walter Mulfinger | done | 4 | 2026-12-05 | 1 außerhalb 50 km um Waiblingen |
+| Adolf Föhl | done | 7 | 2026-12-05 |  |
+| Stadtwerke Waiblingen | done | 9 | 2026-12-05 |  |
+| FESSMANN | done | 2 | 2026-12-05 |  |
+| Soehnle Industrial Solutions | done | 14 | 2026-12-05 |  |
+| Gotthilf Benz Turngeräte | done | 6 | 2026-12-05 |  |
+| RIANI | done | 5 | 2026-12-05 | 2 außerhalb 50 km um Waiblingen |
+| Dusyma | done | 8 | 2026-12-05 |  |
+| Zeitungsverlag Waiblingen | no_verified_jobs | 0 | 2026-11-30 | verworfen, z. B. https://rems-murr-jobs.de/job/mitarbeiter-mwd-zur-verteilung-der-tageszeitungen-endersbach-1195764 (ld+json 3, JobPosting 1, 241773 Zeichen, Titel «Mitarbeiter (m/w/d) zur Verteilung der Tageszeitun») → Firma passt nicht zum Muster |
 | Stadtwerke Schorndorf | robots_denied | 0 | – |  |
-| Abfallwirtschaft Rems-Murr | done | 2 | 2026-12-04 |  |
-| Murrelektronik | done | 28 | 2026-12-04 | 2 außerhalb 50 km um Waiblingen |
-| PFISTERER | done | 24 | 2026-12-04 | 11 außerhalb 50 km um Waiblingen |
-| Hahn Automobile | done | 10 | 2026-12-04 |  |
-| Klingele Paper & Packaging | done | 6 | 2026-12-04 | 29 außerhalb 50 km um Waiblingen |
-| Harro Höfliger | done | 15 | 2026-12-04 |  |
-| SOCCO | done | 17 | 2026-12-04 | 8 außerhalb 50 km um Waiblingen |
-| Rems-Murr-JOBS | done | 537 | 2026-12-04 | teilweise: rems_murr_jobs timeout nach 545 Stellen · 12 außerhalb 50 km um Waiblingen |
-| persona service | done | 231 | 2026-12-04 | 635 außerhalb 50 km um Waiblingen |
-| Lidl | unsupported | 1207 | 2026-12-04 | Content-Type leer |
-| Kaufland | done | 317 | 2026-12-04 | 307 außerhalb 50 km um Waiblingen |
+| Abfallwirtschaft Rems-Murr | done | 2 | 2026-12-05 |  |
+| Murrelektronik | done | 28 | 2026-12-05 | 2 außerhalb 50 km um Waiblingen |
+| PFISTERER | done | 24 | 2026-12-05 | 11 außerhalb 50 km um Waiblingen |
+| Hahn Automobile | done | 10 | 2026-12-05 |  |
+| Klingele Paper & Packaging | done | 6 | 2026-12-05 | 29 außerhalb 50 km um Waiblingen |
+| Harro Höfliger | done | 15 | 2026-12-05 |  |
+| SOCCO | done | 17 | 2026-12-05 | 8 außerhalb 50 km um Waiblingen |
+| Rems-Murr-JOBS | done | 540 | 2026-12-05 | teilweise: rems_murr_jobs timeout nach 543 Stellen · 12 außerhalb 50 km um Waiblingen |
+| persona service | done | 231 | 2026-12-05 | 638 außerhalb 50 km um Waiblingen |
+| Lidl | done | 1250 | 2026-12-05 | teilweise: Waiblingen timeout nach 997 Stellen · 39 außerhalb 50 km um Waiblingen |
+| Kaufland | done | 317 | 2026-12-05 | 307 außerhalb 50 km um Waiblingen |
 | Trabajo.org | done | 10 | 2026-11-22 |  |
-| GPM Personalservice | done | 188 | 2026-12-04 | 12 außerhalb 50 km um Waiblingen |
-| Liebert GmbH | done | 76 | 2026-12-04 | 9 außerhalb 50 km um Waiblingen |
-| iits-consulting | done | 7 | 2026-12-04 |  |
+| GPM Personalservice | done | 188 | 2026-12-05 | 12 außerhalb 50 km um Waiblingen |
+| Liebert GmbH | done | 76 | 2026-12-05 | 9 außerhalb 50 km um Waiblingen |
+| iits-consulting | done | 7 | 2026-12-05 |  |
 
 ## Stellen
 
@@ -169,6 +169,8 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [(Senior) Automation & Integration Engineer (m/w/d)](https://careers.kaercher.com/job/Winnenden-%28Senior%29-Automation-&-Integration-Engineer-%28mwd%29-71364/1370460855) · Winnenden, DE, 71364 · seit 2026-11-08
 - [(Senior) Consultant SAP Stammdaten & Prozesse (m/w/d)](https://careers.kaercher.com/job/Winnenden-%28Senior%29-Consultant-SAP-Stammdaten-&-Prozesse-%28mwd%29-71364/994390555) · Winnenden, DE, 71364 · seit 2026-11-18
 - [(Senior) Hardware-Entwickler / Electronics-Architekt - Batteriebetriebene Embedded Systeme (m/w/d)](https://careers.kaercher.com/job/Winnenden-%28Senior%29-Hardware-Entwickler-Electronics-Architekt-Batteriebetriebene-Embedded-Systeme-%28mwd%29-71364/1369475055) · Winnenden, DE, 71364 · seit 2026-11-08
+- [(Senior) Inhouse Consultant SAP CCM (m/w/d)](https://careers.kaercher.com/job/Winnenden-%28Senior%29-Inhouse-Consultant-SAP-CCM-%28mwd%29-71364/1377824055) · Winnenden, DE, 71364 · seit 2026-12-05
+- [(Senior) Inhouse Consultant SAP SD (m/w/d)](https://careers.kaercher.com/job/Winnenden-%28Senior%29-Inhouse-Consultant-SAP-SD-%28mwd%29-71364/1377824155) · Winnenden, DE, 71364 · seit 2026-12-05
 - [(Senior) SAP IT Inhouse Consultant PLM (m/w/d)](https://careers.kaercher.com/job/Winnenden-%28Senior%29-SAP-IT-Inhouse-Consultant-PLM-%28mwd%29-71364/985621355) · Winnenden, DE, 71364 · seit 2026-11-18
 - [(Senior) SAP Platform Architect (m/w/d)](https://careers.kaercher.com/job/Winnenden-%28Senior%29-SAP-Platform-Architect-%28mwd%29-71364/1379407155) · Winnenden, DE, 71364 · seit 2026-12-03
 - [(Senior) SAP Platform Architect*in (m/w/d)](https://careers.kaercher.com/job/Winnenden-%28Senior%29-SAP-Platform-Architectin-%28mwd%29-71364/1344763155) · Winnenden, DE, 71364 · seit 2026-11-08
@@ -213,7 +215,6 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Praktikum / Internship Agentic Development and Strategy](https://careers.kaercher.com/job/Winnenden-Praktikum-Internship-Agentic-Development-and-Strategy-71364/1377339655) · Winnenden, DE, 71364 · seit 2026-11-18
 - [Praktikum / Internship Embedded Software](https://careers.kaercher.com/job/Winnenden-Praktikum-Internship-Embedded-Software-71364/1365012255) · Winnenden, DE, 71364 · seit 2026-11-08
 - [Praktikum / Internship History Management](https://careers.kaercher.com/job/Winnenden-Praktikum-Internship-History-Management-71364/1364911855) · Winnenden, DE, 71364 · seit 2026-11-08
-- [Praktikum / Internship International Online D2C Sales](https://careers.kaercher.com/job/Winnenden-Praktikum-Internship-International-Online-D2C-Sales-71364/1375644155) · Winnenden, DE, 71364 · seit 2026-11-08
 - [Praktikum / Internship International Technical Sales and Bid Management](https://careers.kaercher.com/job/Schwaikheim-Praktikum-Internship-International-Technical-Sales-and-Bid-Management-71409/1375996055) · Schwaikheim, DE, 71409 · seit 2026-11-08
 - [Praktikum / Internship Key Account Management International](https://careers.kaercher.com/job/Schwaikheim-Praktikum-Internship-Key-Account-Management-International-71409/1375992955) · Schwaikheim, DE, 71409 · seit 2026-11-17
 - [Praktikum / Internship Market Intelligence](https://careers.kaercher.com/job/Winnenden-Praktikum-Internship-Market-Intelligence-71364/1364995755) · Winnenden, DE, 71364 · seit 2026-11-08
@@ -258,6 +259,7 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 
 ### AMATO GmbH Präzisionsfertigung
 
+- [Industriemechaniker (m/w/d)](https://rems-murr-jobs.de/job/industriemechaniker-mwd-1193731) · 71522 Backnang Baden-Württemberg DE · seit 2026-12-05
 - [Produktionsmitarbeiter/Maschinenbediener (m/w/d)](https://rems-murr-jobs.de/job/produktionsmitarbeitermaschinenbediener-mwd-1193730) · 71522 Backnang Baden-Württemberg DE · seit 2026-12-04
 
 ### ANDREAS STIHL AG & Co. KG
@@ -269,7 +271,6 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Abschlussarbeit Entwickeln von Funktionsprototypen für neue Antriebsfunktionen](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/abschlussarbeit-entwickeln-von-funktionsprototypen-fuer-neue-antriebsfunktionen-sf56994) · Waiblingen DE · seit 2026-11-08
 - [Abschlussarbeit Entwicklung eines Auslegungstools zur Skalierung von Synchronmaschinen](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/abschlussarbeit-entwicklung-eines-auslegungstools-zur-skalierung-von-synchronmaschinen-sf36983) · Waiblingen DE · seit 2026-11-08
 - [Abschlussarbeit im Bereich Regelung elektrische Antriebe](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/abschlussarbeit-im-bereich-regelung-elektrische-antriebe-sf52994) · Waiblingen DE · seit 2026-11-08
-- [Abschlussarbeit KI-gestützte thermische Modellierung auf Basis physikalisch informierter Modelle](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/abschlussarbeit-ki-gestuetzte-thermische-modellierung-auf-basis-physikalisch-informierter-modelle-sf58392) · Waiblingen DE · seit 2026-11-22
 - [Abschlussarbeit Modellbasierte Funktionsentwicklung mit MATLAB/Simulink](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/abschlussarbeit-modellbasierte-funktionsentwicklung-mit-matlab-simulink-sf53532) · Waiblingen DE · seit 2026-11-08
 - [Abschlussarbeit Modellierung von Lithium-Ionen Batterien](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/abschlussarbeit-modellierung-von-lithium-ionen-batterien-sf37545) · Waiblingen DE · seit 2026-11-08
 - [Abschlussarbeit Optimierung des NVH-Verhaltens von PMSM mit harmonischen Stromtrajektorien](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/abschlussarbeit-optimierung-des-nvh-verhaltens-von-pmsm-mit-harmonischen-stromtrajektorien-sf58548) · Waiblingen DE · seit 2026-11-22
@@ -345,7 +346,6 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Praktikum People Development - Leadership, Culture & Learning](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-people-development-leadership-culture-and-learning-sf57197) · Rommelshausen DE · seit 2026-11-08
 - [Praktikum Planung und Versuche mit Motorsägen und Trennschleifern](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-planung-und-versuche-mit-motorsaegen-und-trennschleifern-sf58579) · Waiblingen DE · seit 2026-11-22
 - [Praktikum Power Platform, Data Analytics und KI im Supplier Quality Management](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-power-platform-data-analytics-und-ki-im-supplier-quality-management-sf58541) · Waiblingen DE · seit 2026-11-22
-- [Praktikum Produkt- und Industrie Design](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-produkt-und-industrie-design-sf58110) · Waiblingen DE · seit 2026-11-22
 - [Praktikum Produktdatenmanagement](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-produktdatenmanagement-sf58537) · Waiblingen DE · seit 2026-11-22
 - [Praktikum Produktentwicklung mechatronische Systeme in der Vorentwicklung](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-produktentwicklung-mechatronische-systeme-in-der-vorentwicklung-sf55954) · Waiblingen DE · seit 2026-11-08
 - [Praktikum Produktfunktionen in der Vorentwicklung](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-produktfunktionen-in-der-vorentwicklung-sf38922) · Waiblingen DE · seit 2026-11-08
@@ -357,7 +357,6 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Praktikum Softwareentwicklung (Flutter/Dart) - STIHL Diagnose-App](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-softwareentwicklung-flutter-dart-stihl-diagnose-app-sf58489) · Waiblingen DE · seit 2026-11-22
 - [Praktikum Softwareentwicklung UI & Datenschnittstellen](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-softwareentwicklung-ui-and-datenschnittstellen-sf56749) · Waiblingen DE · seit 2026-11-08
 - [Praktikum Systemarchitektur Akkuprodukte](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-systemarchitektur-akkuprodukte-sf56406) · Waiblingen DE · seit 2026-11-08
-- [Praktikum Technik und Produktdesign in der Vorentwicklung](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-technik-und-produktdesign-in-der-vorentwicklung-sf57067) · Waiblingen DE · seit 2026-11-08
 - [Praktikum Technische Kommunikation](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-technische-kommunikation-sf57043) · Waiblingen DE · seit 2026-11-08
 - [Praktikum Technologieentwicklung für die Produktion](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-technologieentwicklung-fuer-die-produktion-sf35782) · Waiblingen DE · seit 2026-11-08
 - [Praktikum thermische Modellierung und Simulation von Akkuprodukten](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-thermische-modellierung-und-simulation-von-akkuprodukten-sf36943) · Waiblingen DE · seit 2026-11-08
@@ -506,7 +505,6 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 
 - [Eine/n Erlebnis- bzw. Kulturpädagogen/innen (m/w/d)  auf Honorarbasis](https://rems-murr-jobs.de/job/einen-erlebnis-bzw-kulturpaedagogeninnen-mwd-auf-honorarbasis-1304329) · 73642 Welzheim Baden-Württemberg DE · seit 2026-12-04
 - [FSJ (Freiwilliges Soziales Jahr) in der Gastronomie (m/w/d)](https://rems-murr-jobs.de/job/fsj-freiwilliges-soziales-jahr-der-gastronomie-mwd-1811605) · 73 Welzheim Baden-Württemberg DE · seit 2026-11-22
-- [Mitarbeiter (m/w/d) für unseren Förder- und Betreuungsbereich mit einem Stellenanteil von 70-80%](https://rems-murr-jobs.de/job/mitarbeiter-mwd-fuer-unseren-foerder-und-betreuungsbereich-mit-einem-stellenanteil-von-70-80-1192128) · 73642 Welzheim Baden-Württemberg DE · seit 2026-11-22
 
 ### Contexo GmbH
 
@@ -826,6 +824,7 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Ausbildung Drogist (w/m/d) 2027 in 75181 Pforzheim](https://www.dm-jobs.de/job/ausbildung-drogist-w-m-d-2027-in-75181-pforzheim/262774) · 75181 Pforzheim DE · seit 2026-11-25
 - [Ausbildung Drogist (w/m/d) 2027 in 75417 Mühlacker](https://www.dm-jobs.de/job/ausbildung-drogist-w-m-d-2027-in-75417-muehlacker/262783) · 75417 Mühlacker DE · seit 2026-11-25
 - [Aushilfe für die Kasse (w/m/d) 5 Std./Wo. in 74545 Michelfeld](https://www.dm-jobs.de/job/aushilfe-fuer-die-kasse-w-m-d-5-std-wo-in-74545-michelfeld/274126) · 74545 Michelfeld DE · seit 2026-11-26
+- [Aushilfe für die Warenverräumung (w/m/d) 3 Std./Wo. in 73563 Mögglingen](https://www.dm-jobs.de/job/aushilfe-fuer-die-warenverraeumung-w-m-d-3-std-wo-in-73563-moegglingen/274982) · 73563 Mögglingen DE · seit 2026-12-05
 - [Duales Studium BWL-Handel (B. A.) 2027 in 70173 Stuttgart](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-70173-stuttgart/263226) · 70173 Stuttgart DE · seit 2026-11-25
 - [Duales Studium BWL-Handel (B. A.) 2027 in 70499 Stuttgart](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-70499-stuttgart/274268) · 70499 Stuttgart DE · seit 2026-11-25
 - [Duales Studium BWL-Handel (B. A.) 2027 in 70597 Stuttgart](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-70597-stuttgart/263229) · 70597 Stuttgart DE · seit 2026-11-25
@@ -962,9 +961,9 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Warenverräumer (w/m/d) 3 Std./Wo. in 71297 Mönsheim](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-71297-moensheim/273763) · 71297 Mönsheim DE · seit 2026-11-25
 - [Warenverräumer (w/m/d) 3 Std./Wo. in 73033 Göppingen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-73033-goeppingen/273835) · 73033 Göppingen DE · seit 2026-12-03
 - [Warenverräumer (w/m/d) 3 Std./Wo. in 73079 Süßen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-73079-suessen/274353) · 73079 Süßen DE · seit 2026-12-04
-- [Warenverräumer (w/m/d) 3 Std./Wo. in 73776 Altbach](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-73776-altbach/273423) · 73776 Altbach DE · seit 2026-11-25
 - [Warenverräumer (w/m/d) 3 Std./Wo. in 75015 Bretten](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-75015-bretten/265462) · 75015 Bretten DE · seit 2026-11-25
 - [Warenverräumer (w/m/d) 3 Std./Wo. in 75015 Bretten](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-75015-bretten/256967) · 75015 Bretten DE · seit 2026-11-25
+- [Warenverräumer (w/m/d) 3-6 Std./Wo. in 72760 Reutlingen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-6-std-wo-in-72760-reutlingen/274784) · 72760 Reutlingen DE · seit 2026-12-05
 - [Warenverräumer (w/m/d) 4 Std./Wo. in 72770 Reutlingen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-4-std-wo-in-72770-reutlingen/273941) · 72770 Reutlingen DE · seit 2026-11-30
 - [Warenverräumer (w/m/d) 6 Std./Wo. in 72810 Gomaringen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-6-std-wo-in-72810-gomaringen/266394) · 72810 Gomaringen DE · seit 2026-12-02
 - [Warenverräumer (w/m/d) 6 Std./Wo. in 74072 Heilbronn](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-6-std-wo-in-74072-heilbronn/274658) · 74072 Heilbronn DE · seit 2026-12-02
@@ -1976,6 +1975,7 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 
 ### Klinikum Schloß Winnenden
 
+- [Assistenzärztin / Assistenzarzt (w/m/d) am Standort Schwäbisch Gmünd in Teilzeit/Vollzeit](https://jobs.karriere.zfp-winnenden.de/jobposting/0f3a80fd868c6b2040fb6080a9d7608f87190a660) · 71364 Winnenden BW de · seit 2026-12-05
 - [Fachärztin/Facharzt (w/m/d) für Psychiatrie und Psychotherapie oder Assistenzärztin/-arzt (w/m/d) in fortgeschrittener Weiterbildung](https://jobs.karriere.zfp-winnenden.de/jobposting/ee76a39a13befa1d6b2d0f5d8aa37a918ed20f190) · 71364 Winnenden BW de · seit 2026-11-08
 - [Fachärztin/Facharzt (w/m/d) für Psychosomatische Medizin und Psychotherapie oder Ärztin/Arzt (w/m/d) in Weiterbildung](https://jobs.karriere.zfp-winnenden.de/jobposting/c7d1a4ff0343ef6c6be046b8673442d3791b40fa0) · 71364 Winnenden BW de · seit 2026-11-17
 - [Medizinische/r Fachangestellte/r (w/m/d) in Schwäbisch Gmünd in Teilzeit](https://jobs.karriere.zfp-winnenden.de/jobposting/d142f97716320212b0d56b7a8737b73014afa4070) · 71364 Winnenden BW de · seit 2026-11-08
@@ -2347,7 +2347,6 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Praktikum Product Brand Strategy - Markenstrategie](https://jobs.lidl.de/jobs/praktikum-product-brand-strategy-markenstrategie-neckarsulm-749812) · 74172 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Produktentwicklung Non Food](https://jobs.lidl.de/jobs/praktikum-produktentwicklung-non-food-neckarsulm-754534) · 74172 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Prozessmanagement SAP SuccessFactors](https://jobs.lidl.de/jobs/praktikum-prozessmanagement-sap-successfactors-neckarsulm-777157) · 74167 Neckarsulm DE · seit 2026-12-03
-- [Praktikum Qualitätssicherung Food Sensorik](https://jobs.lidl.de/jobs/praktikum-qualitaetssicherung-food-sensorik-neckarsulm-753641) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Qualitätssicherung Non Food](https://jobs.lidl.de/jobs/praktikum-qualitaetssicherung-non-food-neckarsulm-756655) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Sales International - Store Layout & Experience](https://jobs.lidl.de/jobs/praktikum-sales-international-store-layout-amp-experience-neckarsulm-748431) · 74172 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Shopper & Market Insights](https://jobs.lidl.de/jobs/praktikum-shopper-amp-market-insights-neckarsulm-748932) · 74172 Neckarsulm DE · seit 2026-11-22
@@ -2771,6 +2770,8 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Filialleiter Region Hedelfingen (m/w/d)](https://jobs.lidl.de/jobs/filialleiter-region-hedelfingen-m-w-d-stuttgart-774693) · 70329 Stuttgart DE · seit 2026-11-25
 - [Filialleiter Region Kirchheim/Teck (m/w/d)](https://jobs.lidl.de/jobs/filialleiter-region-kirchheim-teck-m-w-d-kirchheim-unter-teck-751447) · 73230 Kirchheim unter Teck DE · seit 2026-11-22
 - [Filialleiter Region Leinfelden (m/w/d)](https://jobs.lidl.de/jobs/filialleiter-region-leinfelden-m-w-d-leinfelden-echterdingen-769971) · 70771 Leinfelden-Echterdingen DE · seit 2026-11-22
+- [Filialleiter Region Metzingen (m/w/d)](https://jobs.lidl.de/jobs/filialleiter-region-metzingen-m-w-d-metzingen-777574) · 72555 Metzingen DE · seit 2026-12-05
+- [Filialleiter Region Metzingen (m/w/d)](https://jobs.lidl.de/jobs/filialleiter-region-metzingen-m-w-d-metzingen-777569) · 72555 Metzingen DE · seit 2026-12-05
 - [Filialleiter Region Ostfildern (m/w/d)](https://jobs.lidl.de/jobs/filialleiter-region-ostfildern-m-w-d-ostfildern-748862) · 73760 Ostfildern DE · seit 2026-11-22
 - [Filialleiter Region Remseck (m/w/d)](https://jobs.lidl.de/jobs/filialleiter-region-remseck-m-w-d-remseck-753785) · 71686 Remseck DE · seit 2026-11-22
 - [Filialleiter Region Rudersberg (m/w/d)](https://jobs.lidl.de/jobs/filialleiter-region-rudersberg-m-w-d-rudersberg-753781) · 73635 Rudersberg DE · seit 2026-11-22
@@ -2822,10 +2823,17 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Reinigungskraft in der Filiale 10-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-10-20-std.-woche-teilzeit-m-w-d-ostfildern-774065) · 73760 Ostfildern DE · seit 2026-11-25
 - [Reinigungskraft in der Filiale 10-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-10-20-std.-woche-teilzeit-m-w-d-stuttgart-774068) · 70329 Stuttgart DE · seit 2026-11-25
 - [Reinigungskraft in der Filiale 10-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-10-20-std.-woche-teilzeit-m-w-d-esslingen-am-neckar-774066) · 73733 Esslingen am Neckar DE · seit 2026-11-25
+- [Reinigungskraft in der Filiale 10-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-10-25-std.-woche-teilzeit-m-w-d-waldenbuch-777048) · 71111 Waldenbuch DE · seit 2026-12-05
+- [Reinigungskraft in der Filiale 10-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-10-25-std.-woche-teilzeit-m-w-d-leinfelden-echterdingen-777049) · 70771 Leinfelden-Echterdingen DE · seit 2026-12-05
+- [Reinigungskraft in der Filiale 10-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-10-25-std.-woche-teilzeit-m-w-d-filderstadt-777050) · 70794 Filderstadt DE · seit 2026-12-05
+- [Reinigungskraft in der Filiale 10-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-10-25-std.-woche-teilzeit-m-w-d-denkendorf-777045) · 73770 Denkendorf DE · seit 2026-12-05
+- [Reinigungskraft in der Filiale 10-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-10-25-std.-woche-teilzeit-m-w-d-leinfelden-echterdingen-777046) · 70771 Leinfelden-Echterdingen DE · seit 2026-12-05
+- [Reinigungskraft in der Filiale 10-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-10-25-std.-woche-teilzeit-m-w-d-filderstadt-777047) · 70794 Filderstadt DE · seit 2026-12-05
 - [Reinigungskraft in der Filiale 14-18 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-14-18-std.-woche-teilzeit-m-w-d-stuttgart-762770) · 70178 Stuttgart DE · seit 2026-11-22
 - [Reinigungskraft in der Filiale 14-18 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-14-18-std.-woche-teilzeit-m-w-d-stuttgart-762767) · 70182 Stuttgart DE · seit 2026-11-22
 - [Reinigungskraft in der Filiale 14-18 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-14-18-std.-woche-teilzeit-m-w-d-stuttgart-762768) · 70191 Stuttgart DE · seit 2026-11-22
 - [Reinigungskraft in der Filiale 14-18 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-14-18-std.-woche-teilzeit-m-w-d-stuttgart-762766) · 70372 Stuttgart DE · seit 2026-11-22
+- [Reinigungskraft in der Filiale Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-teilzeit-m-w-d-metzingen-777571) · 72555 Metzingen DE · seit 2026-12-05
 - [Reinigungskraft in der Filiale Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-teilzeit-m-w-d-plochingen-766208) · 73207 Plochingen DE · seit 2026-11-22
 - [Reinigungskraft in der Filiale Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-teilzeit-m-w-d-stuttgart-771848) · 70193 Stuttgart DE · seit 2026-11-22
 - [Reinigungskraft in der Filiale Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-teilzeit-m-w-d-weinstadt-753793) · 71384 Weinstadt DE · seit 2026-11-22
@@ -2833,6 +2841,7 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Reinigungskraft in der Filiale Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-teilzeit-m-w-d-neckartenzlingen-768170) · 72654 Neckartenzlingen DE · seit 2026-11-22
 - [Reinigungskraft in der Filiale Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-teilzeit-m-w-d-stuttgart-769980) · 70567 Stuttgart DE · seit 2026-11-22
 - [Reinigungskraft in der Filiale Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-teilzeit-m-w-d-fellbach-749540) · 70736 Fellbach DE · seit 2026-11-22
+- [Reinigungskraft in der Filiale Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-teilzeit-m-w-d-metzingen-777573) · 72555 Metzingen DE · seit 2026-12-05
 - [Reinigungskraft in der Filiale Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-teilzeit-m-w-d-stuttgart-770859) · 70195 Stuttgart DE · seit 2026-11-22
 - [Reinigungskraft in der Filiale Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-teilzeit-m-w-d-leinfelden-echterdingen-776243) · 70771 Leinfelden-Echterdingen DE · seit 2026-11-30
 - [Reinigungskraft in der Filiale Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-teilzeit-m-w-d-stuttgart-770860) · 70178 Stuttgart DE · seit 2026-11-22
@@ -2854,14 +2863,19 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-stuttgart-762762) · 70372 Stuttgart DE · seit 2026-11-22
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-weinstadt-753794) · 71384 Weinstadt DE · seit 2026-11-22
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-stuttgart-769983) · 70567 Stuttgart DE · seit 2026-11-22
+- [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-metzingen-777567) · 72555 Metzingen DE · seit 2026-12-05
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-neckartenzlingen-768169) · 72654 Neckartenzlingen DE · seit 2026-11-22
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-stuttgart-762787) · 70195 Stuttgart DE · seit 2026-11-22
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-stuttgart-762718) · 70197 Stuttgart DE · seit 2026-11-22
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-leinfelden-echterdingen-769969) · 70771 Leinfelden-Echterdingen DE · seit 2026-11-22
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-stuttgart-762763) · 70182 Stuttgart DE · seit 2026-11-22
+- [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-leinfelden-echterdingen-777019) · 70771 Leinfelden-Echterdingen DE · seit 2026-12-05
+- [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-waldenbuch-777017) · 71111 Waldenbuch DE · seit 2026-12-05
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-waiblingen-749562) · 71332 Waiblingen DE · seit 2026-11-22
+- [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-filderstadt-777018) · 70794 Filderstadt DE · seit 2026-12-05
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-bempflingen-769412) · 72658 Bempflingen DE · seit 2026-11-22
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-stuttgart-762700) · 70193 Stuttgart DE · seit 2026-11-22
+- [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-filderstadt-777016) · 70794 Filderstadt DE · seit 2026-12-05
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-remseck-753787) · 71686 Remseck DE · seit 2026-11-22
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-stuttgart-774076) · 70329 Stuttgart DE · seit 2026-11-25
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-winnenden-753777) · 71364 Winnenden DE · seit 2026-11-22
@@ -2870,12 +2884,20 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-esslingen-am-neckar-774074) · 73733 Esslingen am Neckar DE · seit 2026-11-25
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-stuttgart-769987) · 70565 Stuttgart DE · seit 2026-11-22
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-esslingen-am-neckar-774075) · 73730 Esslingen am Neckar DE · seit 2026-11-25
+- [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-denkendorf-777015) · 73770 Denkendorf DE · seit 2026-12-05
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-fellbach-749537) · 70736 Fellbach DE · seit 2026-11-22
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-stuttgart-749547) · 70372 Stuttgart DE · seit 2026-11-22
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-stuttgart-762764) · 70191 Stuttgart DE · seit 2026-11-22
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-ostfildern-774073) · 73760 Ostfildern DE · seit 2026-11-25
+- [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-leinfelden-echterdingen-776245) · 70771 Leinfelden-Echterdingen DE · seit 2026-12-05
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-stuttgart-761192) · 70376 Stuttgart DE · seit 2026-11-22
 - [Stellvertretender Filialleiter (m/w/d)](https://jobs.lidl.de/jobs/stellvertretender-filialleiter-m-w-d-stuttgart-769977) · 70567 Stuttgart DE · seit 2026-11-22
+- [Studentenjob im Verkauf 10-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-10-20-std.-woche-teilzeit-m-w-d-denkendorf-777038) · 73770 Denkendorf DE · seit 2026-12-05
+- [Studentenjob im Verkauf 10-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-10-20-std.-woche-teilzeit-m-w-d-leinfelden-echterdingen-777043) · 70771 Leinfelden-Echterdingen DE · seit 2026-12-05
+- [Studentenjob im Verkauf 10-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-10-20-std.-woche-teilzeit-m-w-d-filderstadt-777042) · 70794 Filderstadt DE · seit 2026-12-05
+- [Studentenjob im Verkauf 10-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-10-20-std.-woche-teilzeit-m-w-d-waldenbuch-777041) · 71111 Waldenbuch DE · seit 2026-12-05
+- [Studentenjob im Verkauf 10-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-10-20-std.-woche-teilzeit-m-w-d-leinfelden-echterdingen-777040) · 70771 Leinfelden-Echterdingen DE · seit 2026-12-05
+- [Studentenjob im Verkauf 10-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-10-20-std.-woche-teilzeit-m-w-d-filderstadt-777039) · 70794 Filderstadt DE · seit 2026-12-05
 - [Studentenjob im Verkauf 20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-20-std.-woche-teilzeit-m-w-d-esslingen-am-neckar-774070) · 73733 Esslingen am Neckar DE · seit 2026-11-25
 - [Studentenjob im Verkauf 20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-20-std.-woche-teilzeit-m-w-d-esslingen-am-neckar-774071) · 73730 Esslingen am Neckar DE · seit 2026-11-25
 - [Studentenjob im Verkauf 20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-20-std.-woche-teilzeit-m-w-d-ostfildern-774069) · 73760 Ostfildern DE · seit 2026-11-25
@@ -2895,6 +2917,7 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Studentenjob im Verkauf Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-teilzeit-m-w-d-plochingen-765738) · 73207 Plochingen DE · seit 2026-11-22
 - [Studentenjob im Verkauf Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-teilzeit-m-w-d-fellbach-749538) · 70736 Fellbach DE · seit 2026-11-22
 - [Studentenjob im Verkauf Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-teilzeit-m-w-d-wernau-765734) · 73249 Wernau DE · seit 2026-11-22
+- [Studentenjob im Verkauf Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-teilzeit-m-w-d-metzingen-777568) · 72555 Metzingen DE · seit 2026-12-05
 - [Studentenjob im Verkauf Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-teilzeit-m-w-d-stuttgart-762778) · 70195 Stuttgart DE · seit 2026-11-22
 - [Studentenjob im Verkauf Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-teilzeit-m-w-d-stuttgart-769973) · 70567 Stuttgart DE · seit 2026-11-22
 - [Studentenjob im Verkauf Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-teilzeit-m-w-d-remseck-761300) · 71686 Remseck DE · seit 2026-11-22
@@ -2913,10 +2936,16 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Verkäufer 13-23 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-13-23-std.-woche-teilzeit-m-w-d-kirchheim-unter-teck-759482) · 73230 Kirchheim unter Teck DE · seit 2026-11-22
 - [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-esslingen-am-neckar-761247) · 73733 Esslingen am Neckar DE · seit 2026-11-22
 - [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-nuertingen-742088) · 72622 Nürtingen DE · seit 2026-11-22
+- [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-filderstadt-777036) · 70794 Filderstadt DE · seit 2026-12-05
 - [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-wendlingen-742092) · 73240 Wendlingen DE · seit 2026-11-22
 - [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-stuttgart-752566) · 70329 Stuttgart DE · seit 2026-11-22
+- [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-denkendorf-777031) · 73770 Denkendorf DE · seit 2026-12-05
+- [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-leinfelden-echterdingen-777037) · 70771 Leinfelden-Echterdingen DE · seit 2026-12-05
 - [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-ostfildern-761245) · 73760 Ostfildern DE · seit 2026-11-22
+- [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-leinfelden-echterdingen-776251) · 70771 Leinfelden-Echterdingen DE · seit 2026-12-05
+- [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-waldenbuch-777034) · 71111 Waldenbuch DE · seit 2026-12-05
 - [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-esslingen-am-neckar-761249) · 73730 Esslingen am Neckar DE · seit 2026-11-22
+- [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-filderstadt-777032) · 70794 Filderstadt DE · seit 2026-12-05
 - [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-nuertingen-742090) · 72622 Nürtingen DE · seit 2026-11-22
 - [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-neckartenzlingen-750595) · 72654 Neckartenzlingen DE · seit 2026-11-22
 - [Verkäufer 15-20 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-15-20-std.-woche-teilzeit-m-w-d-filderstadt-774766) · 70794 Filderstadt DE · seit 2026-11-25
@@ -2924,9 +2953,15 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Verkäufer 20-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-20-25-std.-woche-teilzeit-m-w-d-neckartenzlingen-750585) · 72654 Neckartenzlingen DE · seit 2026-11-22
 - [Verkäufer 20-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-20-25-std.-woche-teilzeit-m-w-d-stuttgart-774082) · 70329 Stuttgart DE · seit 2026-11-25
 - [Verkäufer 20-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-20-25-std.-woche-teilzeit-m-w-d-stuttgart-774914) · 70499 Stuttgart DE · seit 2026-11-25
+- [Verkäufer 20-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-20-25-std.-woche-teilzeit-m-w-d-leinfelden-echterdingen-777030) · 70771 Leinfelden-Echterdingen DE · seit 2026-12-05
 - [Verkäufer 20-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-20-25-std.-woche-teilzeit-m-w-d-stuttgart-774958) · 70469 Stuttgart DE · seit 2026-11-25
+- [Verkäufer 20-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-20-25-std.-woche-teilzeit-m-w-d-waldenbuch-777026) · 71111 Waldenbuch DE · seit 2026-12-05
+- [Verkäufer 20-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-20-25-std.-woche-teilzeit-m-w-d-filderstadt-777028) · 70794 Filderstadt DE · seit 2026-12-05
+- [Verkäufer 20-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-20-25-std.-woche-teilzeit-m-w-d-denkendorf-777025) · 73770 Denkendorf DE · seit 2026-12-05
 - [Verkäufer 20-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-20-25-std.-woche-teilzeit-m-w-d-stuttgart-774959) · 70435 Stuttgart DE · seit 2026-11-25
+- [Verkäufer 20-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-20-25-std.-woche-teilzeit-m-w-d-leinfelden-echterdingen-776250) · 70771 Leinfelden-Echterdingen DE · seit 2026-12-05
 - [Verkäufer 20-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-20-25-std.-woche-teilzeit-m-w-d-ostfildern-774077) · 73760 Ostfildern DE · seit 2026-11-25
+- [Verkäufer 20-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-20-25-std.-woche-teilzeit-m-w-d-filderstadt-777027) · 70794 Filderstadt DE · seit 2026-12-05
 - [Verkäufer 20-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-20-25-std.-woche-teilzeit-m-w-d-stuttgart-774921) · 70499 Stuttgart DE · seit 2026-11-25
 - [Verkäufer 20-25 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-20-25-std.-woche-teilzeit-m-w-d-esslingen-am-neckar-774079) · 73733 Esslingen am Neckar DE · seit 2026-11-25
 - [Verkäufer mit Stellvertretung (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-m-w-d-kirchheim-unter-teck-751449) · 73230 Kirchheim unter Teck DE · seit 2026-11-22
@@ -2937,11 +2972,18 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Verkäufer mit Stellvertretung 25-35 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-25-35-std.-woche-teilzeit-m-w-d-wendlingen-742098) · 73240 Wendlingen DE · seit 2026-11-22
 - [Verkäufer mit Stellvertretung 25-35 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-25-35-std.-woche-teilzeit-m-w-d-nuertingen-742096) · 72622 Nürtingen DE · seit 2026-11-22
 - [Verkäufer mit Stellvertretung 25-35 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-25-35-std.-woche-teilzeit-m-w-d-nuertingen-742097) · 72622 Nürtingen DE · seit 2026-11-22
+- [Verkäufer mit Stellvertretung 25-35 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-25-35-std.-woche-teilzeit-m-w-d-leinfelden-echterdingen-776247) · 70771 Leinfelden-Echterdingen DE · seit 2026-12-05
+- [Verkäufer mit Stellvertretung 30-35 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-30-35-std.-woche-teilzeit-m-w-d-denkendorf-777020) · 73770 Denkendorf DE · seit 2026-12-05
+- [Verkäufer mit Stellvertretung 30-35 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-30-35-std.-woche-teilzeit-m-w-d-leinfelden-echterdingen-777024) · 70771 Leinfelden-Echterdingen DE · seit 2026-12-05
+- [Verkäufer mit Stellvertretung 30-35 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-30-35-std.-woche-teilzeit-m-w-d-filderstadt-777023) · 70794 Filderstadt DE · seit 2026-12-05
 - [Verkäufer mit Stellvertretung 30-35 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-30-35-std.-woche-teilzeit-m-w-d-ostfildern-774083) · 73760 Ostfildern DE · seit 2026-11-25
+- [Verkäufer mit Stellvertretung 30-35 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-30-35-std.-woche-teilzeit-m-w-d-waldenbuch-777022) · 71111 Waldenbuch DE · seit 2026-12-05
+- [Verkäufer mit Stellvertretung 30-35 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-30-35-std.-woche-teilzeit-m-w-d-filderstadt-777021) · 70794 Filderstadt DE · seit 2026-12-05
 - [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-stuttgart-769988) · 70565 Stuttgart DE · seit 2026-11-22
 - [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-wernau-765732) · 73249 Wernau DE · seit 2026-11-22
 - [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-altbach-765726) · 73776 Altbach DE · seit 2026-11-22
 - [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-fellbach-749541) · 70736 Fellbach DE · seit 2026-11-22
+- [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-metzingen-777565) · 72555 Metzingen DE · seit 2026-12-05
 - [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-stuttgart-749550) · 70372 Stuttgart DE · seit 2026-11-22
 - [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-stuttgart-762757) · 70372 Stuttgart DE · seit 2026-11-22
 - [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-stuttgart-762759) · 70191 Stuttgart DE · seit 2026-11-22
@@ -2961,6 +3003,7 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-weinstadt-753795) · 71384 Weinstadt DE · seit 2026-11-22
 - [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-waiblingen-761202) · 71332 Waiblingen DE · seit 2026-11-22
 - [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-leinfelden-echterdingen-763345) · 70771 Leinfelden-Echterdingen DE · seit 2026-11-22
+- [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-metzingen-777572) · 72555 Metzingen DE · seit 2026-12-05
 - [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-stuttgart-762758) · 70182 Stuttgart DE · seit 2026-11-22
 - [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-stuttgart-769976) · 70567 Stuttgart DE · seit 2026-11-22
 - [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-denkendorf-765740) · 73770 Denkendorf DE · seit 2026-11-22
@@ -3526,21 +3569,24 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Praktikum Corporate Research - Zukunftstechnologien für Antriebsstrang und Fahrzeugsysteme (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Corporate-Research-Zukunftstechnologien-f%C3%BCr-Antriebsstrang-und-Fahrzeugsysteme-%28mwd%29-70376/1439077033) · Stuttgart, DE, 70376 · seit 2026-11-23
 - [Praktikum datengetriebene & KI-unterstützte Batteriemodellierung & -simulation (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-datengetriebene-&-KI-unterst%C3%BCtzte-Batteriemodellierung-&-simulation-%28mwd%29-70469/1439590533) · Stuttgart, DE, 70469 · seit 2026-11-20
 - [Praktikum Digital Products - Artificial Intelligence für innovative Fahrzeugregelsysteme (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Digital-Products-Artificial-Intelligence-f%C3%BCr-innovative-Fahrzeugregelsysteme-%28mwd%29-70469/1439560333) · Stuttgart, DE, 70469 · seit 2026-11-20
+- [Praktikum Energie-, Facility-, Bauprojektmanagement (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Energie-%2C-Facility-%2C-Bauprojektmanagement-%28mwd%29-70376/1439064233) · Stuttgart, DE, 70376 · seit 2026-12-05
 - [Praktikum Global SSC Talent Management - Learning Services (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Global-SSC-Talent-Management-Learning-Services-%28mwd%29-70376/1442387233) · Stuttgart, DE, 70376 · seit 2026-12-03
 - [Praktikum Hardware-Entwicklung, Validierung und Simulation, E-Mobility, Wireless Charging (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Hardware-Entwicklung%2C-Validierung-und-Simulation%2C-E-Mobility%2C-Wireless-Charging-%28mwd%29-70376/1439053733) · Stuttgart, DE, 70376 · seit 2026-12-02
 - [Praktikum Hardware-Entwicklung, Validierung und Simulation, Wireless Charging 22kW+  (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Hardware-Entwicklung%2C-Validierung-und-Simulation%2C-Wireless-Charging-22kW%2B-%28mwd%29-70376/1439050533) · Stuttgart, DE, 70376 · seit 2026-12-04
+- [Praktikum internationale Personalentwicklung und Talentmanagement (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-internationale-Personalentwicklung-und-Talentmanagement-%28mwd%29-70376/1439051333) · Stuttgart, DE, 70376 · seit 2026-12-05
 - [Praktikum Internes Kontrollsystem (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Internes-Kontrollsystem-%28mwd%29-70376/1441984633) · Stuttgart, DE, 70376 · seit 2026-11-18
-- [Praktikum Konzerndatenschutz (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Konzerndatenschutz-%28mwd%29-70376/1453449433) · Stuttgart, DE, 70376 · seit 2026-11-18
 - [Praktikum Machine Learning für energieeffiziente Fahrzeugregelung und Thermomanagement (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Machine-Learning-f%C3%BCr-energieeffiziente-Fahrzeugregelung-und-Thermomanagement-%28mwd%29-70469/1448932633) · Stuttgart, DE, 70469 · seit 2026-12-02
 - [Praktikum Markt- und Wettbewerbsbeobachtung (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Markt-und-Wettbewerbsbeobachtung-%28mwd%29-70376/1440980033) · Stuttgart, DE, 70376 · seit 2026-11-20
 - [Praktikum Metallographie im Zentralen Werkstofflabor (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Metallographie-im-Zentralen-Werkstofflabor-%28mwd%29-70376/1450317633) · Stuttgart, DE, 70376 · seit 2026-11-18
 - [Praktikum Personalbetreuung Stuttgart (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Personalbetreuung-Stuttgart-%28mwd%29-70376/1442635633) · Stuttgart, DE, 70376 · seit 2026-11-21
 - [Praktikum Produkt-Portfolio-Management Data Analytics (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Produkt-Portfolio-Management-Data-Analytics-%28mwd%29-70469/1442407033) · Stuttgart, DE, 70469 · seit 2026-12-02
 - [Praktikum Produktentwicklung - Elektrik/Elektronik (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Produktentwicklung-ElektrikElektronik-%28mwd%29-70469/1449831233) · Stuttgart, DE, 70469 · seit 2026-11-18
+- [Praktikum Produktmanagement (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Produktmanagement-%28mwd%29-70469/1441853233) · Stuttgart, DE, 70469 · seit 2026-12-05
 - [Praktikum Qualitätsmanagement (m/w/d)](https://careers.mahle.com/job/Fellbach-Praktikum-Qualit%C3%A4tsmanagement-%28mwd%29-70736/1444435833) · Fellbach, DE, 70736 · seit 2026-11-08
 - [Praktikum Revision - Corporate Internal Audit Europe (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Revision-Corporate-Internal-Audit-Europe-%28mwd%29-70376/1439049533) · Stuttgart, DE, 70376 · seit 2026-12-02
 - [Praktikum Simulation Thermomanagement von Elektrofahrzeugen (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Simulation-Thermomanagement-von-Elektrofahrzeugen-%28mwd%29-70469/1439591033) · Stuttgart, DE, 70469 · seit 2026-11-20
 - [Praktikum Simulation und Validierung von Li-Ionen Zellen und Batterien (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Simulation-und-Validierung-von-Li-Ionen-Zellen-und-Batterien-%28mwd%29-70469/1439560033) · Stuttgart, DE, 70469 · seit 2026-12-02
+- [Praktikum Strömungs- und Akustiksimulation Klimageräte (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Str%C3%B6mungs-und-Akustiksimulation-Klimager%C3%A4te-%28mwd%29-70469/1439559333) · Stuttgart, DE, 70469 · seit 2026-12-05
 - [Praktikum Trend Scouting für Zukunftstechnologien im Automotive- und Non-Automotive-Umfeld (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Trend-Scouting-f%C3%BCr-Zukunftstechnologien-im-Automotive-und-Non-Automotive-Umfeld-%28mwd%29-70376/1439062033) · Stuttgart, DE, 70376 · seit 2026-11-20
 - [Schulpraktikum Mühlacker 2027 - Schwerpunkt technisch/gewerbliche Berufsausbildung (m/w/d)](https://careers.mahle.com/job/M%C3%BChlacker-Schulpraktikum-M%C3%BChlacker-2027-Schwerpunkt-technischgewerbliche-Berufsausbildung-%28mwd%29-75417/1419093233) · Mühlacker, DE, 75417 · seit 2026-11-08
 - [Schulpraktikum Stuttgart 2027 - Schwerpunkt Duales Studium (m/w/d)](https://careers.mahle.com/job/Stuttgart-Schulpraktikum-Stuttgart-2027-Schwerpunkt-Duales-Studium-%28mwd%29-70376/1453902833) · Stuttgart, DE, 70376 · seit 2026-11-18
@@ -3632,7 +3678,6 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 - [Heilerziehungspfleger / Sozialpädagoge (m/w/d) in Teilzeit / Vollzeit I Sozialpsychiatrische Außenwohngruppe](https://jobs.paulinenpflege.de/Heilerziehungspfleger-Sozialpaedagoge-mwd-in-Teilzeit-Voll-de-j3504.html) · 71522 Backnang Baden-Württemberg DE · seit 2026-12-03
 - [Jugend- und Heimerzieher / Erzieher / Kindheitspädagoge (m/w/d)  in Teilzeit I Kinderwohngruppe in Winnenden](https://jobs.paulinenpflege.de/Jugend-und-Heimerzieher-Erzieher-Kindheitspaedagoge-mwd-in-de-j3493.html) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-20
 - [Praxisintegrierte Ausbildung Jugend- und Heimerziehung](https://jobs.paulinenpflege.de/Praxisintegrierte-Ausbildung-Jugend-und-Heimerziehung-de-j3408.html) · x Rems-Murr-Kreis DE · seit 2026-11-08
-- [Psychologe (m/w/d) in Teilzeit I  Psychologischer Dienst für Mitarbeitende und Klienten (m/w/d)](https://jobs.paulinenpflege.de/Psychologe-mwd-in-Teilzeit-I-Psychologischer-Dienst-fuer-M-de-j3492.html) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-18
 - [Sachbearbeitung (m/w/d) in Teilzeit I Verwaltung Jugendhilfeverbund](https://jobs.paulinenpflege.de/Sachbearbeitung-mwd-in-Teilzeit-I-Verwaltung-Jugendhilfeve-de-j3502.html) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-27
 - [Sozialpädagoge / Sozialarbeiter (m/w/d) in Teilzeit I Abteilungsleitung  stationäre Jugendhilfe](https://jobs.paulinenpflege.de/Sozialpaedagoge-Sozialarbeiter-mwd-in-Teilzeit-I-Abteilung-de-j3497.html) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-24
 
@@ -4667,6 +4712,9 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 
 ### Stellenanzeige aus einem Partnerportal
 
+- [Expert:in Learning & Development (m/w/d)](https://rems-murr-jobs.de/job/expertin-learning-development-mwd-1811885) · 70372 Stuttgart Baden-Württemberg DE / 50679 Köln Nordrhein-Westfalen DE · seit 2026-12-05
+- [Logistics Coordinator (f/m/d) EMEA Milwaukee](https://rems-murr-jobs.de/job/logistics-coordinator-fmd-emea-milwaukee-1812145) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-05
+- [Packaging Engineer (f/m/d) Milwaukee](https://rems-murr-jobs.de/job/packaging-engineer-fmd-milwaukee-1812144) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-05
 - [Systemingenieur (m/w/d), Schwerpunkt: DevOps Engineer Applikationsbetrieb](https://rems-murr-jobs.de/job/systemingenieur-mwd-schwerpunkt-devops-engineer-applikationsbetrieb-1811617) · 17033 Neubrandenburg Mecklenburg-Vorpommern DE / 73525 Schwäbisch Gmünd Baden-Württemberg DE / 19063 Schwerin Mecklenburg-Vorpommern DE / 18069 Rostock Mecklenburg-Vorpommern DE / 24109 Kiel Schleswig · seit 2026-12-04
 - [Teamleitung (m/w/d) Leistungsgewährung SGB II](https://rems-murr-jobs.de/job/teamleitung-mwd-leistungsgewaehrung-sgb-ii-1812128) · 71332 Waiblingen Baden-Württemberg DE · seit 2026-12-04
 
@@ -4696,6 +4744,7 @@ Stand: 2026-12-04T19:11:02+00:00 · 4166 Stellen aus 60 von 73 Quellen
 ### Syntegon Packaging Technology GmbH
 
 - [Senior Softwareentwickler PLC (m/w/d)](https://jobs.syntegon.com/offer/senior-softwareentwickler-plc-m-w-d/88bcad69-0fe5-44b3-9996-4975a4fafba1) · Remshalden DE · seit 2026-11-17
+- [Technischer Trainer für Kundenschulungen Maschinenbau (m/w/d)](https://jobs.syntegon.com/offer/technischer-trainer-fur-kundenschul/5a19bcf1-d784-4212-816e-649cba15bb77) · Remshalden DE · seit 2026-12-05
 
 ### Syntegon Technology GmbH
 
