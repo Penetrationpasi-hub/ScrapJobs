@@ -1,84 +1,84 @@
 # Stellenkatalog
 
-Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
+Stand: 2026-12-07T19:59:12+00:00 · 4575 Stellen aus 65 von 73 Quellen
 
 ## Quellen
 
 | Quelle | Status | Stellen | Letzter Erfolg | Detail |
 | --- | --- | ---: | --- | --- |
-| Festo | done | 13 | 2026-12-06 |  |
+| Festo | done | 13 | 2026-12-07 |  |
 | Bosch | unsafe_target | 0 | – | Host nicht freigegeben: jobs.bosch.com |
-| ALDI SÜD | robots_unavailable | 0 | – | HTTP 403 von karriere.aldi-sued.de (auch nach 2 Wiederholungen) |
-| dm-drogerie markt | done | 261 | 2026-12-06 |  |
-| toom Baumarkt | done | 28 | 2026-12-06 |  |
-| REWE | done | 219 | 2026-12-06 |  |
-| PENNY | done | 152 | 2026-12-06 |  |
+| ALDI SÜD | done | 413 | 2026-12-07 |  |
+| dm-drogerie markt | done | 263 | 2026-12-07 |  |
+| toom Baumarkt | done | 28 | 2026-12-07 |  |
+| REWE | done | 220 | 2026-12-07 |  |
+| PENNY | done | 152 | 2026-12-07 |  |
 | Mercedes-Benz | unsupported | 0 | – | keine Anzeigenlinks auf https://jobs.mercedes-benz.com/ (3257 Zeichen, 0 Links, Titel «») |
-| STIHL | done | 118 | 2026-12-06 | 5 außerhalb 50 km um Waiblingen |
-| MAHLE / MAHLE Aftermarket | done | 51 | 2026-12-06 |  |
-| Diakonie Stetten | done | 60 | 2026-12-06 |  |
-| Robert Bosch Krankenhaus | done | 11 | 2026-12-06 |  |
-| Kärcher | done | 78 | 2026-12-06 |  |
-| Rems-Murr-Kliniken · Winnenden / Schorndorf | done | 11 | 2026-12-06 |  |
-| Landratsamt Rems-Murr-Kreis | done | 25 | 2026-12-06 |  |
-| Paulinenpflege Winnenden | done | 12 | 2026-12-06 |  |
-| Kreissparkasse Waiblingen | done | 5 | 2026-12-06 |  |
-| Stadt Waiblingen | done | 15 | 2026-12-06 |  |
-| TESAT-Spacecom | done | 33 | 2026-12-06 |  |
-| Airbus (Stuttgart, Laupheim, Backnang) | done | 5 | 2026-12-06 | 8 außerhalb 50 km um Waiblingen |
-| Klinikum Schloß Winnenden | done | 12 | 2026-12-06 |  |
-| Volksbank Stuttgart | done | 8 | 2026-12-06 |  |
-| Klinikum Stuttgart · Bad Cannstatt | done | 71 | 2026-12-06 |  |
-| Stadt Schorndorf | done | 5 | 2026-12-06 |  |
-| Oskar Frech / Frech-Gruppe | done | 2 | 2026-12-06 |  |
-| Peter Hahn | done | 1 | 2026-12-06 |  |
-| Syntegon | done | 5 | 2026-12-06 | 10 außerhalb 50 km um Waiblingen |
-| Catalent | done | 10 | 2026-12-06 |  |
-| Sana · Karl-Olga-Krankenhaus | unsupported | 0 | – | keine Anzeigenlinks auf https://jobs.sana.de/de/sites/CX_4025/jobs?lastSelectedFacet=ORGANIZATIONS&selectedOrganizationsFacet=300000012347373 (13309 Zeichen, 0 Links, Titel «Sana») |
-| Emil Löffelhardt | done | 10 | 2026-12-06 | 10 außerhalb 50 km um Waiblingen |
-| REMS | done | 3 | 2026-12-06 | 1 außerhalb 50 km um Waiblingen |
-| stoba Backnang | done | 5 | 2026-12-06 |  |
-| Deutsche Post / DHL | done | 59 | 2026-12-06 |  |
-| d&b audiotechnik | done | 7 | 2026-12-06 | 1 außerhalb 50 km um Waiblingen |
+| STIHL | done | 118 | 2026-12-07 | 5 außerhalb 50 km um Waiblingen |
+| MAHLE / MAHLE Aftermarket | done | 51 | 2026-12-07 |  |
+| Diakonie Stetten | done | 60 | 2026-12-07 |  |
+| Robert Bosch Krankenhaus | done | 10 | 2026-12-07 |  |
+| Kärcher | done | 78 | 2026-12-07 |  |
+| Rems-Murr-Kliniken · Winnenden / Schorndorf | done | 11 | 2026-12-07 |  |
+| Landratsamt Rems-Murr-Kreis | done | 25 | 2026-12-07 |  |
+| Paulinenpflege Winnenden | done | 10 | 2026-12-07 |  |
+| Kreissparkasse Waiblingen | done | 5 | 2026-12-07 |  |
+| Stadt Waiblingen | done | 15 | 2026-12-07 |  |
+| TESAT-Spacecom | done | 34 | 2026-12-07 |  |
+| Airbus (Stuttgart, Laupheim, Backnang) | done | 5 | 2026-12-07 | 10 außerhalb 50 km um Waiblingen |
+| Klinikum Schloß Winnenden | done | 12 | 2026-12-07 |  |
+| Volksbank Stuttgart | done | 8 | 2026-12-07 |  |
+| Klinikum Stuttgart · Bad Cannstatt | done | 70 | 2026-12-07 |  |
+| Stadt Schorndorf | done | 6 | 2026-12-07 |  |
+| Oskar Frech / Frech-Gruppe | done | 2 | 2026-12-07 |  |
+| Peter Hahn | done | 1 | 2026-12-07 |  |
+| Syntegon | done | 5 | 2026-12-07 | 0 Stellen: 53 Adressen gelesen, 0 passend, 0 verworfen |
+| Catalent | done | 10 | 2026-12-07 |  |
+| Sana · Karl-Olga-Krankenhaus | unsupported | 0 | – | keine Anzeigenlinks auf https://jobs.sana.de/de/sites/CX_4025/jobs?lastSelectedFacet=ORGANIZATIONS&selectedOrganizationsFacet=300000012347373 (13150 Zeichen, 0 Links, Titel «Sana») |
+| Emil Löffelhardt | done | 10 | 2026-12-07 | 10 außerhalb 50 km um Waiblingen |
+| REMS | done | 3 | 2026-12-07 | 1 außerhalb 50 km um Waiblingen |
+| stoba Backnang | done | 5 | 2026-12-07 |  |
+| Deutsche Post / DHL | done | 59 | 2026-12-07 |  |
+| d&b audiotechnik | done | 8 | 2026-12-07 | 2 außerhalb 50 km um Waiblingen |
 | SWR Stuttgart | unsupported | 0 | – | keine Anzeigenlinks auf https://www.swr.de/unternehmen/karriere/stellenangebote-110.html (125232 Zeichen, 103 Links, Titel «Jobs SWR | Stellenangebote») |
-| TTI / AEG / Milwaukee | done | 23 | 2026-12-06 | 83 außerhalb 50 km um Waiblingen |
-| Burger Schloz Automobile | done | 9 | 2026-12-06 |  |
-| Klöpfer | done | 4 | 2026-12-06 |  |
-| JUDO Wasseraufbereitung | done | 40 | 2026-12-06 |  |
-| RIVA-Gruppe / Mpire | done | 18 | 2026-12-06 |  |
-| WIRmachenDRUCK | done | 12 | 2026-12-06 | 1 außerhalb 50 km um Waiblingen |
-| Eisenmann Services / Personal-Service | done | 3 | 2026-12-06 |  |
-| Bäckerei Maurer | done | 15 | 2026-12-06 |  |
-| Elanders Waiblingen | done | 10 | 2026-12-06 |  |
+| TTI / AEG / Milwaukee | done | 23 | 2026-12-07 | 80 außerhalb 50 km um Waiblingen |
+| Burger Schloz Automobile | done | 9 | 2026-12-07 |  |
+| Klöpfer | done | 4 | 2026-12-07 |  |
+| JUDO Wasseraufbereitung | done | 40 | 2026-12-07 |  |
+| RIVA-Gruppe / Mpire | done | 20 | 2026-12-07 |  |
+| WIRmachenDRUCK | done | 12 | 2026-12-07 | 1 außerhalb 50 km um Waiblingen |
+| Eisenmann Services / Personal-Service | done | 3 | 2026-12-07 |  |
+| Bäckerei Maurer | done | 15 | 2026-12-07 |  |
+| Elanders Waiblingen | done | 10 | 2026-12-07 |  |
 | Scutum Sicherheit | unsafe_target | 0 | – | Host nicht freigegeben: www.scutum-group.com |
-| Brunold Automobile | done | 1 | 2026-12-06 |  |
+| Brunold Automobile | done | 1 | 2026-12-07 |  |
 | KÜBLER Workwear | unsupported | 0 | – | keine Anzeigenlinks auf https://kuebler.karriere.vision/jobs (1683 Zeichen, 0 Links, Titel «Online-Bewerbermanagement») |
-| Swoboda | done | 0 | 2026-12-06 | 14 außerhalb 50 km um Waiblingen |
-| Autohaus Walter Mulfinger | done | 4 | 2026-12-06 | 1 außerhalb 50 km um Waiblingen |
-| Adolf Föhl | done | 7 | 2026-12-06 |  |
-| Stadtwerke Waiblingen | done | 9 | 2026-12-06 |  |
-| FESSMANN | done | 2 | 2026-12-06 |  |
-| Soehnle Industrial Solutions | done | 14 | 2026-12-06 |  |
-| Gotthilf Benz Turngeräte | done | 6 | 2026-12-06 |  |
-| RIANI | done | 5 | 2026-12-06 | 2 außerhalb 50 km um Waiblingen |
-| Dusyma | done | 8 | 2026-12-06 |  |
+| Swoboda | done | 0 | 2026-12-07 | 13 außerhalb 50 km um Waiblingen |
+| Autohaus Walter Mulfinger | done | 5 | 2026-12-07 | 1 außerhalb 50 km um Waiblingen |
+| Adolf Föhl | done | 7 | 2026-12-07 |  |
+| Stadtwerke Waiblingen | done | 9 | 2026-12-07 |  |
+| FESSMANN | done | 2 | 2026-12-07 |  |
+| Soehnle Industrial Solutions | done | 14 | 2026-12-07 |  |
+| Gotthilf Benz Turngeräte | done | 6 | 2026-12-07 |  |
+| RIANI | done | 5 | 2026-12-07 | 2 außerhalb 50 km um Waiblingen |
+| Dusyma | done | 8 | 2026-12-07 |  |
 | Zeitungsverlag Waiblingen | no_verified_jobs | 0 | 2026-11-30 | verworfen, z. B. https://rems-murr-jobs.de/job/mitarbeiter-mwd-zur-verteilung-der-tageszeitungen-endersbach-1195764 (ld+json 3, JobPosting 1, 241773 Zeichen, Titel «Mitarbeiter (m/w/d) zur Verteilung der Tageszeitun») → Firma passt nicht zum Muster |
 | Stadtwerke Schorndorf | robots_denied | 0 | – |  |
-| Abfallwirtschaft Rems-Murr | done | 2 | 2026-12-06 |  |
-| Murrelektronik | done | 28 | 2026-12-06 | 2 außerhalb 50 km um Waiblingen |
-| PFISTERER | done | 22 | 2026-12-06 | 11 außerhalb 50 km um Waiblingen |
-| Hahn Automobile | done | 10 | 2026-12-06 |  |
-| Klingele Paper & Packaging | done | 6 | 2026-12-06 | 29 außerhalb 50 km um Waiblingen |
-| Harro Höfliger | done | 18 | 2026-12-06 |  |
-| SOCCO | done | 17 | 2026-12-06 | 8 außerhalb 50 km um Waiblingen |
-| Rems-Murr-JOBS | done | 543 | 2026-12-06 | teilweise: rems_murr_jobs timeout nach 543 Stellen · 12 außerhalb 50 km um Waiblingen |
-| persona service | done | 222 | 2026-12-06 | 638 außerhalb 50 km um Waiblingen |
-| Lidl | done | 1245 | 2026-12-06 | 422 außerhalb 50 km um Waiblingen |
-| Kaufland | done | 316 | 2026-12-06 | 307 außerhalb 50 km um Waiblingen |
+| Abfallwirtschaft Rems-Murr | done | 1 | 2026-12-07 |  |
+| Murrelektronik | done | 28 | 2026-12-07 | 2 außerhalb 50 km um Waiblingen |
+| PFISTERER | done | 22 | 2026-12-07 | 11 außerhalb 50 km um Waiblingen |
+| Hahn Automobile | done | 11 | 2026-12-07 |  |
+| Klingele Paper & Packaging | done | 7 | 2026-12-07 | 29 außerhalb 50 km um Waiblingen |
+| Harro Höfliger | done | 21 | 2026-12-07 |  |
+| SOCCO | done | 17 | 2026-12-07 | 8 außerhalb 50 km um Waiblingen |
+| Rems-Murr-JOBS | done | 547 | 2026-12-07 | teilweise: rems_murr_jobs timeout nach 547 Stellen · 12 außerhalb 50 km um Waiblingen |
+| persona service | done | 224 | 2026-12-07 | 645 außerhalb 50 km um Waiblingen |
+| Lidl | done | 1236 | 2026-12-07 | 422 außerhalb 50 km um Waiblingen |
+| Kaufland | done | 313 | 2026-12-07 | 307 außerhalb 50 km um Waiblingen |
 | Trabajo.org | done | 10 | 2026-11-22 |  |
-| GPM Personalservice | done | 155 | 2026-12-06 |  |
-| Liebert GmbH | done | 75 | 2026-12-06 | 9 außerhalb 50 km um Waiblingen |
-| iits-consulting | done | 5 | 2026-12-06 |  |
+| GPM Personalservice | done | 155 | 2026-12-07 |  |
+| Liebert GmbH | done | 87 | 2026-12-07 | 9 außerhalb 50 km um Waiblingen |
+| iits-consulting | done | 3 | 2026-12-07 |  |
 
 ## Stellen
 
@@ -109,6 +109,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Praktikum "Entwurf von integrierten RMS-Leistungsdetektoren für Raumfahrtanwendungen" (d/m/w)](https://ag.wd3.myworkdayjobs.com/de-DE/Airbus/job/Stuttgart-Area/Praktikum--Entwurf-von-integrierten-RMS-Leistungsdetektoren-fr-Raumfahrtanwendungen---d-m-w-_JR10434586) · Backnang Deutschland · seit 2026-11-08
 - [Praktikum im Bereich "Power Supply Entwicklung für Raumfahrtanwendungen" (d/m/w)](https://ag.wd3.myworkdayjobs.com/de-DE/Airbus/job/Stuttgart-Area/Praktikum-im-Bereich--Power-Supply-Entwicklung-fr-Raumfahrtanwendungen---d-m-w-_JR10448238-1) · Backnang Deutschland · seit 2026-11-08
 - [Praktikum im Einkauf "Equipment & Commodities" (d/m/w))](https://ag.wd3.myworkdayjobs.com/de-DE/Airbus/job/Stuttgart-Area/Praktikum-im-Einkauf--Equipment---Commodities---d-m-w--_JR10448250) · Backnang Deutschland · seit 2026-11-08
+- [Praktikum im Einkauf für mechanische Bauteile (m/w/d)](https://ag.wd3.myworkdayjobs.com/de-DE/Airbus/job/Stuttgart-Area/Praktikum-im-Einkauf-fr-mechanische-Bauteile--m-w-d-_JR10453987-1) · Backnang Deutschland · seit 2026-12-07
 - [Praktikum im Operativen Einkauf für Elektronik (d/m/w)](https://ag.wd3.myworkdayjobs.com/de-DE/Airbus/job/Stuttgart-Area/Praktikum-im-Operativen-Einkauf-fr-Elektronik--d-m-w-_JR10411843) · Backnang Deutschland · seit 2026-11-08
 - [Praktikum/Abschlussarbeit "KI‑gestützte Auswertung Prüfbefund‑Datenbank" (d/m/w)](https://ag.wd3.myworkdayjobs.com/de-DE/Airbus/job/Stuttgart-Area/Praktikum-Abschlussarbeit--KI-gesttzte-Auswertung--Prfbefund-Datenbank---d-m-w-_JR10453113) · Backnang Deutschland · seit 2026-11-08
 - [Projektleiter Laser (d/m/w)](https://ag.wd3.myworkdayjobs.com/de-DE/Airbus/job/Stuttgart-Area/Projektleiter-Laser--d-m-w-_JR10454884-1) · Backnang Deutschland · seit 2026-12-04
@@ -129,7 +130,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 ### Abfallwirtschaft Rems-Murr AöR
 
 - [Auszubildender zum Umwelttechnologen (m|w|d) für Kreislauf- und  Abfallwirtschaft](https://rems-murr-jobs.de/job/auszubildender-zum-umwelttechnologen-mwd-fuer-kreislauf-und-abfallwirtschaft-1810303) · Rems-Murr-Kreis Baden-Württemberg DE · seit 2026-12-04
-- [IT-Fachkraft (m/w/d)](https://www.abfallwirtschaft-rems-murr.de/unsere-awrm/jobs/detail/it-fachkraft-m-w-d) · seit 2026-11-17
 - [Sachbearbeiter Gebührenveranlagung Betriebswirtschaft (m/w/d)](https://rems-murr-jobs.de/job/sachbearbeiter-gebuehrenveranlagung-betriebswirtschaft-mwd-1811547) · 73 Schorndorf Baden-Württemberg DE / Waiblingen Baden-Württemberg DE · seit 2026-11-22
 - [Sachbearbeiter im Team Gebührenveranlagung Betriebswirtschaft (m/w/d)](https://www.abfallwirtschaft-rems-murr.de/unsere-awrm/jobs/detail/sachbearbeiter-im-team-gebuehrenveranlagung-betriebswirtschaft-m-w-d) · seit 2026-11-20
 
@@ -149,6 +149,422 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Duales Studium "BWL-Industrie" (B. A.)](https://rems-murr-jobs.de/job/duales-studium-bwl-industrie-b-1688004) · 73635 Rudersberg Baden-Württemberg DE · seit 2026-11-22
 - [Duales Studium "Maschinenbau Konstruktion & Entwicklung" (B. Eng.)](https://rems-murr-jobs.de/job/duales-studium-maschinenbau-konstruktion-entwicklung-b-eng-1640898) · 73635 Rudersberg Baden-Württemberg DE · seit 2026-11-22
 - [Duales Studium “Maschinenbau – Konstruktion & Entwicklung” (B. Eng.)](https://www.foehl.de/karriere-bei-foehl/duales-studium-maschinenbau) · 73635 Rudersberg Baden-Württemberg Deutschland · seit 2026-11-08
+
+### ALDI SÜD
+
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Heslach-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70199/1420660833) · Stuttgart-Heslach, 70199, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ludwigsburg-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71642/1419619333) · Ludwigsburg, 71642, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wolfschlugen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72649/1420777533) · Wolfschlugen, 72649, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%B6gglingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73563/1419238833) · Mögglingen, 73563, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leutenbach-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71397/1419237633) · Leutenbach, 71397, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%BChlacker-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-75417/1419653433) · Mühlacker, 75417, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Wangen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70327/1420788333) · Stuttgart-Wangen, 70327, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/K%C3%B6ngen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73257/1420783733) · Köngen, 73257, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/G%C3%B6ppingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73037/1420788033) · Göppingen, 73037, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pforzheim-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-75181/1419653133) · Pforzheim, 75181, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Sindelfingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71063/1420659533) · Sindelfingen, 71063, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pforzheim-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-75173/1419611133) · Pforzheim, 75173, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/G%C3%A4rtringen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71116/1420785933) · Gärtringen, 71116, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Remseck-am-Neckar-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71686/1419615933) · Remseck am Neckar, 71686, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/B%C3%B6blingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71034/1420787033) · Böblingen, 71034, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Aichtal-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72631/1420780333) · Aichtal, 72631, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Bretten-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-75015/1420380633) · Bretten, 75015, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Fellbach-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70736/1419616733) · Fellbach, 70736, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70372/1420785233) · Stuttgart, 70372, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Gaildorf-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-74405/1419615733) · Gaildorf, 74405, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Plochingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73207/1420786733) · Plochingen, 73207, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/G%C3%B6ppingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73033/1420784733) · Göppingen, 73033, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/WeilheimTeck-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73235/1420662433) · Weilheim/Teck, 73235, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Hall-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-74523/1419611733) · Schwäbisch Hall, 74523, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/KirchheimTeck-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73230/1420661833) · Kirchheim/Teck, 73230, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leinfelden-Echterdingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70771/1420662133) · Leinfelden-Echterdingen, 70771, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Friolzheim-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71292/1419654033) · Friolzheim, 71292, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Filderstadt-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70794/1420660733) · Filderstadt, 70794, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pforzheim-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-75175/1419655133) · Pforzheim, 75175, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70437/1419619533) · Stuttgart, 70437, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Maulbronn-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-75433/1419654533) · Maulbronn, 75433, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Heilbronn-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-74078/1419240633) · Heilbronn, 74078, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Murrhardt-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71540/1419616133) · Murrhardt, 71540, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/KirchheimTeck-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73230/1420661733) · Kirchheim/Teck, 73230, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Filderstadt-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70794/1420662233) · Filderstadt, 70794, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Vaihingen-an-der-Enz-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71665/1419237033) · Vaihingen an der Enz, 71665, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pliezhausen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72124/1420789033) · Pliezhausen, 72124, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Reutlingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72766/1420787633) · Reutlingen, 72766, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/%C3%96hringen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-74613/1419238133) · Öhringen, 74613, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kirchentellinsfurt-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72138/1420785033) · Kirchentellinsfurt, 72138, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Obert%C3%BCrkheim-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70329/1420783533) · Stuttgart-Obertürkheim, 70329, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leonberg-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71229/1420784333) · Leonberg, 71229, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Herrenberg-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71083/1420784033) · Herrenberg, 71083, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kornwestheim-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70806/1419617533) · Kornwestheim, 70806, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Sindelfingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71069/1420776733) · Sindelfingen, 71069, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pforzheim-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-75179/1419610933) · Pforzheim, 75179, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ammerbuch-Pf%C3%A4ffingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72119/1420783833) · Ammerbuch-Pfäffingen, 72119, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Murr-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71711/1419618033) · Murr, 71711, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Esslingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73728/1420774433) · Esslingen, 73728, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ebersbach-a_d_Fils-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73061/1420661633) · Ebersbach a.d.Fils, 73061, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-West-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70197/1420662033) · Stuttgart-West, 70197, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Bad-Rappenau-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-74906/1419241633) · Bad Rappenau, 74906, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/B%C3%B6blingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71032/1420780133) · Böblingen, 71032, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Heilbronn-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-74076/1419235633) · Heilbronn, 74076, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schwaigern-Massenbach-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-74193/1419241733) · Schwaigern-Massenbach, 74193, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70173/1420662933) · Stuttgart, 70173, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Sachsenheim-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-74343/1419236833) · Sachsenheim, 74343, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Eppingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-75031/1419241833) · Eppingen, 75031, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Reutlingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72762/1420787233) · Reutlingen, 72762, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Freiberg-am-Neckar-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71691/1419616233) · Freiberg am Neckar, 71691, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Reutlingen-Betzingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72770/1420780533) · Reutlingen-Betzingen, 72770, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Heilbronn-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-74081/1419238433) · Heilbronn, 74081, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/T%C3%BCbingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72072/1420776433) · Tübingen, 72072, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ostfildern-Ruit-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73760/1420777133) · Ostfildern-Ruit, 73760, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/N%C3%BCrtingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72622/1420780033) · Nürtingen, 72622, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weil-der-Stadt-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71263/1420789333) · Weil der Stadt, 71263, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Esslingen-am-Neckar-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73728/1420783133) · Esslingen am Neckar, 73728, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70435/1419615233) · Stuttgart, 70435, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/OberderdingenFlehingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-75038/1420383033) · Oberderdingen/Flehingen, 75038, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weinstadt-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71384/1419616033) · Weinstadt, 71384, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pforzheim-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-75179/1419608433) · Pforzheim, 75179, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Waiblingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71332/1419612033) · Waiblingen, 71332, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Welzheim-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73642/1419237233) · Welzheim, 73642, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kernen-im-Remstal-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71394/1419616433) · Kernen im Remstal, 71394, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Oberboihingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72644/1420789133) · Oberboihingen, 72644, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Bad-Friedrichshall-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-74177/1419237833) · Bad Friedrichshall, 74177, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Hall-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-74523/1419618333) · Schwäbisch Hall, 74523, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pforzheim-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-75177/1419654733) · Pforzheim, 75177, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Michelfeld-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-74545/1419611933) · Michelfeld, 74545, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Remseck-am-Neckar-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71686/1419617333) · Remseck am Neckar, 71686, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70565/1420660933) · Stuttgart, 70565, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Neuenstadt-am-Kocher-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-74196/1419236033) · Neuenstadt am Kocher, 74196, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70469/1419615833) · Stuttgart, 70469, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Neckartenzlingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72654/1420786433) · Neckartenzlingen, 72654, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Heilbronn-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-74074/1419237533) · Heilbronn, 74074, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/N%C3%BCrtingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72622/1420776833) · Nürtingen, 72622, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Vaihingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70563/1420661233) · Stuttgart-Vaihingen, 70563, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Reutlingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72760/1420787733) · Reutlingen, 72760, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Rechberghausen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73098/1420661433) · Rechberghausen, 73098, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/T%C3%BCbingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72070/1420778533) · Tübingen, 72070, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weil-im-Sch%C3%B6nbuch-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71093/1420661533) · Weil im Schönbuch, 71093, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leinfelden-Echterdingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70771/1420659333) · Leinfelden-Echterdingen, 70771, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/T%C3%BCbingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72072/1420787533) · Tübingen, 72072, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Altbach-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73776/1420779733) · Altbach, 73776, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Degerloch-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70597/1420781033) · Stuttgart-Degerloch, 70597, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Steinenbronn-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71144/1420662733) · Steinenbronn, 71144, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wendlingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73240/1420784933) · Wendlingen, 73240, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70186/1420776933) · Stuttgart, 70186, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Gomaringen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72810/1420781433) · Gomaringen, 72810, BW · seit 2026-12-07
+- [Ausbildung Fachlagerist / Fachkraft für Lagerlogistik 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Aichtal-Ausbildung-Fachlagerist-Fachkraft-f%C3%BCr-Lagerlogistik-2027-%28mwd%29-BW-72631/1440001233) · Aichtal, 72631, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Freiberg-am-Neckar-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71691/1428334433) · Freiberg am Neckar, 71691, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/B%C3%B6blingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71034/1429134033) · Böblingen, 71034, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%B6glingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71696/1427823733) · Möglingen, 71696, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Vaihingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70563/1428777233) · Stuttgart-Vaihingen, 70563, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Filderstadt-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70794/1429152233) · Filderstadt, 70794, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Reutlingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72760/1429145033) · Reutlingen, 72760, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pforzheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-75181/1427071733) · Pforzheim, 75181, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70565/1428774333) · Stuttgart, 70565, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Maulbronn-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-75433/1427073933) · Maulbronn, 75433, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ludwigsburg-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71634/1427807333) · Ludwigsburg, 71634, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Backnang-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71522/1426554133) · Backnang, 71522, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weinstadt-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71384/1429671433) · Weinstadt, 71384, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Remseck-am-Neckar-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71686/1428334633) · Remseck am Neckar, 71686, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Geislingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73312/1429121233) · Geislingen, 73312, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ludwigsburg-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71638/1427806533) · Ludwigsburg, 71638, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Esslingen-am-Neckar-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73728/1428769633) · Esslingen am Neckar, 73728, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Salach-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73084/1429096033) · Salach, 73084, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ostfildern-Ruit-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73760/1429170533) · Ostfildern-Ruit, 73760, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/WeilheimTeck-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73235/1429168533) · Weilheim/Teck, 73235, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weil-der-Stadt-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71263/1429159633) · Weil der Stadt, 71263, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Esslingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73733/1429157133) · Esslingen, 73733, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Sindelfingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71063/1428752433) · Sindelfingen, 71063, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/G%C3%A4rtringen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71116/1429123033) · Gärtringen, 71116, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Rutesheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71277/1429144233) · Rutesheim, 71277, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Sindelfingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71069/1429188833) · Sindelfingen, 71069, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70435/1429670933) · Stuttgart, 70435, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Gaildorf-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74405/1429253433) · Gaildorf, 74405, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wernau-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73249/1429165133) · Wernau, 73249, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Bad-Rappenau-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74906/1427920533) · Bad Rappenau, 74906, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Beilstein-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71717/1426545533) · Beilstein, 71717, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Eppingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-75031/1426563933) · Eppingen, 75031, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Wangen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70327/1429153033) · Stuttgart-Wangen, 70327, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leutenbach-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71397/1426548433) · Leutenbach, 71397, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Gomaringen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72810/1428768033) · Gomaringen, 72810, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70173/1429189633) · Stuttgart, 70173, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Bad-Cannstatt-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70374/1429162233) · Stuttgart-Bad Cannstatt, 70374, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wolfschlugen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72649/1429166733) · Wolfschlugen, 72649, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70178/1428764733) · Stuttgart, 70178, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Murr-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71711/1428334833) · Murr, 71711, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/OberderdingenFlehingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-75038/1428551833) · Oberderdingen/Flehingen, 75038, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/B%C3%B6blingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71032/1428746133) · Böblingen, 71032, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Heilbronn-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74081/1427919133) · Heilbronn, 74081, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Esslingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73728/1428742733) · Esslingen, 73728, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/N%C3%BCrtingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72622/1429190733) · Nürtingen, 72622, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kornwestheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70806/1429668333) · Kornwestheim, 70806, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Bad-Cannstatt-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70376/1429163133) · Stuttgart-Bad Cannstatt, 70376, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pforzheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-75173/1426427333) · Pforzheim, 75173, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Michelfeld-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74545/1429248633) · Michelfeld, 74545, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weissach-im-Tal-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71554/1426555533) · Weissach im Tal, 71554, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wendlingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73240/1429093933) · Wendlingen, 73240, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/B%C3%B6blingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71034/1429191133) · Böblingen, 71034, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leinfelden-Echterdingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70771/1429150733) · Leinfelden-Echterdingen, 70771, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Sachsenheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74343/1431433133) · Sachsenheim, 74343, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Metzingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72555/1429147933) · Metzingen, 72555, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/%C3%96hringen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74613/1426570833) · Öhringen, 74613, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70499/1427808433) · Stuttgart, 70499, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Bad-Urach-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72574/1429113633) · Bad Urach, 72574, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70173/1429192633) · Stuttgart, 70173, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Murrhardt-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71540/1429255333) · Murrhardt, 71540, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Obersulm-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74182/1426580133) · Obersulm, 74182, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Mutlangen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73557/1427947733) · Mutlangen, 73557, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Reutlingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72766/1429138133) · Reutlingen, 72766, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Laichingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-89150/1429097933) · Laichingen, 89150, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pliezhausen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72124/1429156333) · Pliezhausen, 72124, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/DettingenErms-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72581/1429167033) · Dettingen/Erms, 72581, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70186/1429171033) · Stuttgart, 70186, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Filderstadt-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70794/1428770333) · Filderstadt, 70794, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Aichtal-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72631/1428746633) · Aichtal, 72631, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Steinheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71711/1428333333) · Steinheim, 71711, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Friolzheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71292/1427073533) · Friolzheim, 71292, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70192/1429136433) · Stuttgart, 70192, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/S%C3%BCssen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73079/1429145433) · Süssen, 73079, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Plochingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73207/1429125933) · Plochingen, 73207, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Neckartenzlingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72654/1429125333) · Neckartenzlingen, 72654, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Bietigheim-Bissingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74321/1431431633) · Bietigheim-Bissingen, 74321, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Hall-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74523/1429250433) · Schwäbisch Hall, 74523, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/G%C3%B6ppigen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73033/1429190033) · Göppigen, 73033, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Heilbronn-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74074/1427916733) · Heilbronn, 74074, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leinfelden-Echterdingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70771/1428747433) · Leinfelden-Echterdingen, 70771, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ostfildern-Scharn_Park-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73760/1429172133) · Ostfildern Scharn.Park, 73760, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Waiblingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71332/1429670333) · Waiblingen, 71332, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Heslach-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70199/1428773633) · Stuttgart-Heslach, 70199, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ditzingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71254/1427824433) · Ditzingen, 71254, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Hemmingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71282/1427805833) · Hemmingen, 71282, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Altbach-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73776/1428744033) · Altbach, 73776, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Abstatt-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74232/1426550233) · Abstatt, 74232, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weinsberg-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74189/1426572133) · Weinsberg, 74189, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pforzheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-75179/1426426733) · Pforzheim, 75179, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leonberg-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71229/1429087433) · Leonberg, 71229, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Gm%C3%BCnd-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73529/1427945633) · Schwäbisch Gmünd, 73529, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/T%C3%BCbingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72072/1429188733) · Tübingen, 72072, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pforzheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-75179/1426425833) · Pforzheim, 75179, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Herrenberg-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71083/1429054633) · Herrenberg, 71083, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schwaigern-Massenbach-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74193/1427921733) · Schwaigern-Massenbach, 74193, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70437/1429666833) · Stuttgart, 70437, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Heilbronn-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74076/1427915833) · Heilbronn, 74076, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weil-im-Sch%C3%B6nbuch-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71093/1429054133) · Weil im Schönbuch, 71093, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Hall-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74523/1429256133) · Schwäbisch Hall, 74523, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Remseck-am-Neckar-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71686/1428333833) · Remseck am Neckar, 71686, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/G%C3%B6ppingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73037/1429146733) · Göppingen, 73037, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Besigheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74354/1431429833) · Besigheim, 74354, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70372/1429095433) · Stuttgart, 70372, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Brackenheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74336/1431437233) · Brackenheim, 74336, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Eningen-unter-Achalm-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72800/1429166033) · Eningen unter Achalm, 72800, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pforzheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-75177/1427074133) · Pforzheim, 75177, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wurmberg-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-75449/1427076233) · Wurmberg, 75449, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%B6gglingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73563/1427368833) · Mögglingen, 73563, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Tamm-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71732/1427821233) · Tamm, 71732, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70469/1429669133) · Stuttgart, 70469, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ludwigsburg-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71636/1427804933) · Ludwigsburg, 71636, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Degerloch-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70597/1428767633) · Stuttgart-Degerloch, 70597, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/%C3%96hringen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74613/1426568833) · Öhringen, 74613, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Winnenden-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71364/1426552233) · Winnenden, 71364, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Reutlingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72762/1429135433) · Reutlingen, 72762, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/T%C3%BCbingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72070/1429160733) · Tübingen, 72070, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Gemmrigheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74376/1431434433) · Gemmrigheim, 74376, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Obert%C3%BCrkheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70329/1428775433) · Stuttgart-Obertürkheim, 70329, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Renningen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71272/1429157833) · Renningen, 71272, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Reutlingen-Betzingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72770/1428750533) · Reutlingen-Betzingen, 72770, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kornwestheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70806/1429670133) · Kornwestheim, 70806, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/N%C3%BCrtingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72622/1428745233) · Nürtingen, 72622, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Steinenbronn-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71144/1429171733) · Steinenbronn, 71144, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/KirchheimTeck-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73230/1429132633) · Kirchheim/Teck, 73230, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/G%C3%B6ppingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73033/1429093233) · Göppingen, 73033, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kirchentellinsfurt-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72138/1429094833) · Kirchentellinsfurt, 72138, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/K%C3%B6ngen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73257/1429053333) · Köngen, 73257, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ludwigsburg-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71642/1428335033) · Ludwigsburg, 71642, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pforzheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-75175/1427074933) · Pforzheim, 75175, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ammerbuch-Pf%C3%A4ffingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72119/1429053633) · Ammerbuch-Pfäffingen, 72119, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Bretten-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-75015/1428550833) · Bretten, 75015, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Gammelshausen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73108/1429168933) · Gammelshausen, 73108, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kernen-im-Remstal-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71394/1429669733) · Kernen im Remstal, 71394, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Rechberghausen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73098/1428778033) · Rechberghausen, 73098, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schorndorf-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73614/1427947333) · Schorndorf, 73614, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/T%C3%BCbingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72072/1429137333) · Tübingen, 72072, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leonberg-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71229/1429159133) · Leonberg, 71229, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%BChlacker-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-75417/1427072433) · Mühlacker, 75417, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Sachsenheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74343/1431430533) · Sachsenheim, 74343, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Oberboihingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72644/1429158633) · Oberboihingen, 72644, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Markgr%C3%B6ningen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71706/1431431133) · Markgröningen, 71706, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Welzheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73642/1427944333) · Welzheim, 73642, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Fellbach-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70736/1429671933) · Fellbach, 70736, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ebersbach-a_d_Fils-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73061/1429096933) · Ebersbach a.d.Fils, 73061, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Calw-Hirsau-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-75365/1429169633) · Calw-Hirsau, 75365, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Heilbronn-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74078/1427921133) · Heilbronn, 74078, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-West-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70197/1429148933) · Stuttgart-West, 70197, BW · seit 2026-12-07
+- [Duales Bachelorstudium  BWL - International Business 2027](https://jobs.aldi-sued.de/Karriere/job/Murr-Duales-Bachelorstudium-BWL-International-Business-2027-BW-71711/1434054733) · Murr, 71711, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Esslingen-am-Neckar-Kassierer-%28mwd%29-BW-73728/1423948033) · Esslingen am Neckar, 73728, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Bad-Cannstatt-Kassierer-%28mwd%29-BW-70376/1457154833) · Stuttgart-Bad Cannstatt, 70376, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leonberg-Kassierer-%28mwd%29-BW-71229/1457127533) · Leonberg, 71229, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Waiblingen-Kassierer-%28mwd%29-BW-71332/1457447633) · Waiblingen, 71332, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%B6glingen-Kassierer-%28mwd%29-BW-71696/1458395933) · Möglingen, 71696, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Waiblingen-Kassierer-%28mwd%29-BW-71332/1463758633) · Waiblingen, 71332, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Neckartenzlingen-Kassierer-%28mwd%29-BW-72654/1454299733) · Neckartenzlingen, 72654, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Vaihingen-Kassierer-%28mwd%29-BW-70563/1461445133) · Stuttgart-Vaihingen, 70563, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Degerloch-Kassierer-%28mwd%29-BW-70597/1462901333) · Stuttgart-Degerloch, 70597, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Esslingen-Kassierer-%28mwd%29-BW-73728/1461463533) · Esslingen, 73728, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wolfschlugen-Kassierer-%28mwd%29-BW-72649/1406017733) · Wolfschlugen, 72649, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kernen-im-Remstal-Kassierer-%28mwd%29-BW-71394/1457445333) · Kernen im Remstal, 71394, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/DettingenErms-Kassierer-%28mwd%29-BW-72581/1438384433) · Dettingen/Erms, 72581, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/N%C3%BCrtingen-Kassierer-%28mwd%29-BW-72622/1395563633) · Nürtingen, 72622, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Kassierer-%28mwd%29-BW-70192/1449355533) · Stuttgart, 70192, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Kassierer-%28mwd%29-BW-70186/1446477433) · Stuttgart, 70186, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Michelfeld-Kassierer-%28mwd%29-BW-74545/1390276733) · Michelfeld, 74545, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Welzheim-Kassierer-%28mwd%29-BW-73642/1413813733) · Welzheim, 73642, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Plochingen-Kassierer-%28mwd%29-BW-73207/1460929033) · Plochingen, 73207, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weinstadt-Kassierer-%28mwd%29-BW-71384/1463754033) · Weinstadt, 71384, BW · seit 2026-12-07
+- [Lagermitarbeiter / Kommissionierer / Quereinsteiger (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Aichtal-Lagermitarbeiter-Kommissionierer-Quereinsteiger-%28mwd%29-BW-72631/1445887933) · Aichtal, 72631, BW · seit 2026-12-07
+- [Lagermitarbeiter / Kommissionierer / Quereinsteiger (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Aichtal-Lagermitarbeiter-Kommissionierer-Quereinsteiger-%28mwd%29-BW-72631/1461466433) · Aichtal, 72631, BW · seit 2026-12-07
+- [Minijob / Aushilfe Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Tamm-Minijob-Aushilfe-Backwaren-%28mwd%29-BW-71732/1460639433) · Tamm, 71732, BW · seit 2026-12-07
+- [Minijob / Aushilfe Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Bad-Rappenau-Minijob-Aushilfe-Backwaren-%28mwd%29-BW-74906/1446513433) · Bad Rappenau, 74906, BW · seit 2026-12-07
+- [Minijob / Aushilfe Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ludwigsburg-Minijob-Aushilfe-Backwaren-%28mwd%29-BW-71636/1460639333) · Ludwigsburg, 71636, BW · seit 2026-12-07
+- [Minijob / Aushilfe Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Remseck-am-Neckar-Minijob-Aushilfe-Backwaren-%28mwd%29-BW-71686/1461248533) · Remseck am Neckar, 71686, BW · seit 2026-12-07
+- [Minijob / Aushilfe Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Laichingen-Minijob-Aushilfe-Backwaren-%28mwd%29-BW-89150/1451143033) · Laichingen, 89150, BW · seit 2026-12-07
+- [Minijob / Aushilfe Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Laichingen-Minijob-Aushilfe-Verkauf-%28mwd%29-BW-89150/1451143833) · Laichingen, 89150, BW · seit 2026-12-07
+- [Minijob Lagermitarbeiter / Kommissionierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Aichtal-Minijob-Lagermitarbeiter-Kommissionierer-%28mwd%29-BW-72631/1463051133) · Aichtal, 72631, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-70435/1463477033) · Stuttgart, 70435, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Fellbach-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-70736/1463480533) · Fellbach, 70736, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Markgr%C3%B6ningen-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-71706/1440106333) · Markgröningen, 71706, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Neckartenzlingen-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-72654/1457165933) · Neckartenzlingen, 72654, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Filderstadt-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-70794/1391264233) · Filderstadt, 70794, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/DettingenErms-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-72581/1406006133) · Dettingen/Erms, 72581, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Degerloch-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-70597/1457165133) · Stuttgart-Degerloch, 70597, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/KirchheimTeck-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-73230/1442267133) · Kirchheim/Teck, 73230, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Sachsenheim-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-74343/1440120333) · Sachsenheim, 74343, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Fellbach-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-70736/1452192133) · Fellbach, 70736, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-70469/1455092133) · Stuttgart, 70469, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weinstadt-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-71384/1455092733) · Weinstadt, 71384, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Laichingen-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-89150/1451144333) · Laichingen, 89150, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Waiblingen-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-71332/1455091633) · Waiblingen, 71332, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Bad-Cannstatt-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-70376/1457154733) · Stuttgart-Bad Cannstatt, 70376, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Steinenbronn-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-71144/1460922533) · Steinenbronn, 71144, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kernen-im-Remstal-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-71394/1425148533) · Kernen im Remstal, 71394, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Laichingen-Mitarbeiter-Warenverr%C3%A4umung-Backwaren-%28mwd%29-BW-89150/1451144233) · Laichingen, 89150, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Remseck-am-Neckar-Mitarbeiter-Warenverr%C3%A4umung-Backwaren-%28mwd%29-BW-71686/1452191933) · Remseck am Neckar, 71686, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Gaildorf-Mitarbeiter-Warenverr%C3%A4umung-Backwaren-%28mwd%29-BW-74405/1412175433) · Gaildorf, 74405, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wolfschlugen-Mitarbeiter-Warenverr%C3%A4umung-Backwaren-%28mwd%29-BW-72649/1434441133) · Wolfschlugen, 72649, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/KirchheimTeck-Mitarbeiter-Warenverr%C3%A4umung-Backwaren-%28mwd%29-BW-73230/1442266233) · Kirchheim/Teck, 73230, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Mitarbeiter-Warenverr%C3%A4umung-Backwaren-%28mwd%29-BW-70173/1461449433) · Stuttgart, 70173, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-70186/1456090033) · Stuttgart, 70186, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-70173/1461250433) · Stuttgart, 70173, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/WeilheimTeck-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-73235/1441310433) · Weilheim/Teck, 73235, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Welzheim-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-73642/1450793433) · Welzheim, 73642, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Sachsenheim-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-74343/1440095133) · Sachsenheim, 74343, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Bretten-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-75015/1428199233) · Bretten, 75015, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Gm%C3%BCnd-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-73529/1450794133) · Schwäbisch Gmünd, 73529, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Hall-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-74523/1457227433) · Schwäbisch Hall, 74523, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schwaigern-Massenbach-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-74193/1240420901) · Schwaigern-Massenbach, 74193, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-70372/1456089233) · Stuttgart, 70372, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Remseck-am-Neckar-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-71686/1440019733) · Remseck am Neckar, 71686, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Gm%C3%BCnd-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-73529/1450795633) · Schwäbisch Gmünd, 73529, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Degerloch-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-70597/1456090433) · Stuttgart-Degerloch, 70597, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-70173/1456090233) · Stuttgart, 70173, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-70178/1461249633) · Stuttgart, 70178, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-70192/1456089533) · Stuttgart, 70192, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/OberderdingenFlehingen-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-75038/1428200533) · Oberderdingen/Flehingen, 75038, BW · seit 2026-12-07
+- [Nachwuchsführungskraft Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schorndorf-Nachwuchsf%C3%BChrungskraft-Verkauf-%28mwd%29-BW-73614/1450796133) · Schorndorf, 73614, BW · seit 2026-12-07
+- [Praktikum Schüler Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Hall-Praktikum-Sch%C3%BCler-Verkauf-%28mwd%29-BW-74523/1373707033) · Schwäbisch Hall, 74523, BW · seit 2026-12-07
+- [Praktikum Schüler Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Gaildorf-Praktikum-Sch%C3%BCler-Verkauf-%28mwd%29-BW-74405/1395549333) · Gaildorf, 74405, BW · seit 2026-12-07
+- [Regionalverkaufsleiter (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Aichtal-Regionalverkaufsleiter-%28mwd%29-BW-72631/1426037933) · Aichtal, 72631, BW · seit 2026-12-07
+- [Studentenjob Logistikzentrum (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Aichtal-Studentenjob-Logistikzentrum-%28mwd%29-BW-72631/1462908333) · Aichtal, 72631, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Gm%C3%BCnd-Studentenjob-Verkauf-%28mwd%29-BW-73529/1456951833) · Schwäbisch Gmünd, 73529, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leutenbach-Studentenjob-Verkauf-%28mwd%29-BW-71397/1458398233) · Leutenbach, 71397, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wernau-Studentenjob-Verkauf-%28mwd%29-BW-73249/1403393733) · Wernau, 73249, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Oberboihingen-Studentenjob-Verkauf-%28mwd%29-BW-72644/1421791533) · Oberboihingen, 72644, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Studentenjob-Verkauf-%28mwd%29-BW-70173/1461456933) · Stuttgart, 70173, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Remshalden-Studentenjob-Verkauf-%28mwd%29-BW-73630/1457092233) · Remshalden, 73630, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wolfschlugen-Studentenjob-Verkauf-%28mwd%29-BW-72649/1405990033) · Wolfschlugen, 72649, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kornwestheim-Studentenjob-Verkauf-%28mwd%29-BW-70806/1458504133) · Kornwestheim, 70806, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Waiblingen-Studentenjob-Verkauf-%28mwd%29-BW-71332/1455046533) · Waiblingen, 71332, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leingarten-Studentenjob-Verkauf-%28mwd%29-BW-74211/1408761533) · Leingarten, 74211, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%B6glingen-Studentenjob-Verkauf-%28mwd%29-BW-71696/1458396933) · Möglingen, 71696, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Studentenjob-Verkauf-%28mwd%29-BW-70565/1461458833) · Stuttgart, 70565, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Welzheim-Studentenjob-Verkauf-%28mwd%29-BW-73642/1456952633) · Welzheim, 73642, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Hemmingen-Studentenjob-Verkauf-%28mwd%29-BW-71282/1458504933) · Hemmingen, 71282, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leinfelden-Echterdingen-Studentenjob-Verkauf-%28mwd%29-BW-70771/1457119633) · Leinfelden-Echterdingen, 70771, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leinfelden-Echterdingen-Studentenjob-Verkauf-%28mwd%29-BW-70771/1454656333) · Leinfelden-Echterdingen, 70771, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Studentenjob-Verkauf-%28mwd%29-BW-70469/1455044633) · Stuttgart, 70469, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Studentenjob-Verkauf-%28mwd%29-BW-70437/1455048333) · Stuttgart, 70437, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/%C3%96hringen-Studentenjob-Verkauf-%28mwd%29-BW-74613/1456107433) · Öhringen, 74613, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Fellbach-Studentenjob-Verkauf-%28mwd%29-BW-70736/1453875133) · Fellbach, 70736, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weinstadt-Studentenjob-Verkauf-%28mwd%29-BW-71384/1455049733) · Weinstadt, 71384, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Studentenjob-Verkauf-%28mwd%29-BW-70435/1463481633) · Stuttgart, 70435, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/G%C3%B6ppingen-Studentenjob-Verkauf-%28mwd%29-BW-73037/1390019033) · Göppingen, 73037, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Hall-Studentenjob-Verkauf-%28mwd%29-BW-74523/1456948733) · Schwäbisch Hall, 74523, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kernen-im-Remstal-Studentenjob-Verkauf-%28mwd%29-BW-71394/1455043333) · Kernen im Remstal, 71394, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Gm%C3%BCnd-Studentenjob-Verkauf-%28mwd%29-BW-73529/1457092833) · Schwäbisch Gmünd, 73529, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Gaildorf-Studentenjob-Verkauf-%28mwd%29-BW-74405/1389174633) · Gaildorf, 74405, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kornwestheim-Studentenjob-Verkauf-%28mwd%29-BW-70806/1455045433) · Kornwestheim, 70806, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/S%C3%BCssen-Studentenjob-Verkauf-%28mwd%29-BW-73079/1445617733) · Süssen, 73079, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Abstatt-Studentenjob-Verkauf-%28mwd%29-BW-74232/1453888933) · Abstatt, 74232, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Verk%C3%A4ufer-%28mwd%29-BW-70173/1462983633) · Stuttgart, 70173, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leinfelden-Echterdingen-Verk%C3%A4ufer-%28mwd%29-BW-70771/1457164233) · Leinfelden-Echterdingen, 70771, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kernen-im-Remstal-Verk%C3%A4ufer-%28mwd%29-BW-71394/1463762133) · Kernen im Remstal, 71394, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wernau-Verk%C3%A4ufer-%28mwd%29-BW-73249/1442266033) · Wernau, 73249, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Heslach-Verk%C3%A4ufer-%28mwd%29-BW-70199/1462914033) · Stuttgart-Heslach, 70199, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Verk%C3%A4ufer-%28mwd%29-BW-70437/1425960133) · Stuttgart, 70437, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%B6glingen-Verk%C3%A4ufer-%28mwd%29-BW-71696/1457091933) · Möglingen, 71696, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Fellbach-Verk%C3%A4ufer-%28mwd%29-BW-70736/1453879433) · Fellbach, 70736, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Verk%C3%A4ufer-%28mwd%29-BW-70178/1461439433) · Stuttgart, 70178, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Vaihingen-Verk%C3%A4ufer-%28mwd%29-BW-70563/1462939533) · Stuttgart-Vaihingen, 70563, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Vaihingen-an-der-Enz-Verk%C3%A4ufer-%28mwd%29-BW-71665/1444845833) · Vaihingen an der Enz, 71665, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Maulbronn-Verk%C3%A4ufer-%28mwd%29-BW-75433/1457516833) · Maulbronn, 75433, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ludwigsburg-Verk%C3%A4ufer-%28mwd%29-BW-71634/1431966533) · Ludwigsburg, 71634, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pliezhausen-Verk%C3%A4ufer-%28mwd%29-BW-72124/1429627333) · Pliezhausen, 72124, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leinfelden-Echterdingen-Verk%C3%A4ufer-%28mwd%29-BW-70771/1457119433) · Leinfelden-Echterdingen, 70771, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Bietigheim-Bissingen-Verk%C3%A4ufer-%28mwd%29-BW-74321/1444841533) · Bietigheim-Bissingen, 74321, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Oberboihingen-Verk%C3%A4ufer-%28mwd%29-BW-72644/1421777533) · Oberboihingen, 72644, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-West-Verk%C3%A4ufer-%28mwd%29-BW-70197/1462981333) · Stuttgart-West, 70197, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Steinenbronn-Verk%C3%A4ufer-%28mwd%29-BW-71144/1434653633) · Steinenbronn, 71144, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%B6gglingen-Verk%C3%A4ufer-%28mwd%29-BW-73563/1452948333) · Mögglingen, 73563, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Verk%C3%A4ufer-%28mwd%29-BW-70469/1455007933) · Stuttgart, 70469, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ditzingen-Verk%C3%A4ufer-%28mwd%29-BW-71254/1458510233) · Ditzingen, 71254, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%BChlacker-Verk%C3%A4ufer-%28mwd%29-BW-75417/1460658333) · Mühlacker, 75417, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Gaildorf-Verk%C3%A4ufer-%28mwd%29-BW-74405/1428192133) · Gaildorf, 74405, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Salach-Verk%C3%A4ufer-%28mwd%29-BW-73084/1443625033) · Salach, 73084, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Winnenden-Verk%C3%A4ufer-%28mwd%29-BW-71364/1440076233) · Winnenden, 71364, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ludwigsburg-Verk%C3%A4ufer-%28mwd%29-BW-71638/1431967233) · Ludwigsburg, 71638, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/%C3%96hringen-Verk%C3%A4ufer-%28mwd%29-BW-74613/1456105633) · Öhringen, 74613, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Verk%C3%A4ufer-%28mwd%29-BW-70565/1462926033) · Stuttgart, 70565, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kornwestheim-Verk%C3%A4ufer-%28mwd%29-BW-70806/1454826933) · Kornwestheim, 70806, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weinstadt-Verk%C3%A4ufer-%28mwd%29-BW-71384/1455007333) · Weinstadt, 71384, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Waiblingen-Verk%C3%A4ufer-%28mwd%29-BW-71332/1454828133) · Waiblingen, 71332, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Gm%C3%BCnd-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-73529/1446515333) · Schwäbisch Gmünd, 73529, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/WeilheimTeck-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-73235/1425599233) · Weilheim/Teck, 73235, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Beilstein-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-71717/1397214233) · Beilstein, 71717, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wernau-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-73249/1441258233) · Wernau, 73249, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/KirchheimTeck-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-73230/1442267633) · Kirchheim/Teck, 73230, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/%C3%96hringen-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-74613/1439964733) · Öhringen, 74613, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Gaildorf-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-74405/1428191933) · Gaildorf, 74405, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Winnenden-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-71364/1438980733) · Winnenden, 71364, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-West-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-70197/1405971533) · Stuttgart-West, 70197, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Remseck-am-Neckar-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-71686/1439953233) · Remseck am Neckar, 71686, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/KirchheimTeck-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-73230/1442270133) · Kirchheim/Teck, 73230, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-70178/1434664033) · Stuttgart, 70178, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Salach-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-73084/1442266133) · Salach, 73084, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Abstatt-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-74232/1397223333) · Abstatt, 74232, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Heslach-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-70199/1405973733) · Stuttgart-Heslach, 70199, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Lauffen-am-Neckar-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-74348/1386897833) · Lauffen am Neckar, 74348, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-70372/1454188933) · Stuttgart, 70372, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Gm%C3%BCnd-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-73529/1444843933) · Schwäbisch Gmünd, 73529, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Waiblingen-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-71332/1463481833) · Waiblingen, 71332, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Degerloch-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BY-70597/1442318833) · Stuttgart-Degerloch, 70597, BY · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Mutlangen-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-73557/1451752533) · Mutlangen, 73557, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%B6gglingen-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-73563/1437410133) · Mögglingen, 73563, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Hall-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-74523/1405020833) · Schwäbisch Hall, 74523, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Brackenheim-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-74336/1378946133) · Brackenheim, 74336, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Bietigheim-Bissingen-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-74321/1444843033) · Bietigheim-Bissingen, 74321, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Hall-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-74523/1389934433) · Schwäbisch Hall, 74523, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-70565/1434663833) · Stuttgart, 70565, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-70173/1420183833) · Stuttgart, 70173, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Vaihingen-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-70563/1420174833) · Stuttgart-Vaihingen, 70563, BW · seit 2026-12-07
+- [Verkäufer mit Filialverantwortung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weinstadt-Verk%C3%A4ufer-mit-Filialverantwortung-%28mwd%29-BW-71384/1463482333) · Weinstadt, 71384, BW · seit 2026-12-07
 
 ### Alexander-Stift - Dienste für Senioren gGmbH
 
@@ -220,6 +636,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Praktikum / Internship Produktmanagement Vacuum Cleaners Professional](https://careers.kaercher.com/job/Winnenden-Praktikum-Internship-Produktmanagement-Vacuum-Cleaners-Professional-71364/1364993155) · Winnenden, DE, 71364 · seit 2026-11-17
 - [Praktikum / Internship Software-Testing](https://careers.kaercher.com/job/Winnenden-Praktikum-Internship-Software-Testing-71364/1365009955) · Winnenden, DE, 71364 · seit 2026-11-08
 - [Praktikum / Internship User Interface Design](https://careers.kaercher.com/job/Winnenden-Praktikum-Internship-User-Interface-Design-71364/1378397555) · Winnenden, DE, 71364 · seit 2026-11-25
+- [Praktikum Einkauf / Internship Sourcing Procurement](https://careers.kaercher.com/job/Winnenden-Praktikum-Einkauf-Internship-Sourcing-Procurement-71364/1379935055) · Winnenden, DE, 71364 · seit 2026-12-07
 - [Praktikum im Bereich Materialwirtschaft / Internship Material Management](https://careers.kaercher.com/job/Schwaikheim-Praktikum-im-Bereich-Materialwirtschaft-Internship-Material-Management-71409/1377341455) · Schwaikheim, DE, 71409 · seit 2026-11-17
 - [Praktikum im Bereich Technische Kommunikation / Internship Technical Communication](https://careers.kaercher.com/job/Schwaikheim-Praktikum-im-Bereich-Technische-Kommunikation-Internship-Technical-Communication-71409/1379320555) · Schwaikheim, DE, 71409 · seit 2026-12-03
 - [Praktikum im Serviceinnendienst / Internship Customer Service](https://careers.kaercher.com/job/Schwaikheim-Praktikum-im-Serviceinnendienst-Internship-Customer-Service-71409/1373102755) · Schwaikheim, DE, 71409 · seit 2026-11-08
@@ -242,7 +659,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Senior Innovation Manager (m/w/d)](https://careers.kaercher.com/job/Winnenden-Senior-Innovation-Manager-%28mwd%29-71364/1363017155) · Winnenden, DE, 71364 · seit 2026-11-08
 - [Senior Software Engineer - Kärcher Connected Cleaning (m/w/d)](https://careers.kaercher.com/job/Schwaikheim-Senior-Software-Engineer-K%C3%A4rcher-Connected-Cleaning-%28mwd%29-71409/1350198855) · Schwaikheim, DE, 71409 · seit 2026-11-19
 - [Servicetechniker (m/w/d) (Norddeutschland)](https://careers.kaercher.com/job/Schwaikheim-&-Norddeutschland-Servicetechniker-%28mwd%29-%28Norddeutschland%29-71409/1376333855) · Schwaikheim & Norddeutschland, DE, 71409 · seit 2026-12-04
-- [Stützpunktmonteur (m/w/d) (Norddeutschland)](https://careers.kaercher.com/job/Schwaikheim-&-Norddeutschland-St%C3%BCtzpunktmonteur-%28mwd%29-%28Norddeutschland%29-71409/1376333855) · Schwaikheim & Norddeutschland, DE, 71409 · seit 2026-11-17
 - [Systemingenieur Elektronik (m/w/d) - Consumer Products](https://careers.kaercher.com/job/Winnenden-Systemingenieur-Elektronik-%28mwd%29-Consumer-Products-71364/1375855155) · Winnenden, DE, 71364 · seit 2026-11-08
 - [Teamleiter (m/w/d) Digital Sales & Bestandskundenbetreuung (B2B)](https://careers.kaercher.com/job/Winnenden-Teamleiter-%28mwd%29-Digital-Sales-&-Bestandskundenbetreuung-%28B2B%29-71364/1369858855) · Winnenden, DE, 71364 · seit 2026-11-26
 - [Technical Trainer (m/w/d) Mobile Infrastruktursysteme](https://careers.kaercher.com/job/Schwaikheim-Technical-Trainer-%28mwd%29-Mobile-Infrastruktursysteme-71409/1346784455) · Schwaikheim, DE, 71409 · seit 2026-11-26
@@ -398,6 +814,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 
 - [Ausbildung zum Automobilkaufmann (m/w/d) für Renault und Dacia 2027 - mehrere Standorte](https://join.com/companies/mulfinger/16983464-ausbildung-zum-automobilkaufmann-m-w-d-fuer-renault-und-dacia-2027-mehrere-standorte) · 71522 Backnang de · seit 2026-11-24
 - [Ausbildung zum/zur Kfz-Mechatroniker*in (m/w/d)](https://join.com/companies/mulfinger/17002753-ausbildung-zum-zur-kfz-mechatroniker-in-m-w-d) · Schorndorf de · seit 2026-12-01
+- [Garantiesachbearbeiter (m/w/d)](https://join.com/companies/mulfinger/17020947-garantiesachbearbeiter-m-w-d) · 71522 Backnang de · seit 2026-12-07
 - [Garantiesachbearbeiter (m/w/d)](https://join.com/companies/mulfinger/16986876-garantiesachbearbeiter-m-w-d) · 71522 Backnang de · seit 2026-11-25
 - [Gewerbekundenverkäufer (m/w/d) für Renault&Dacia](https://join.com/companies/mulfinger/16999067-gewerbekundenverkaeufer-m-w-d-fuer-renault-und-dacia) · 71522 Backnang de · seit 2026-11-30
 
@@ -413,7 +830,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [AWO Kinderhaus Eselsohr sucht begleitende Integrationsfachkraft  (m/w/d) ab sofort](https://rems-murr-jobs.de/job/awo-kinderhaus-eselsohr-sucht-begleitende-integrationsfachkraft-mwd-ab-sofort-1802104) · 70736 Fellbach Baden-Württemberg DE · seit 2026-12-04
 - [AWO Kinderhaus Purzelbaum sucht begleitende Integrationsfachkraft  (m/w/d) zum nächstmöglichen Zeitpunkt](https://rems-murr-jobs.de/job/awo-kinderhaus-purzelbaum-sucht-begleitende-integrationsfachkraft-mwd-zum-naechstmoeglichen-1416943) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-11-22
 - [AWO Kinderhaus Purzelbaum sucht FSJ (m/w/d) ab 01.03.2027](https://rems-murr-jobs.de/job/awo-kinderhaus-purzelbaum-sucht-fsj-mwd-ab-01032027-1392351) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-11-30
-- [AWO Kinderhaus Purzelbaum sucht pädagogische Fachkraft / Gruppenleitung (m/w/d) für die Kindergartengruppe 80 % ab sofort](https://rems-murr-jobs.de/job/awo-kinderhaus-purzelbaum-sucht-paedagogische-fachkraft-gruppenleitung-mwd-fuer-die-1200041) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-11-30
 - [AWO Kinderhaus Purzelbaum sucht pädagogische Integrationsfachkraft  (m/w/d) zum nächstmöglichen Zeitpunkt](https://rems-murr-jobs.de/job/awo-kinderhaus-purzelbaum-sucht-paedagogische-integrationsfachkraft-mwd-zum-naechstmoeglichen-1425675) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-11-22
 - [AWO Kinderhaus Zipfelbach sucht pädagogische Integrationsfachkraft  (m/w/d) ab sofort](https://rems-murr-jobs.de/job/awo-kinderhaus-zipfelbach-sucht-paedagogische-integrationsfachkraft-mwd-ab-sofort-1416944) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-04
 
@@ -512,6 +928,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Head of Talent Acquisition, Engagement & Internal Communication (m/f/d)](https://dbaudio.wd103.myworkdayjobs.com/de-DE/dbaudiotechnik-careers-de/job/Headquarters-Backnang-Eugen-Adolff-Strae/Head-of-Talent-Acquisition--Engagement---Internal-Communication_REQ_2026_00000203-1) · Headquarters (Backnang, Eugen-Adolff-Straße) Deutschland · seit 2026-11-18
 - [IT Security Specialist (w/m/d)](https://dbaudio.wd103.myworkdayjobs.com/de-DE/dbaudiotechnik-careers-de/job/Headquarters-Backnang-Eugen-Adolff-Strae/IT-Security-Specialist--w-m-d-_REQ_2026_00000180) · Headquarters (Backnang, Eugen-Adolff-Straße) Deutschland · seit 2026-11-18
 - [Materialdisponent im Bereich Produktion (m/w/d)](https://dbaudio.wd103.myworkdayjobs.com/de-DE/dbaudiotechnik-careers-de/job/Headquarters-Backnang-Eugen-Adolff-Strae/Materialdisponent-im-Bereich-Produktion--m-w-d-_REQ_2026_00000199) · Headquarters (Backnang, Eugen-Adolff-Straße) Deutschland · seit 2026-11-18
+- [Praktikum People & Recruiting (m/w/d)](https://dbaudio.wd103.myworkdayjobs.com/de-DE/dbaudiotechnik-careers-de/job/Headquarters-Backnang-Eugen-Adolff-Strae/Praktikum-People---Recruiting--m-w-d-_REQ_2026_00000208) · Headquarters (Backnang, Eugen-Adolff-Straße) Deutschland · seit 2026-12-07
 - [Schulpraktika und Umschulungen](https://dbaudio.wd103.myworkdayjobs.com/de-DE/dbaudiotechnik-careers-de/job/Headquarters-Backnang-Eugen-Adolff-Strae/Initiativ---Schulpraktika-und-Umschulungen_REQ_2026_00000032) · Headquarters (Backnang, Eugen-Adolff-Straße) Deutschland · seit 2026-11-18
 - [Senior Recruiter (w/m/d)](https://dbaudio.wd103.myworkdayjobs.com/de-DE/dbaudiotechnik-careers-de/job/Headquarters-Backnang-Eugen-Adolff-Strae/Senior-Recruiter--w-m-d-_REQ_2026_00000088) · Headquarters (Backnang, Eugen-Adolff-Straße) Deutschland · seit 2026-11-20
 
@@ -954,6 +1371,8 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Warenverräumer (w/m/d) 3 Std./Wo. in 75015 Bretten](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-75015-bretten/265462) · 75015 Bretten DE · seit 2026-11-25
 - [Warenverräumer (w/m/d) 3 Std./Wo. in 75015 Bretten](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-75015-bretten/256967) · 75015 Bretten DE · seit 2026-11-25
 - [Warenverräumer (w/m/d) 3-6 Std./Wo. in 72760 Reutlingen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-6-std-wo-in-72760-reutlingen/274784) · 72760 Reutlingen DE · seit 2026-12-05
+- [Warenverräumer (w/m/d) 4 Std./Wo. in 71254 Ditzingen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-4-std-wo-in-71254-ditzingen/275169) · 71254 Ditzingen DE · seit 2026-12-07
+- [Warenverräumer (w/m/d) 6 Std./Wo. in 72070 Tübingen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-6-std-wo-in-72070-tuebingen/274453) · 72070 Tübingen DE · seit 2026-12-07
 - [Warenverräumer (w/m/d) 6 Std./Wo. in 72810 Gomaringen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-6-std-wo-in-72810-gomaringen/266394) · 72810 Gomaringen DE · seit 2026-12-02
 
 ### Dres. Gaa GbR
@@ -1003,15 +1422,21 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Sachbearbeiter Vertrieb Elektrotechnik (m/w/d)](https://jobs.loeffelhardt.de/jobs/68137321/Sachbearbeiter-Vertrieb-Elektrotechnik-m-w-d-) · 71083 Herrenberg Baden-Württemberg Deutschland · seit 2026-11-08
 - [Sachbearbeiter Vertrieb Elektrotechnik (m/w/d) mit Schwerpunkt Licht](https://jobs.loeffelhardt.de/jobs/67625162/Sachbearbeiter-Vertrieb-Elektrotechnik-m-w-d-mit-Schwerpunkt-Licht) · Heilbronn Baden-Württemberg Deutschland · seit 2026-11-08
 
+### Etzel & Kollegen, Rechtsanwälte
+
+- [Rechtsanwaltsfachangestellte/r in Teilzeit in Nürtingen](https://neckarfilsjobs.de/job/rechtsanwaltsfachangestellter-teilzeit-nuertingen-1808361) · 72 Nürtingen Baden-Württemberg DE · seit 2026-12-07
+
 ### Eugen Fahrion GmbH & Co. KG
 
 - [Liebevolle/r Tagesmutter/Tagesvater](https://rems-murr-jobs.de/job/liebevoller-tagesmuttertagesvater-1806106) · Kaisersbach Baden-Württemberg DE · seit 2026-12-04
 
 ### Evang. Kirchenbezirk Waiblingen - Geschäftsstelle Kita
 
+- [Erzieher*in (m/w/d) – 46 % - Ev. Kindergarten "Geschwister Scholl" - Backnang](https://rems-murr-jobs.de/job/erzieherin-mwd-46-ev-kindergarten-geschwister-scholl-backnang-1812198) · 71 Backnang Baden-Württemberg DE · seit 2026-12-07
 - [Erzieher*in (m/w/d) – 60 % - Ev. Kindergarten ERBSTETTEN - 71576 Burgstetten](https://rems-murr-jobs.de/job/erzieherin-mwd-60-ev-kindergarten-erbstetten-71576-burgstetten-1811204) · 71 Burgstetten Baden-Württemberg DE · seit 2026-11-22
 - [Freiwilliges Soziales Jahr - FSJ - BFD – Bundesfreiwilligendienst - ab September 2026 – Kita / Kindergarten](https://rems-murr-jobs.de/job/freiwilliges-soziales-jahr-fsj-bfd-bundesfreiwilligendienst-ab-september-2026-kita-kindergarten-1802594) · Waiblingen Baden-Württemberg DE / 71364 Winnenden Baden-Württemberg DE / 71 Korb Baden-Württemberg DE / 71 Weinstadt Baden-Württemberg DE · seit 2026-12-04
 - [Kindergartenleitung - Erzieher/in (m/w/d) - Ev. Kindergarten Hohenacker - Leitung](https://rems-murr-jobs.de/job/kindergartenleitung-erzieherin-mwd-ev-kindergarten-hohenacker-leitung-1810332) · 71336 Waiblingen Baden-Württemberg DE · seit 2026-11-21
+- [PiA - Praxisintegrierte Ausbildung zur/zum Erzieher*in (m/w/d) - Sept. 27](https://rems-murr-jobs.de/job/pia-praxisintegrierte-ausbildung-zurzum-erzieherin-mwd-sept-27-1812215) · 71332 Waiblingen Baden-Württemberg DE · seit 2026-12-07
 - [Pädagogische Fachkraft - Erzieher*in  (m/w/d) - Fröbelkindergarten - Kindergartengruppe](https://rems-murr-jobs.de/job/paedagogische-fachkraft-erzieherin-mwd-froebelkindergarten-kindergartengruppe-1580692) · 71404 Korb Baden-Württemberg DE · seit 2026-12-06
 - [Pädagogische Fachkraft / Erzieher*in (m/w/d) - Ev. "Marie Huzel Kindergarten" – Winnenden](https://rems-murr-jobs.de/job/paedagogische-fachkraft-erzieherin-mwd-ev-marie-huzel-kindergarten-winnenden-1811849) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-27
 
@@ -1142,6 +1567,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 
 ### Gemeinde Remshalden
 
+- [Bundesfreiwilligendienst (m/w/d) für den Aktivspielplatz und das Jugendhaus](https://rems-murr-jobs.de/job/bundesfreiwilligendienst-mwd-fuer-den-aktivspielplatz-und-das-jugendhaus-1812195) · 73630 Remshalden Baden-Württemberg DE · seit 2026-12-07
 - [Einführungspraktikum im Rahmen des Studiums B.A. Public Management (m/w/d)](https://rems-murr-jobs.de/job/einfuehrungspraktikum-im-rahmen-des-studiums-ba-public-management-mwd-1803787) · 73 Remshalden Baden-Württemberg DE · seit 2026-12-04
 - [Fachkraft (m/w/d) für Abwassertechnik](https://rems-murr-jobs.de/job/fachkraft-mwd-fuer-abwassertechnik-1801223) · 73630 Remshalden Baden-Württemberg DE · seit 2026-12-04
 - [Freiwilliges Soziales Jahr (m/w/d)](https://rems-murr-jobs.de/job/freiwilliges-soziales-jahr-mwd-1797192) · 73630 Remshalden Baden-Württemberg DE · seit 2026-12-04
@@ -1369,27 +1795,31 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Serviceassistent (m/w/d)](https://ats.sopea-hr.com/ats/JobAd?Job=0629314587) · 71063 Sindelfingen BW DE · seit 2026-11-24
 - [Serviceassistent Audi (m/w/d)](https://ats.sopea-hr.com/ats/JobAd?Job=3764925018) · 70734 Fellbach BW DE · seit 2026-11-30
 - [Serviceberater VW (m/w/d)](https://ats.sopea-hr.com/ats/JobAd?Job=5173094628) · 73037 Göppingen BW DE · seit 2026-11-25
+- [Verkaufsberater Neuwagen Geely (m/w/d)](https://ats.sopea-hr.com/ats/JobAd?Job=4283061975) · 72770 Reutlingen BW DE · seit 2026-12-07
 - [Verkaufsberater VW Nutzfahrzeuge (m/w/d)](https://ats.sopea-hr.com/ats/JobAd?Job=4271890635) · 75172 Pforzheim BW DE · seit 2026-11-26
 - [Verkaufsleiter Neuwagen Geely (m/w/d)](https://ats.sopea-hr.com/ats/JobAd?Job=2849105736) · 71634 Ludwigsburg BW DE / 71636 Ludwigsburg BW DE / 71063 Sindelfingen BW DE / 73614 Schorndorf BW DE / 73037 Göppingen BW DE / 73240 Wendlingen BW DE / 73037 Göppingen BW DE / 73734 Esslingen BW DE / · seit 2026-11-27
 
 ### Harro Höfliger Verpackungsmaschinen GmbH
 
-- [Abschlussarbeit im Bereich Nachhaltigkeitsmanagement](https://hoefliger.com/karriere/stellenangebote/abschlussarbeit-im-bereich-nachhaltigkeitsmanagement) · Allmersbach · seit 2026-11-08
 - [Ausbildung zum Elektroniker für Automatisierungstechnik (m/w/d) 2027](https://hoefliger.com/karriere/stellenangebote/ausbildung-zum-elektroniker-fuer-automatisierungstechnik-m-w-d-2027) · Allmersbach · seit 2026-12-03
 - [Ausbildung zum Mechatroniker (m/w/d) 2027](https://hoefliger.com/karriere/stellenangebote/ausbildung-zum-mechatroniker-m-w-d-2027) · Allmersbach · seit 2026-12-01
+- [Controls Engineer - HMI/SCADA/MES Rockwell (m/w/d)](https://hoefliger.com/karriere/stellenangebote/controls-engineer-hmi-scada-mes-rockwell-m-w-d) · Oppenweiler · seit 2026-12-07
 - [Duales Studium: Informatik (B.Sc.) - Schwerpunkt Angewandte Informatik 2027](https://hoefliger.com/karriere/stellenangebote/duales-studium-informatik-b-sc-schwerpunkt-angewandte-informatik-2027) · Allmersbach · seit 2026-11-08
 - [Duales Studium: Informatik (B.Sc.) - Schwerpunkt Cyber Security 2027](https://hoefliger.com/karriere/stellenangebote/duales-studium-informatik-b-sc-schwerpunkt-cyber-security-2027) · Allmersbach · seit 2026-11-08
 - [Duales Studium: Informatik (B.Sc.) - Schwerpunkt Künstliche Intelligenz 2027](https://hoefliger.com/karriere/stellenangebote/duales-studium-informatik-b-sc-schwerpunkt-kuenstliche-intelligenz-2027) · Allmersbach · seit 2026-11-08
 - [Duales Studium: Ulmer Modell: Maschinenbau + Industriemechaniker (m/w/d) 2027](https://hoefliger.com/karriere/stellenangebote/duales-studium-ulmer-modell-maschinenbau-industriemechaniker-m-w-d-2027) · Allmersbach · seit 2026-12-04
 - [Duales Studium: Wirtschaftsingenieurwesen (B.Eng.) - Schwerpunkt IPL 2027](https://hoefliger.com/karriere/stellenangebote/duales-studium-wirtschaftsingenieurwesen-b-eng-schwerpunkt-ipl-2027) · Allmersbach · seit 2026-12-03
 - [Instandhaltungstechniker (m/w/d)](https://hoefliger.com/karriere/stellenangebote/instandhaltungstechniker-m-w-d) · Deutschlandweit · seit 2026-11-30
+- [Konstrukteur Installationstechnik (m/w/d)](https://hoefliger.com/karriere/stellenangebote/konstrukteur-installationstechnik-m-w-d) · Backnang · seit 2026-12-07
 - [Masterarbeit: KI-gestützte Erstellung von Budgetangeboten für Plattformmaschinen im Vertrieb](https://hoefliger.com/karriere/stellenangebote/masterarbeit-ki-gestuetzte-erstellung-von-budgetangeboten-fuer-plattformmaschinen-im-vertrieb) · Allmersbach · seit 2026-11-24
-- [Mechaniker / Mechatroniker Sondermaschinenbau (m/w/d)](https://hoefliger.com/karriere/stellenangebote/mechaniker-mechatroniker-sondermaschinenbau-m-w-d) · Backnang · seit 2026-12-06
+- [Mechaniker / Mechatroniker Sondermaschinenbau (m/w/d)](https://hoefliger.com/karriere/stellenangebote/mechaniker-mechatroniker-sondermaschinenbau-m-w-d) · Schlierbach · seit 2026-12-06
 - [Mechaniker / Mechatroniker Sondermaschinenbau (m/w/d)](https://hoefliger.com/karriere/stellenangebote/mechaniker-mechatroniker-sondermaschinenbau-m-w-d-2) · Schlierbach · seit 2026-12-06
 - [Mitarbeiter in der Qualitätssicherung / Messtechniker (m/w/d)](https://hoefliger.com/karriere/stellenangebote/mitarbeiter-in-der-qualitaetssicherung-messtechniker-m-w-d) · Aspach · seit 2026-12-06
+- [Sachbearbeiter Kreditorenbuchhaltung (m/w/d) - Vollzeit, befristet auf 2 Jahre](https://hoefliger.com/karriere/stellenangebote/sachbearbeiter-kreditorenbuchhaltung-m-w-d-vollzeit-befristet-auf-2-jahre) · Allmersbach · seit 2026-12-07
 - [SAP Basis Administrator (m/w/d)](https://hoefliger.com/karriere/stellenangebote/sap-basis-administrator-m-w-d) · Allmersbach · seit 2026-12-06
 - [Servicemonteur Maschinenbau 200-Tage (m/w/d)](https://hoefliger.com/karriere/stellenangebote/servicemonteur-maschinenbau-200-tage-m-w-d) · Deutschlandweit · seit 2026-12-03
 - [Teamleiter Facility Management (m/w/d)](https://hoefliger.com/karriere/stellenangebote/teamleiter-facility-management-m-w-d) · Allmersbach · seit 2026-12-06
+- [Werksmitarbeiter Logistik & Produktion / Zerspanungsmechaniker (m/w/d)](https://hoefliger.com/karriere/stellenangebote/werksmitarbeiter-logistik-produktion-zerspanungsmechaniker-m-w-d) · Schlierbach · seit 2026-12-07
 - [Werkstudent (m/w/d) im Bereich Arbeitssicherheit](https://hoefliger.com/karriere/stellenangebote/werkstudent-m-w-d-im-bereich-arbeitssicherheit) · Allmersbach · seit 2026-11-08
 - [Werkstudent (m/w/d) in der Kreditorenbuchhaltung](https://hoefliger.com/karriere/stellenangebote/werkstudent-m-w-d-in-der-kreditorenbuchhaltung) · Allmersbach · seit 2026-12-06
 
@@ -1470,8 +1900,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 ### iits-consulting
 
 - [(Senior) Technical Cloud Customer Success Engineer (all genders) – 100 % Remote](https://iits.jobs.personio.de/job/2492623) · Remote Deutschland · seit 2026-11-21
-- [Mid Level Cloud Engineer (all genders) - 100 % Remote](https://iits.jobs.personio.de/job/2745503) · Remote Deutschland · seit 2026-11-21
-- [Senior DevOps/Cloud Engineer (all genders) - 100 % Remote](https://iits.jobs.personio.de/job/1224243) · Remote Deutschland · seit 2026-11-21
 - [Senior DevOps/Cloud Engineer GCP (all genders) - 100 % Remote](https://iits.jobs.personio.de/job/2124801) · Remote Deutschland · seit 2026-11-21
 - [Senior Fullstack Engineer (all genders) mit Fokus C# / React (all genders) - 100 % Remote](https://iits.jobs.personio.de/job/2887884) · Remote Deutschland · seit 2026-11-21
 
@@ -1623,18 +2051,17 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Praktikant Kampagnenmanagement (m/w/d)](https://jobs.kaufland.de/jobs/praktikant-kampagnenmanagement-m-w-d-heilbronn-406861) · 74072 Heilbronn DE · seit 2026-11-22
 - [Praktikant Marketing International - Marktforschung / Category Management (m/w/d)](https://jobs.kaufland.de/jobs/praktikant-marketing-international-marktforschung-category-management-m-w-d-heilbronn-412429) · 74072 Heilbronn DE · seit 2026-11-22
 - [Praktikant Marktforschung / Customer Insights (m/w/d)](https://jobs.kaufland.de/jobs/praktikant-marktforschung-customer-insights-m-w-d-heilbronn-413224) · 74072 Heilbronn DE · seit 2026-11-22
-- [Praktikant Venture Building (m/w/d)](https://jobs.kaufland.de/jobs/praktikant-venture-building-m-w-d-heilbronn-398178) · 74072 Heilbronn DE · seit 2026-11-22
 - [Rechtsreferendar - Rechtsanwalts-/Wahlstation Recht und Governance (m/w/d)](https://jobs.kaufland.de/jobs/rechtsreferendar-rechtsanwalts-wahlstation-recht-und-governance-m-w-d-heilbronn-406222) · 74072 Heilbronn DE · seit 2026-11-22
 - [Referent Eignungsdiagnostik & Personalpsychologie (m/w/d)](https://jobs.kaufland.de/jobs/referent-eignungsdiagnostik-amp-personalpsychologie-m-w-d-heilbronn-411308) · 74072 Heilbronn DE · seit 2026-11-22
 - [Sachbearbeiter Einkauf International - Food Frische (m/w/d)](https://jobs.kaufland.de/jobs/sachbearbeiter-einkauf-international-food-frische-m-w-d-heilbronn-411401) · 74072 Heilbronn DE · seit 2026-11-22
 - [Sachbearbeiter Einkauf International - Food Trocken (m/w/d)](https://jobs.kaufland.de/jobs/sachbearbeiter-einkauf-international-food-trocken-m-w-d-heilbronn-411331) · 74072 Heilbronn DE · seit 2026-11-22
+- [Sachbearbeiter Einkauf Non Food - befristet (m/w/d)](https://jobs.kaufland.de/jobs/sachbearbeiter-einkauf-non-food-befristet-m-w-d-heilbronn-412823) · 74072 Heilbronn DE · seit 2026-12-07
 - [Senior Consultant Aktionsmanagement International (m/w/d), Heilbronn](https://jobs.kaufland.de/jobs/senior-consultant-aktionsmanagement-international-m-w-d-heilbronn-heilbronn-412805) · 74072 Heilbronn DE · seit 2026-11-22
 - [Senior Consultant Inhouse Consulting (m/w/d)](https://jobs.kaufland.de/jobs/senior-consultant-inhouse-consulting-m-w-d-heilbronn-413347) · 74072 Heilbronn DE · seit 2026-11-21
 - [Senior Manager Inhouse Consulting (m/w/d) - befristet](https://jobs.kaufland.de/jobs/senior-manager-inhouse-consulting-m-w-d-befristet-heilbronn-413332) · 74072 Heilbronn DE · seit 2026-11-22
 - [Spezialist Eignungsdiagnostik & Personalpsychologie (m/w/d)](https://jobs.kaufland.de/jobs/spezialist-eignungsdiagnostik-amp-personalpsychologie-m-w-d-heilbronn-402384) · 74072 Heilbronn DE · seit 2026-11-22
 - [Teamleiter Qualitätsmanagement Produktentwicklung Food Frische (m/w/d)](https://jobs.kaufland.de/jobs/teamleiter-qualitaetsmanagement-produktentwicklung-food-frische-m-w-d-heilbronn-413362) · 74072 Heilbronn DE · seit 2026-11-22
 - [Trainee Einkauf International (m/w/d) 2027](https://jobs.kaufland.de/jobs/trainee-einkauf-international-m-w-d-2027-heilbronn-412216) · 74072 Heilbronn DE · seit 2026-11-22
-- [Werkstudent People Experience - Development (m/w/d)](https://jobs.kaufland.de/jobs/werkstudent-people-experience-development-m-w-d-heilbronn-413358) · 74072 Heilbronn DE · seit 2026-11-24
 
 ### Kaufland Vertrieb 17 GmbH & Co. KG
 
@@ -1823,9 +2250,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Ausbildung zum Kaufmann im Einzelhandel (m/w/d) 2027](https://jobs.kaufland.de/jobs/ausbildung-zum-kaufmann-im-einzelhandel-m-w-d-2027-ilsfeld-412005) · 74360 Ilsfeld DE · seit 2026-11-22
 - [Ausbildung zum Verkäufer (m/w/d) 2027](https://jobs.kaufland.de/jobs/ausbildung-zum-verkaeufer-m-w-d-2027-ilsfeld-407750) · 74360 Ilsfeld DE · seit 2026-11-22
 - [Ausbildung zum Verkäufer Frische (m/w/d) 2027](https://jobs.kaufland.de/jobs/ausbildung-zum-verkaeufer-frische-m-w-d-2027-ilsfeld-408206) · 74360 Ilsfeld DE · seit 2026-11-22
-- [Aushilfe in Teilzeit - befristet (m/w/d)](https://jobs.kaufland.de/jobs/aushilfe-in-teilzeit-befristet-m-w-d-ilsfeld-409838) · 74360 Ilsfeld DE · seit 2026-11-22
 - [Duales Studium BWL Handel - Filiale (B.A.) 2027](https://jobs.kaufland.de/jobs/duales-studium-bwl-handel-filiale-b.a.-2027-ilsfeld-407298) · 74360 Ilsfeld DE · seit 2026-11-22
-- [Mitarbeiter Leergut in Teilzeit (m/w/d)](https://jobs.kaufland.de/jobs/mitarbeiter-leergut-in-teilzeit-m-w-d-ilsfeld-409837) · 74360 Ilsfeld DE · seit 2026-11-22
 - [Schülerpraktikum im Verkauf](https://jobs.kaufland.de/jobs/schuelerpraktikum-im-verkauf-ilsfeld-409591) · 74360 Ilsfeld DE · seit 2026-11-22
 - [Verkäufer / Kassierer in Teilzeit (m/w/d)](https://jobs.kaufland.de/jobs/verkaeufer-kassierer-in-teilzeit-m-w-d-ilsfeld-409835) · 74360 Ilsfeld DE · seit 2026-11-22
 - [Verkäufer Bedientheke in Teilzeit / Vollzeit (m/w/d)](https://jobs.kaufland.de/jobs/verkaeufer-bedientheke-in-teilzeit-vollzeit-m-w-d-ilsfeld-409836) · 74360 Ilsfeld DE · seit 2026-11-22
@@ -1922,6 +2347,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Ausbildung zum Maschinen- & Anlagenführer (w/w/d)](https://jobs.klingele.com/job/Grunbach-Ausbildung-zum-Maschinen-&-Anlagenf%C3%BChrer-%28wwd%29-73630/1368141855) · Grunbach, DE, 73630 · seit 2026-11-17
 - [Praktikant (m/w/d)](https://jobs.klingele.com/job/Grunbach-Praktikant-%28mwd%29-73630/972207355) · Grunbach, DE, 73630 · seit 2026-11-08
 - [Strategischer Einkäufer Instandhaltung & Ersatzteile (m/w/d)](https://jobs.klingele.com/job/Remshalden-Strategischer-Eink%C3%A4ufer-Instandhaltung-&-Ersatzteile-%28mwd%29-73630/1377398655) · Remshalden, DE, 73630 · seit 2026-11-27
+- [Werkstudent (m/w/d) im Bereich Einkauf](https://jobs.klingele.com/job/Remshalden-Werkstudent-%28mwd%29-im-Bereich-Einkauf-73630/1377399055) · Remshalden, DE, 73630 · seit 2026-12-07
 - [Werkstudent (m/w/d) im Bereich Procurement](https://jobs.klingele.com/job/Remshalden-Werkstudent-%28mwd%29-im-Bereich-Procurement-73630/1377399055) · Remshalden, DE, 73630 · seit 2026-11-27
 
 ### Klingele Paper & Packaging SE & Co. KG
@@ -1929,6 +2355,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Ausbildung zum Packmitteltechnologen (m/w/d)](https://rems-murr-jobs.de/job/ausbildung-zum-packmitteltechnologen-mwd-1808543) · 73 Remshalden Baden-Württemberg DE · seit 2026-12-04
 - [Auszubildung zum Elektroniker für Betriebstechnik (m/w/d)](https://rems-murr-jobs.de/job/auszubildung-zum-elektroniker-fuer-betriebstechnik-mwd-1808541) · 73 Remshalden Baden-Württemberg DE · seit 2026-12-04
 - [Auszubildung zum Maschinen- & Anlagenführer (w/w/d)](https://rems-murr-jobs.de/job/auszubildung-zum-maschinen-anlagenfuehrer-wwd-1808542) · 73 Remshalden Baden-Württemberg DE · seit 2026-12-04
+- [Werkstudent (m/w/d) im Bereich Einkauf](https://rems-murr-jobs.de/job/werkstudent-mwd-im-bereich-einkauf-1812208) · 73 Remshalden Baden-Württemberg DE · seit 2026-12-07
 - [Werkstudent (m/w/d) im Bereich Procurement](https://rems-murr-jobs.de/job/werkstudent-mwd-im-bereich-procurement-1811520) · 73 Remshalden Baden-Württemberg DE · seit 2026-11-22
 
 ### Klinikum Schloß Winnenden
@@ -1958,7 +2385,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Bereichsleitung Anästhesie / Herzzentrum (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/bereichsleitung-anaesthesie-herzzentrum-m-w-d-3539) · Stuttgart Baden-Württemberg DE · seit 2026-11-20
 - [Chefarztsekretärin (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/chefarztsekretaerin-m-w-d-3564) · Stuttgart Baden-Württemberg DE · seit 2026-12-04
 - [Chirurgische Ambulanz und Vertretung Chefarztsekretariat](https://www.klinikum-stuttgart.de/karriere/job/chirurgische-ambulanz-und-vertretung-chefarztsekretariat-3526) · Stuttgart Baden-Württemberg DE · seit 2026-11-17
-- [Controller (m/w/d) mit Schwerpunkt Krankenhauscontrolling - Business Intelligence Specialist (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/controller-m-w-d-mit-schwerpunkt-krankenhauscontrolling-business-intelligence-specialist-m-w-d-3500) · Stuttgart Baden-Württemberg DE · seit 2026-11-17
 - [Dermatologische Ambulanz](https://www.klinikum-stuttgart.de/karriere/job/dermatologische-ambulanz-3402) · Stuttgart Baden-Württemberg DE · seit 2026-12-04
 - [Diätassistent (m/w/d) für die Diätküche sowie für die Ernährungsberatung/Ernährungstherapie](https://www.klinikum-stuttgart.de/karriere/job/diaetassistent-m-w-d-fuer-die-diaetkueche-sowie-fuer-die-ernaehrungsberatung-ernaehrungstherapie-3549) · Stuttgart Baden-Württemberg DE · seit 2026-11-25
 - [Doppelapprobierter Assistenzarzt zur Weiterbildung in der Mund-, Kiefer- und Gesichtschirurgie (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/doppelapprobierter-assistenzarzt-zur-weiterbildung-in-der-mund-kiefer-und-gesichtschirurgie-m-w-d-3493) · Stuttgart Baden-Württemberg DE · seit 2026-11-26
@@ -1979,6 +2405,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Medizinischer Technologe in der Strahlentherapie (w/m/d)](https://www.klinikum-stuttgart.de/karriere/job/medizinischer-technologe-in-der-strahlentherapie-w-m-d-1794) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [MFA  (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/mfa-m-w-d-3518) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [MFA (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/mfa-m-w-d-3182) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
+- [MFA für unser MVZ (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/mfa-fuer-unser-mvz-m-w-d-3528) · Stuttgart Baden-Württemberg DE · seit 2026-12-07
 - [Mitarbeiter für den Patientenbegleitdienst (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/mitarbeiter-fuer-den-patientenbegleitdienst-m-w-d-3560) · Stuttgart Baden-Württemberg DE · seit 2026-12-01
 - [Mitarbeiter für die Standortlogistik (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/mitarbeiter-fuer-die-standortlogistik-m-w-d-3554) · Stuttgart Baden-Württemberg DE · seit 2026-11-30
 - [Mitarbeiter Warenannahme / Zentrallager (m/ w/ d)](https://www.klinikum-stuttgart.de/karriere/job/mitarbeiter-warenannahme-zentrallager-m-w-d-3555) · Stuttgart Baden-Württemberg DE · seit 2026-11-30
@@ -1993,9 +2420,9 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [OTA/ Pflegefachkraft für den Hyprid-OP (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/ota-pflegefachkraft-fuer-den-hyprid-op-m-w-d-3137) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [Pflegefachkraft  für die internistische Intensivstation F21A mit dem Schwerpunkt ECMO-Therapie  (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/pflegefachkraft-fuer-die-internistische-intensivstation-f21a-mit-dem-schwerpunkt-ecmo-therapie-m-w-d-2820) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [Pflegefachkraft / MFA im Case Management und auf Station (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/pflegefachkraft-mfa-im-case-management-und-auf-station-m-w-d-3496) · Stuttgart Baden-Württemberg DE · seit 2026-11-26
-- [Pflegefachkraft Dermatologische Ambulanz (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/pflegefachkraft-dermatologische-ambulanz-m-w-d-3402) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [Pflegefachkraft für die Kinderonkologie (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/pflegefachkraft-fuer-die-kinderonkologie-m-w-d-3487) · Stuttgart Baden-Württemberg DE · seit 2026-11-19
 - [Pflegefachkraft Herzchirurgische Allgemeinstation  (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/pflegefachkraft-herzchirurgische-allgemeinstation-m-w-d-3499) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
+- [Pflegefachkraft im Case Management und auf Station (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/pflegefachkraft-im-case-management-und-auf-station-m-w-d-3496) · Stuttgart Baden-Württemberg DE · seit 2026-12-07
 - [Pflegefachkraft IMC Station (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/pflegefachkraft-imc-station-m-w-d-3136) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [Pflegefachkraft mit Onkologischer Fachweiterbildung (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/pflegefachkraft-mit-onkologischer-fachweiterbildung-m-w-d-3164) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [Pflegefachkraft operative Intensivstation (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/pflegefachkraft-operative-intensivstation-m-w-d-3479) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
@@ -2016,7 +2443,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Stv. pflegerische Bereichsleitung Affektive Störungen und DBT (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/stv-pflegerische-bereichsleitung-affektive-stoerungen-und-dbt-m-w-d-3544) · Stuttgart Baden-Württemberg DE · seit 2026-11-23
 - [Teamleitung Network & Security (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/teamleitung-network-security-m-w-d-3520) · Stuttgart Baden-Württemberg DE · seit 2026-11-17
 - [Technischer Einkäufer (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/technischer-einkaeufer-m-w-d-3565) · Stuttgart Baden-Württemberg DE · seit 2026-12-04
-- [Theaterpädagoge/ Theatertherapeut  (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/theaterpaedagoge-theatertherapeut-m-w-d-3517) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [Werkstudent  im Vorstandsreferat (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/werkstudent-im-vorstandsreferat-m-w-d-3536) · Stuttgart Baden-Württemberg DE · seit 2026-11-18
 - [Ökonomische Zentrumsleitung für das Olgahospital (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/oekonomische-zentrumsleitung-fuer-das-olgahospital-m-w-d-3318) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 
@@ -2052,6 +2478,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 
 ### Kreisdiakonieverband Rems-Murr-Kreis
 
+- [Sozialpädagog*in / Sozialarbeiter*in (m/w/d)](https://rems-murr-jobs.de/job/sozialpaedagogin-sozialarbeiterin-mwd-1812202) · Waiblingen Baden-Württemberg DE · seit 2026-12-07
 - [Sozialpädagogische Fachkraft (m/w/d) ab 01.03.2027, in Teilzeit 70% für den Fachbereich Paar-, Familien-, Lebens- und Sozialberatung (PFLS)](https://rems-murr-jobs.de/job/sozialpaedagogische-fachkraft-mwd-ab-01032027-teilzeit-70-fuer-den-fachbereich-paar-familien-lebens-1812036) · Waiblingen Baden-Württemberg DE · seit 2026-12-03
 
 ### Kreissparkasse Waiblingen
@@ -2128,7 +2555,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Duales Studium BWL - Food Management im Einkauf 2027](https://jobs.lidl.de/jobs/duales-studium-bwl-food-management-im-einkauf-2027-bad-wimpfen-681849) · 74206 Bad Wimpfen DE · seit 2026-11-22
 - [Duales Studium BWL - Handelsmanagement / Retail Management - Operations Planung & Steuerung 2027](https://jobs.lidl.de/jobs/duales-studium-bwl-handelsmanagement-retail-management-operations-planung-amp-steuerung-2027-bad-wimpfen-681856) · 74206 Bad Wimpfen DE · seit 2026-11-22
 - [Duales Studium BWL - Handelsmanagement / Retail Management im Einkauf Food Sortiment 2027](https://jobs.lidl.de/jobs/duales-studium-bwl-handelsmanagement-retail-management-im-einkauf-food-sortiment-2027-bad-wimpfen-681851) · 74206 Bad Wimpfen DE · seit 2026-11-22
-- [Junior Prozessmanager Logistik (m/w/d)](https://jobs.lidl.de/jobs/junior-prozessmanager-logistik-m-w-d-bad-wimpfen-769196) · 74206 Bad Wimpfen DE · seit 2026-11-22
 - [Projektmanager CSR & Nachhaltigkeit - Stakeholder Engagement (m/w/d)](https://jobs.lidl.de/jobs/projektmanager-csr-amp-nachhaltigkeit-stakeholder-engagement-m-w-d-bad-wimpfen-770813) · 74206 Bad Wimpfen DE · seit 2026-11-30
 - [Sachbearbeiter Food Aktion Zuteilung befristet (m/w/d)](https://jobs.lidl.de/jobs/sachbearbeiter-food-aktion-zuteilung-befristet-m-w-d-bad-wimpfen-758120) · 74206 Bad Wimpfen DE · seit 2026-11-22
 - [Sachbearbeiter IT - 1st und 2nd Level Support (m/w/d)](https://jobs.lidl.de/jobs/sachbearbeiter-it-1st-und-2nd-level-support-m-w-d-bad-wimpfen-764557) · 74206 Bad Wimpfen DE · seit 2026-11-22
@@ -2240,7 +2666,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Junior Buyer Obst und Gemüse (m/w/d)](https://jobs.lidl.de/jobs/junior-buyer-obst-und-gemuese-m-w-d-neckarsulm-660199) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Junior Buyer Wein (m/w/d)](https://jobs.lidl.de/jobs/junior-buyer-wein-m-w-d-neckarsulm-760932) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Junior Market Researcher International (m/w/d)](https://jobs.lidl.de/jobs/junior-market-researcher-international-m-w-d-neckarsulm-776254) · 74172 Neckarsulm DE · seit 2026-11-30
-- [Marketing & Reporting Analyst - International E-Commerce (m/w/d)](https://jobs.lidl.de/jobs/marketing-amp-reporting-analyst-international-e-commerce-m-w-d-neckarsulm-771433) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Mitarbeiter Onboarding befristet (m/w/d)](https://jobs.lidl.de/jobs/mitarbeiter-onboarding-befristet-m-w-d-neckarsulm-767518) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Paid Media Manager (m/w/d)](https://jobs.lidl.de/jobs/paid-media-manager-m-w-d-neckarsulm-760422) · 74172 Neckarsulm DE · seit 2026-11-30
 - [Performance Marketing Manager - SEA/Shopping (m/w/d)](https://jobs.lidl.de/jobs/performance-marketing-manager-sea-shopping-m-w-d-neckarsulm-770157) · 74172 Neckarsulm DE · seit 2026-11-22
@@ -2268,7 +2693,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Praktikum Einkauf - Lieferantenmanagement](https://jobs.lidl.de/jobs/praktikum-einkauf-lieferantenmanagement-neckarsulm-754464) · 74167 Neckarsulm DE · seit 2026-12-04
 - [Praktikum Einkauf - Textil](https://jobs.lidl.de/jobs/praktikum-einkauf-textil-neckarsulm-692828) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Einkauf International - Commodity Analyst](https://jobs.lidl.de/jobs/praktikum-einkauf-international-commodity-analyst-neckarsulm-754518) · 74167 Neckarsulm DE · seit 2026-11-22
-- [Praktikum Einkauf International - Nachhaltigkeit](https://jobs.lidl.de/jobs/praktikum-einkauf-international-nachhaltigkeit-neckarsulm-754547) · 74172 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Einkauf International - Nachhaltigkeit und Gesundheit](https://jobs.lidl.de/jobs/praktikum-einkauf-international-nachhaltigkeit-und-gesundheit-neckarsulm-754552) · 74172 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Einkauf International - Produkt-Compliance Qualität & Nachhaltigkeit](https://jobs.lidl.de/jobs/praktikum-einkauf-international-produkt-compliance-qualitaet-amp-nachhaltigkeit-neckarsulm-771207) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Einkaufskoordination Food - Eigenmarke](https://jobs.lidl.de/jobs/praktikum-einkaufskoordination-food-eigenmarke-neckarsulm-753417) · 74167 Neckarsulm DE · seit 2026-11-22
@@ -2279,9 +2703,9 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Praktikum Interne Beratung / Inhouse Consulting](https://jobs.lidl.de/jobs/praktikum-interne-beratung-inhouse-consulting-neckarsulm-774266) · 74167 Neckarsulm DE · seit 2026-11-27
 - [Praktikum IT Digitaler Arbeitsplatz](https://jobs.lidl.de/jobs/praktikum-it-digitaler-arbeitsplatz-neckarsulm-771182) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Konzepte Food Aktion](https://jobs.lidl.de/jobs/praktikum-konzepte-food-aktion-neckarsulm-771760) · 74172 Neckarsulm DE · seit 2026-11-22
-- [Praktikum Lieferantenentwicklung & Prozessoptimierung](https://jobs.lidl.de/jobs/praktikum-lieferantenentwicklung-amp-prozessoptimierung-neckarsulm-753426) · 74172 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Lieferantenmanagement - Konzepte & Projekte](https://jobs.lidl.de/jobs/praktikum-lieferantenmanagement-konzepte-amp-projekte-neckarsulm-753481) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Loyalty - Lidl Plus International](https://jobs.lidl.de/jobs/praktikum-loyalty-lidl-plus-international-neckarsulm-749016) · 74172 Neckarsulm DE · seit 2026-11-22
+- [Praktikum Marketing - Kampagnenmanagement](https://jobs.lidl.de/jobs/praktikum-marketing-kampagnenmanagement-neckarsulm-749176) · 74172 Neckarsulm DE · seit 2026-12-07
 - [Praktikum Marketing - Strategie Print- und Online-Prospekt](https://jobs.lidl.de/jobs/praktikum-marketing-strategie-print-und-online-prospekt-neckarsulm-749158) · 74172 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Marketing International - Non Food Hartware / Textil](https://jobs.lidl.de/jobs/praktikum-marketing-international-non-food-hartware-textil-neckarsulm-749973) · 74172 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Marketing International - Product Content & Packaging Non Food](https://jobs.lidl.de/jobs/praktikum-marketing-international-product-content-amp-packaging-non-food-neckarsulm-752022) · 74172 Neckarsulm DE · seit 2026-11-22
@@ -2289,15 +2713,14 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Praktikum Organization & Analysis Customer Relations](https://jobs.lidl.de/jobs/praktikum-organization-amp-analysis-customer-relations-neckarsulm-751114) · 74172 Neckarsulm DE · seit 2026-12-04
 - [Praktikum Personal - Data Management & Authorization](https://jobs.lidl.de/jobs/praktikum-personal-data-management-amp-authorization-neckarsulm-751967) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Personal - Document Management & Systems](https://jobs.lidl.de/jobs/praktikum-personal-document-management-amp-systems-neckarsulm-771323) · 74167 Neckarsulm DE · seit 2026-11-22
-- [Praktikum Personal - Eignungsdiagnostik](https://jobs.lidl.de/jobs/praktikum-personal-eignungsdiagnostik-neckarsulm-754214) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Personal - Führungskräfteentwicklung](https://jobs.lidl.de/jobs/praktikum-personal-fuehrungskraefteentwicklung-neckarsulm-758160) · 74167 Neckarsulm DE · seit 2026-11-22
+- [Praktikum Personal - HR IT Transformation](https://jobs.lidl.de/jobs/praktikum-personal-hr-it-transformation-neckarsulm-754228) · 74167 Neckarsulm DE · seit 2026-12-07
 - [Praktikum Personal - HR Service Delivery International](https://jobs.lidl.de/jobs/praktikum-personal-hr-service-delivery-international-neckarsulm-764551) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Personal - Recruiting](https://jobs.lidl.de/jobs/praktikum-personal-recruiting-neckarsulm-754177) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Personal - Talent Insights](https://jobs.lidl.de/jobs/praktikum-personal-talent-insights-neckarsulm-758137) · 74167 Neckarsulm DE · seit 2026-12-01
 - [Praktikum Personal International - Organizational Development](https://jobs.lidl.de/jobs/praktikum-personal-international-organizational-development-neckarsulm-751915) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Personalkonzepte Logistik](https://jobs.lidl.de/jobs/praktikum-personalkonzepte-logistik-neckarsulm-749257) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Preismanagement & Datenanalyse Non Food](https://jobs.lidl.de/jobs/praktikum-preismanagement-amp-datenanalyse-non-food-neckarsulm-756635) · 74167 Neckarsulm DE · seit 2026-11-22
-- [Praktikum Product Brand Strategy - Digital Brand Journey](https://jobs.lidl.de/jobs/praktikum-product-brand-strategy-digital-brand-journey-neckarsulm-749026) · 74172 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Produktentwicklung Non Food](https://jobs.lidl.de/jobs/praktikum-produktentwicklung-non-food-neckarsulm-754534) · 74172 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Prozessmanagement SAP SuccessFactors](https://jobs.lidl.de/jobs/praktikum-prozessmanagement-sap-successfactors-neckarsulm-777157) · 74167 Neckarsulm DE · seit 2026-12-03
 - [Praktikum Qualitätssicherung Non Food](https://jobs.lidl.de/jobs/praktikum-qualitaetssicherung-non-food-neckarsulm-756655) · 74167 Neckarsulm DE · seit 2026-11-22
@@ -2330,6 +2753,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Specialist HR Administration / SAP SuccessFactors International (m/w/d)](https://jobs.lidl.de/jobs/specialist-hr-administration-sap-successfactors-international-m-w-d-neckarsulm-754328) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Spezialist Communications Analytics & Data Insights (m/w/d)](https://jobs.lidl.de/jobs/spezialist-communications-analytics-amp-data-insights-m-w-d-neckarsulm-772951) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Spezialist Sortimentsstrategie & Category Management (m/w/d)](https://jobs.lidl.de/jobs/spezialist-sortimentsstrategie-amp-category-management-m-w-d-neckarsulm-745592) · 74172 Neckarsulm DE · seit 2026-11-22
+- [Sports Hospitality Coordinator (m/w/d)](https://jobs.lidl.de/jobs/sports-hospitality-coordinator-m-w-d-neckarsulm-772232) · 74172 Neckarsulm DE · seit 2026-12-07
 - [Stakeholder Engagement Manager (m/w/d) - befristet](https://jobs.lidl.de/jobs/stakeholder-engagement-manager-m-w-d-befristet-neckarsulm-768670) · 74167 Neckarsulm DE · seit 2026-11-22
 - [System- und Prozessmanager Einkauf (m/w/d)](https://jobs.lidl.de/jobs/system-und-prozessmanager-einkauf-m-w-d-neckarsulm-774701) · 74172 Neckarsulm DE · seit 2026-11-25
 - [Teamleiter Employer Branding International (m/w/d)](https://jobs.lidl.de/jobs/teamleiter-employer-branding-international-m-w-d-neckarsulm-765464) · 74167 Neckarsulm DE · seit 2026-11-22
@@ -2493,9 +2917,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Mitarbeiter Warenverräumung 6-9 Uhr Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/mitarbeiter-warenverraeumung-6-9-uhr-teilzeit-m-w-d-schwieberdingen-764402) · 71701 Schwieberdingen DE · seit 2026-11-22
 - [Mitarbeiter Warenverräumung 6-9 Uhr Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/mitarbeiter-warenverraeumung-6-9-uhr-teilzeit-m-w-d-korntal-muenchingen-764404) · 70825 Korntal-Münchingen DE · seit 2026-11-22
 - [Mitarbeiter Warenverräumung 6-9 Uhr Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/mitarbeiter-warenverraeumung-6-9-uhr-teilzeit-m-w-d-sindelfingen-738931) · 71063 Sindelfingen DE · seit 2026-11-22
-- [Mitarbeiter Warenverräumung 6-9 Uhr Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/mitarbeiter-warenverraeumung-6-9-uhr-teilzeit-m-w-d-neuhausen-707043) · 75242 Neuhausen DE · seit 2026-11-22
 - [Mitarbeiter Warenverräumung 6-9 Uhr Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/mitarbeiter-warenverraeumung-6-9-uhr-teilzeit-m-w-d-korntal-muenchingen-752691) · 70825 Korntal-Münchingen DE · seit 2026-11-21
-- [Mitarbeiter Warenverräumung 6-9 Uhr Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/mitarbeiter-warenverraeumung-6-9-uhr-teilzeit-m-w-d-bad-liebenzell-645887) · 75378 Bad Liebenzell DE · seit 2026-11-22
 - [Mitarbeiter Warenverräumung 6-9 Uhr Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/mitarbeiter-warenverraeumung-6-9-uhr-teilzeit-m-w-d-magstadt-648120) · 71106 Magstadt DE · seit 2026-11-27
 - [Mitarbeiter Warenverräumung 6-9 Uhr Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/mitarbeiter-warenverraeumung-6-9-uhr-teilzeit-m-w-d-neuhausen-777526) · 75242 Neuhausen DE · seit 2026-12-04
 - [Mitarbeiter Warenverräumung 6-9 Uhr Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/mitarbeiter-warenverraeumung-6-9-uhr-teilzeit-m-w-d-bad-liebenzell-777528) · 75378 Bad Liebenzell DE · seit 2026-12-04
@@ -2606,12 +3028,8 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Studentenjob im Verkauf Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-teilzeit-m-w-d-tuebingen-767413) · 72072 Tübingen DE · seit 2026-11-22
 - [Studentenjob im Verkauf Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-teilzeit-m-w-d-reutlingen-742018) · 72770 Reutlingen DE · seit 2026-11-22
 - [Studentenjob im Verkauf Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-teilzeit-m-w-d-reutlingen-760765) · 72760 Reutlingen DE · seit 2026-11-22
-- [Studentenjob im Verkauf Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-teilzeit-m-w-d-reutlingen-774991) · 72762 Reutlingen DE · seit 2026-11-25
 - [Studentenjob im Verkauf Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/studentenjob-im-verkauf-teilzeit-m-w-d-gomaringen-759496) · 72810 Gomaringen DE · seit 2026-11-22
 - [Verkaufsleiter Region Nord (m/w/d)](https://jobs.lidl.de/jobs/verkaufsleiter-region-nord-m-w-d-reutlingen-713582) · 72760 Reutlingen DE · seit 2026-11-22
-- [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-reutlingen-747107) · 72762 Reutlingen DE · seit 2026-11-22
-- [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-tuebingen-747094) · 72072 Tübingen DE · seit 2026-11-22
-- [Verkäufer mit Stellvertretung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-mit-stellvertretung-teilzeit-m-w-d-reutlingen-729502) · 72770 Reutlingen DE · seit 2026-11-22
 - [Verkäufer Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-teilzeit-m-w-d-tuebingen-774992) · 72072 Tübingen DE · seit 2026-11-25
 - [Verkäufer Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-teilzeit-m-w-d-reutlingen-767409) · 72770 Reutlingen DE · seit 2026-11-22
 - [Verkäufer Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-teilzeit-m-w-d-gomaringen-759584) · 72810 Gomaringen DE · seit 2026-11-22
@@ -3419,7 +3837,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Gabelstaplerfahrer (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jxndm-a-stellenangebote-Gabelstaplerfahrer-m-w-d-copy-Vollzeit-job-in-Ebersbach-73061-Baden-Wuerttemberg) · 73061 Ebersbach Deutschland · seit 2026-11-30
 - [Helfer - Holz, Flechtwaren (m/w/d)](https://www.persy.jobs/persy/l/job-jwq8r-a-stellenangebote-Helfer-Holz-Flechtwaren-m-w-d-Vollzeit-job-in-Kirchheim-unter-Teck-73230-Baden-Wuerttemberg) · 73230 Kirchheim unter Teck Deutschland · seit 2026-11-23
 - [Lackierer / Lackierhelfer](https://www.persy.jobs/persy/l/job-jwxo4-a-stellenangebote-Lackierer-Lackierhelfer-Vollzeit-job-in-Gingen-73333-Baden-Wuerttemberg) · 73333 Gingen Deutschland · seit 2026-11-24
-- [Lagerhelfer (m/w/d)](https://www.persy.jobs/persy/l/job-jtyrv-a-stellenangebote-Lagerhelfer-m-w-d-job-in-Goeppingen-73037-Baden-Wuerttemberg) · 73037 Göppingen Deutschland · seit 2026-11-21
 - [Lagerist (m/w/d)](https://www.persy.jobs/persy/l/job-jv6b2-a-stellenangebote-Lagerist-m-w-d-Vollzeit-job-in-Salach-73084-Baden-Wuerttemberg) · 73084 Salach Deutschland · seit 2026-11-21
 - [Personaldisponent (m/w/d)](https://www.persy.jobs/persy/l/job-juz3d-a-stellenangebote-Personaldisponent-m-w-d-Vollzeit-job-in-Goeppingen-73033-Baden-Wuerttemberg) · 73033 Göppingen Deutschland · seit 2026-11-21
 - [Produktionshelfer (m/w/d)](https://www.persy.jobs/persy/l/job-jwq8m-a-stellenangebote-Produktionshelfer-m-w-d-Vollzeit-job-in-Donzdorf-73072-Baden-Wuerttemberg) · 73072 Donzdorf Deutschland · seit 2026-11-23
@@ -3441,8 +3858,11 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Berufskraftfahrer (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jwq8l-a-stellenangebote-Berufskraftfahrer-m-w-d-copy-Vollzeit-job-in-Eislingen-Fils-73054-Baden-Wuerttemberg) · 73054 Eislingen/Fils Deutschland · seit 2026-11-23
 - [Brennschneider (m/w/d)](https://www.persy.jobs/persy/l/job-jvwgj-a-stellenangebote-Brennschneider-m-w-d-Vollzeit-job-in-Leutenbach-71397-Baden-Wuerttemberg) · 71397 Leutenbach Deutschland · seit 2026-11-21
 - [CNC-Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-jv6j8-a-stellenangebote-CNC-Dreher-m-w-d-Vollzeit-job-in-Stuttgart-70193-Baden-Wuerttemberg) · 70193 Stuttgart Deutschland · seit 2026-11-21
+- [Elektroniker (m/w/d) für die Instandhaltung](https://www.persy.jobs/persy/l/job-jyk76-a-stellenangebote-Elektroniker-m-w-d-fuer-die-Instandhaltung-Vollzeit-job-in-Magstadt-71106-Baden-Wuerttemberg) · 71106 Magstadt Deutschland · seit 2026-12-07
 - [Elektroniker - Automatisierungstechnik (m/w/d)](https://www.persy.jobs/persy/l/job-jx42y-a-stellenangebote-Elektroniker-Automatisierungstechnik-m-w-d-Vollzeit-job-in-Schwaikheim-71409-Baden-Wuerttemberg) · 71409 Schwaikheim Deutschland · seit 2026-11-25
+- [Elektroniker - Betriebstechnik (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jykyc-a-stellenangebote-Elektroniker-Betriebstechnik-m-w-d-copy-Vollzeit-job-in-Ludwigsburg-Wuerttemberg-71638-Baden-Wuerttemberg) · 71638 Ludwigsburg, Württemberg Deutschland · seit 2026-12-07
 - [Fachkraft - Lagerlogistik (m/w/d)](https://www.persy.jobs/persy/l/job-jy3i1-a-stellenangebote-Fachkraft-Lagerlogistik-m-w-d-Vollzeit-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-12-04
+- [Fachkraft - Qualitätssicherung (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jykvk-a-stellenangebote-Fachkraft-Qualitaetssicherung-m-w-d-copy-Vollzeit-job-in-Sindelfingen-71065-Baden-Wuerttemberg) · 71065 Sindelfingen Deutschland · seit 2026-12-07
 - [Fachkraft für Lagerlogistik (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jv634-a-stellenangebote-Fachkraft-fuer-Lagerlogistik-m-w-d-copy-Vollzeit-job-in-Schorndorf-73614-Baden-Wuerttemberg) · 73614 Schorndorf Deutschland · seit 2026-11-21
 - [Fachlagerist (m/w/d)](https://www.persy.jobs/persy/l/job-jusut-a-stellenangebote-Fachlagerist-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-11-21
 - [Fachlagerist (m/w/d)](https://www.persy.jobs/persy/l/job-jy3ia-a-stellenangebote-Fachlagerist-m-w-d-Vollzeit-job-in-Neuhausen-auf-den-Fildern-73765-Baden-Wuerttemberg) · 73765 Neuhausen auf den Fildern Deutschland · seit 2026-12-04
@@ -3458,8 +3878,11 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Kreditorenbuchhalter (m/w/d)](https://www.persy.jobs/persy/l/job-jwq8u-a-stellenangebote-Kreditorenbuchhalter-m-w-d-Vollzeit-job-in-Allmersbach-im-Tal-71573-Baden-Wuerttemberg) · 71573 Allmersbach im Tal Deutschland · seit 2026-11-23
 - [Lagerist (m/w/d) Wareneingang](https://www.persy.jobs/persy/l/job-jwq8q-a-stellenangebote-Lagerist-m-w-d-Wareneingang-Vollzeit-job-in-Weinstadt-71384-Baden-Wuerttemberg) · 71384 Weinstadt Deutschland · seit 2026-11-23
 - [Lagerist Hochregal (m/w/d)](https://www.persy.jobs/persy/l/job-jxc4m-a-stellenangebote-Lagerist-Hochregal-m-w-d-Vollzeit-job-in-Stuttgart-70193-Baden-Wuerttemberg) · 70193 Stuttgart Deutschland · seit 2026-11-27
+- [Lagermitarbeiter (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jykv7-a-stellenangebote-Lagermitarbeiter-m-w-d-copy-Vollzeit-job-in-Schwaikheim-71409-Baden-Wuerttemberg) · 71409 Schwaikheim Deutschland · seit 2026-12-07
+- [Maschinen- und Anlageneinrichter (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jykwa-a-stellenangebote-Maschinen-und-Anlageneinrichter-m-w-d-copy-Vollzeit-job-in-Ludwigsburg-Wuerttemberg-71638-Baden-Wuerttemberg) · 71638 Ludwigsburg, Württemberg Deutschland · seit 2026-12-07
 - [Maschinen- und Anlagenführer (m/w/d)](https://www.persy.jobs/persy/l/job-jx813-a-stellenangebote-Maschinen-und-Anlagenfuehrer-m-w-d-Vollzeit-job-in-Schwaikheim-71409-Baden-Wuerttemberg) · 71409 Schwaikheim Deutschland · seit 2026-11-26
 - [Maschinen- und Anlagenführer (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jxc4o-a-stellenangebote-Maschinen-und-Anlagenfuehrer-m-w-d-copy-Vollzeit-job-in-Stuttgart-70193-Baden-Wuerttemberg) · 70193 Stuttgart Deutschland · seit 2026-11-27
+- [Maschineneinrichter / Maschinenbediener für Pressen und Stanzautomaten (m/w/d)](https://www.persy.jobs/persy/l/job-jyk70-a-stellenangebote-Maschineneinrichter-Maschinenbediener-fuer-Pressen-und-Stanzautomaten-m-w-d-Vollzeit-job-in-Magstadt-71106-Baden-Wuerttemberg) · 71106 Magstadt Deutschland · seit 2026-12-07
 - [Mechaniker / Elektroniker (m/w/d)](https://www.persy.jobs/persy/l/job-jusui-a-stellenangebote-Mechaniker-Elektroniker-m-w-d-Vollzeit-job-in-Schorndorf-73614-Baden-Wuerttemberg) · 73614 Schorndorf Deutschland · seit 2026-11-21
 - [Mechaniker / Montagemitarbeiter Sondermaschinen- und Anlagenbau (m/w/d)](https://www.persy.jobs/persy/l/job-jx43h-a-stellenangebote-Mechaniker-Montagemitarbeiter-Sondermaschinen-und-Anlagenbau-m-w-d-Vollzeit-job-in-Schwaikheim-71409-Baden-Wuerttemberg) · 71409 Schwaikheim Deutschland · seit 2026-11-25
 - [Mechatroniker (m/w/d)](https://www.persy.jobs/persy/l/job-ju3u9-a-stellenangebote-Mechatroniker-m-w-d-Vollzeit-job-in-Leutenbach-71397-Baden-Wuerttemberg) · 71397 Leutenbach Deutschland · seit 2026-11-21
@@ -3467,22 +3890,29 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Mitarbeiter für die Kabelfertigung (m/w/d)](https://www.persy.jobs/persy/l/job-jusv5-a-stellenangebote-Mitarbeiter-fuer-die-Kabelfertigung-m-w-d-Vollzeit-job-in-Sindelfingen-71065-Baden-Wuerttemberg) · 71065 Sindelfingen Deutschland · seit 2026-11-21
 - [Mitarbeiter für Lagervorbereitung (m/w/d)](https://www.persy.jobs/persy/l/job-jy3ih-a-stellenangebote-Mitarbeiter-fuer-Lagervorbereitung-m-w-d-Vollzeit-job-in-Neuhausen-auf-den-Fildern-73765-Baden-Wuerttemberg) · 73765 Neuhausen auf den Fildern Deutschland · seit 2026-12-04
 - [Mitarbeiter in der Arbeitsvorbereitung (m/w/d)](https://www.persy.jobs/persy/l/job-ju3w6-a-stellenangebote-Mitarbeiter-in-der-Arbeitsvorbereitung-m-w-d-Vollzeit-job-in-Winterbach-73650-Baden-Wuerttemberg) · 73650 Winterbach Deutschland · seit 2026-11-21
+- [Mitarbeiter Produktion (m/w/d)](https://www.persy.jobs/persy/l/job-jyk72-a-stellenangebote-Mitarbeiter-Produktion-m-w-d-Vollzeit-job-in-Magstadt-71106-Baden-Wuerttemberg) · 71106 Magstadt Deutschland · seit 2026-12-07
+- [Mitarbeiter Qualitätssicherung (m/w/d)](https://www.persy.jobs/persy/l/job-jyk6w-a-stellenangebote-Mitarbeiter-Qualitaetssicherung-m-w-d-Vollzeit-job-in-Magstadt-71106-Baden-Wuerttemberg) · 71106 Magstadt Deutschland · seit 2026-12-07
 - [Mitarbeiter Wertstoffbehandlung (m/w/d)](https://www.persy.jobs/persy/l/job-jy3l3-a-stellenangebote-Mitarbeiter-Wertstoffbehandlung-m-w-d-Vollzeit-job-in-Neuhausen-auf-den-Fildern-73765-Baden-Wuerttemberg) · 73765 Neuhausen auf den Fildern Deutschland · seit 2026-12-04
+- [Mitarbeiter/n im Fachbereich Metall (copy)](https://www.persy.jobs/persy/l/job-jykxb-a-stellenangebote-Mitarbeiter-n-im-Fachbereich-Metall-copy-Vollzeit-job-in-Esslingen-am-Neckar-73728-Baden-Wuerttemberg) · 73728 Esslingen am Neckar Deutschland · seit 2026-12-07
 - [Montagemitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jx42g-a-stellenangebote-Montagemitarbeiter-m-w-d-Vollzeit-job-in-Asperg-71679-Baden-Wuerttemberg) · 71679 Asperg Deutschland · seit 2026-11-25
 - [Monteur (m/w/d)](https://www.persy.jobs/persy/l/job-ju3vs-a-stellenangebote-Monteur-m-w-d-Vollzeit-job-in-Erdmannhausen-71729-Baden-Wuerttemberg) · 71729 Erdmannhausen Deutschland · seit 2026-11-21
 - [Montierer (m/w/d)](https://www.persy.jobs/persy/l/job-jwq8n-a-stellenangebote-Montierer-m-w-d-Vollzeit-job-in-Waiblingen-71332-Baden-Wuerttemberg) · 71332 Waiblingen Deutschland · seit 2026-11-23
 - [Montierer (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jxc48-a-stellenangebote-Montierer-m-w-d-copy-Vollzeit-job-in-Stuttgart-70193-Baden-Wuerttemberg) · 70193 Stuttgart Deutschland · seit 2026-11-27
+- [Produktionshelfer (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jykuj-a-stellenangebote-Produktionshelfer-m-w-d-copy-Vollzeit-job-in-Schwaikheim-71409-Baden-Wuerttemberg) · 71409 Schwaikheim Deutschland · seit 2026-12-07
 - [Produktionshelfer (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jv63u-a-stellenangebote-Produktionshelfer-m-w-d-copy-Vollzeit-job-in-Marbach-am-Neckar-71672-Baden-Wuerttemberg) · 71672 Marbach am Neckar Deutschland · seit 2026-11-21
 - [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jwq8w-a-stellenangebote-Produktionsmitarbeiter-m-w-d-Vollzeit-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-11-23
 - [Produktionsmitarbeiter (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jx7gi-a-stellenangebote-Produktionsmitarbeiter-m-w-d-copy-Vollzeit-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-11-26
 - [Produktionsmitarbeiter (m/w/d) für die Verputzerei (copy)](https://www.persy.jobs/persy/l/job-jv62y-a-stellenangebote-Produktionsmitarbeiter-m-w-d-fuer-die-Verputzerei-copy-Vollzeit-job-in-Schorndorf-73614-Baden-Wuerttemberg) · 73614 Schorndorf Deutschland · seit 2026-11-21
 - [Produktionsmitarbeiter Endkontrolle (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jv638-a-stellenangebote-Produktionsmitarbeiter-Endkontrolle-m-w-d-copy-Vollzeit-job-in-Schorndorf-73614-Baden-Wuerttemberg) · 73614 Schorndorf Deutschland · seit 2026-11-21
+- [Produktionsmitarbeiter für die Bulk-Herstellung (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jykxy-a-stellenangebote-Produktionsmitarbeiter-fuer-die-Bulk-Herstellung-m-w-d-copy-Vollzeit-job-in-Ludwigsburg-Wuerttemberg-71638-Baden-Wuerttemberg) · 71638 Ludwigsburg, Württemberg Deutschland · seit 2026-12-07
+- [Produktionsmitarbeiter WIG-Schweißer (m/w/d) - Rohrgruppenbau (copy)](https://www.persy.jobs/persy/l/job-jykvx-a-stellenangebote-Produktionsmitarbeiter-WIG-Schweisser-m-w-d-Rohrgruppenbau-copy-Vollzeit-job-in-Urbach-73660-Baden-Wuerttemberg) · 73660 Urbach Deutschland · seit 2026-12-07
 - [QS-Mitarbeiter für den Feinmessraum (m/w/d)](https://www.persy.jobs/persy/l/job-ju3sz-a-stellenangebote-QS-Mitarbeiter-fuer-den-Feinmessraum-m-w-d-Vollzeit-job-in-Leutenbach-71397-Baden-Wuerttemberg) · 71397 Leutenbach Deutschland · seit 2026-11-21
 - [Schreiner (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jxhw1-a-stellenangebote-Schreiner-m-w-d-copy-Vollzeit-job-in-Waiblingen-71332-Baden-Wuerttemberg) · 71332 Waiblingen Deutschland · seit 2026-11-30
 - [Stahlschlosser (m/w/d)](https://www.persy.jobs/persy/l/job-jwqn6-a-stellenangebote-Stahlschlosser-m-w-d-Vollzeit-job-in-Kornwestheim-70806-Baden-Wuerttemberg) · 70806 Kornwestheim Deutschland · seit 2026-11-23
 - [Unterstützung Arbeitsvorbereitung (m/w/d)](https://www.persy.jobs/persy/l/job-jvds8-a-stellenangebote-Unterstuetzung-Arbeitsvorbereitung-m-w-d-Vollzeit-job-in-Leutenbach-71397-Baden-Wuerttemberg) · 71397 Leutenbach Deutschland · seit 2026-11-21
 - [Verfahrensmechaniker (m/w/d) Kunststoff (copy)](https://www.persy.jobs/persy/l/job-jv64a-a-stellenangebote-Verfahrensmechaniker-m-w-d-Kunststoff-copy-Vollzeit-job-in-Marbach-am-Neckar-71672-Baden-Wuerttemberg) · 71672 Marbach am Neckar Deutschland · seit 2026-11-21
 - [Verpacker (m/w/d)](https://www.persy.jobs/persy/l/job-jwqmk-a-stellenangebote-Verpacker-m-w-d-Vollzeit-job-in-Neuhausen-auf-den-Fildern-73765-Baden-Wuerttemberg) · 73765 Neuhausen auf den Fildern Deutschland · seit 2026-11-23
+- [Werkzeugmechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyk74-a-stellenangebote-Werkzeugmechaniker-m-w-d-Vollzeit-job-in-Magstadt-71106-Baden-Wuerttemberg) · 71106 Magstadt Deutschland · seit 2026-12-07
 - [Zerspanungsmechaniker (m/w/d) (copy)](https://www.persy.jobs/persy/l/job-jxc4a-a-stellenangebote-Zerspanungsmechaniker-m-w-d-copy-Vollzeit-job-in-Stuttgart-70193-Baden-Wuerttemberg) · 70193 Stuttgart Deutschland · seit 2026-11-27
 - [Zerspanungsmechaniker - manuelle Mechanik (m/w/d)](https://www.persy.jobs/persy/l/job-jwqox-a-stellenangebote-Zerspanungsmechaniker-manuelle-Mechanik-m-w-d-Vollzeit-job-in-Leutenbach-71397-Baden-Wuerttemberg) · 71397 Leutenbach Deutschland · seit 2026-11-23
 - [Zerspanungsmechaniker / CNC- Fräser (m/w/d)](https://www.persy.jobs/persy/l/job-jwxte-a-stellenangebote-Zerspanungsmechaniker-CNC-Fraeser-m-w-d-Vollzeit-job-in-Leutenbach-71397-Baden-Wuerttemberg) · 71397 Leutenbach Deutschland · seit 2026-11-24
@@ -3498,10 +3928,10 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Abschlussarbeit Vehicle Systems (m/w/d)](https://careers.mahle.com/job/Stuttgart-Abschlussarbeit-Vehicle-Systems-%28mwd%29-70376/1439096833) · Stuttgart, DE, 70376 · seit 2026-11-18
 - [Ausbildung: Industriemechaniker (m/w/d) 2027](https://careers.mahle.com/job/M%C3%BChlacker-Ausbildung-Industriemechaniker-%28mwd%29-2027-75417/1419092633) · Mühlacker, DE, 75417 · seit 2026-11-08
 - [Ausbildung: Industriemechaniker (m/w/d) 2027](https://careers.mahle.com/job/Markgr%C3%B6ningen-Ausbildung-Industriemechaniker-%28mwd%29-2027-71706/1405005433) · Markgröningen, DE, 71706 · seit 2026-11-18
+- [Ausbildung: Kaufleute für Digitalisierungsmanagement 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Ausbildung-Kaufleute-f%C3%BCr-Digitalisierungsmanagement-2027-%28mwd%29-70376/1388380133) · Stuttgart, DE, 70376 · seit 2026-12-07
 - [Ausbildung: Mechatroniker (m/w/d) 2027](https://careers.mahle.com/job/M%C3%BChlacker-Ausbildung-Mechatroniker-%28mwd%29-2027-75417/1419090033) · Mühlacker, DE, 75417 · seit 2026-11-08
 - [Ausbildung: Technischer Produktdesigner 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Ausbildung-Technischer-Produktdesigner-2027-%28mwd%29-70376/1388328633) · Stuttgart, DE, 70376 · seit 2026-11-19
 - [Doktorand Gesamtfahrzeugsimulation für Heavy-Duty- und Off-Highway-Anwendungen (m/w/d)](https://careers.mahle.com/job/Stuttgart-Doktorand-Gesamtfahrzeugsimulation-f%C3%BCr-Heavy-Duty-und-Off-Highway-Anwendungen-%28mwd%29-70376/1457871633) · Stuttgart, DE, 70376 · seit 2026-11-18
-- [Duales Studium:  Data Science und Künstliche Intelligenz 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Duales-Studium-Data-Science-und-K%C3%BCnstliche-Intelligenz-2027-%28mwd%29-70376/1389131133) · Stuttgart, DE, 70376 · seit 2026-12-01
 - [Duales Studium: Allgemeines Wirtschaftsingenieurwesen 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Duales-Studium-Allgemeines-Wirtschaftsingenieurwesen-2027-%28mwd%29-70376/1388265633) · Stuttgart, DE, 70376 · seit 2026-12-01
 - [Duales Studium: Elektrotechnik und Informationstechnik - Elektronik 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Duales-Studium-Elektrotechnik-und-Informationstechnik-Elektronik-2027-%28mwd%29-70376/1388653833) · Stuttgart, DE, 70376 · seit 2026-12-01
 - [Duales Studium: Informatik - IT-Automotive 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Duales-Studium-Informatik-IT-Automotive-2027-%28mwd%29-70376/1388734833) · Stuttgart, DE, 70376 · seit 2026-11-18
@@ -3510,6 +3940,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Kooperatives Studium (m/w/d): Mechatronik Plus 2027](https://careers.mahle.com/job/M%C3%BChlacker-Kooperatives-Studium-%28mwd%29-Mechatronik-Plus-2027-75417/1419093733) · Mühlacker, DE, 75417 · seit 2026-11-08
 - [Kooperatives Studium Plus: Digital Engineering - Robotik 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Kooperatives-Studium-Plus-Digital-Engineering-Robotik-2027-%28mwd%29-70376/1388744833) · Stuttgart, DE, 70376 · seit 2026-11-18
 - [Materialprüfer (m/w/d) Ultraschall- und Röntgenprüfung - befristet](https://careers.mahle.com/job/Markgr%C3%B6ningen-Materialpr%C3%BCfer-%28mwd%29-Ultraschall-und-R%C3%B6ntgenpr%C3%BCfung-befristet-71706/1445912033) · Markgröningen, DE, 71706 · seit 2026-11-18
+- [Mitarbeiter Betriebskantine (m/w/d)](https://careers.mahle.com/job/Stuttgart-Mitarbeiter-Betriebskantine-%28mwd%29-70376/1463873933) · Stuttgart, DE, 70376 · seit 2026-12-07
 - [Mitarbeiter Oberfläche (m/w/d) - befristet](https://careers.mahle.com/job/Markgr%C3%B6ningen-Mitarbeiter-Oberfl%C3%A4che-%28mwd%29-befristet-71706/1420801133) · Markgröningen, DE, 71706 · seit 2026-11-27
 - [Praktikum Agentic A.I. im Software Development Lifecycle im Bereich Thermomanagement (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Agentic-A_I_-im-Software-Development-Lifecycle-im-Bereich-Thermomanagement-%28mwd%29-70469/1440350833) · Stuttgart, DE, 70469 · seit 2026-11-20
 - [Praktikum AI & Machine Learning für Automotive-Softwareprodukte (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-AI-&-Machine-Learning-f%C3%BCr-Automotive-Softwareprodukte-%28mwd%29-70469/1440350933) · Stuttgart, DE, 70469 · seit 2026-11-20
@@ -3525,7 +3956,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Praktikum Hardware-Entwicklung, Validierung und Simulation, E-Mobility, Wireless Charging (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Hardware-Entwicklung%2C-Validierung-und-Simulation%2C-E-Mobility%2C-Wireless-Charging-%28mwd%29-70376/1439053733) · Stuttgart, DE, 70376 · seit 2026-12-02
 - [Praktikum Hardware-Entwicklung, Validierung und Simulation, Wireless Charging 22kW+  (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Hardware-Entwicklung%2C-Validierung-und-Simulation%2C-Wireless-Charging-22kW%2B-%28mwd%29-70376/1439050533) · Stuttgart, DE, 70376 · seit 2026-12-04
 - [Praktikum internationale Personalentwicklung und Talentmanagement (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-internationale-Personalentwicklung-und-Talentmanagement-%28mwd%29-70376/1439051333) · Stuttgart, DE, 70376 · seit 2026-12-05
-- [Praktikum Internes Kontrollsystem (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Internes-Kontrollsystem-%28mwd%29-70376/1441984633) · Stuttgart, DE, 70376 · seit 2026-11-18
 - [Praktikum Konzerndatenschutz (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Konzerndatenschutz-%28mwd%29-70376/1453449433) · Stuttgart, DE, 70376 · seit 2026-12-06
 - [Praktikum Machine Learning für energieeffiziente Fahrzeugregelung und Thermomanagement (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Machine-Learning-f%C3%BCr-energieeffiziente-Fahrzeugregelung-und-Thermomanagement-%28mwd%29-70469/1448932633) · Stuttgart, DE, 70469 · seit 2026-12-02
 - [Praktikum Markt- und Wettbewerbsbeobachtung (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Markt-und-Wettbewerbsbeobachtung-%28mwd%29-70376/1440980033) · Stuttgart, DE, 70376 · seit 2026-11-20
@@ -3622,12 +4052,10 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Arbeitserzieher / Fachkraft für Arbeits- und Berufsförderung (m/w/d) in Teilzeit I Arbeitsgruppenleitung Werkstatt für Menschen mit Behinderung](https://jobs.paulinenpflege.de/Arbeitserzieher-Fachkraft-fuer-Arbeits-und-Berufsfoerderun-de-j3498.html) · 71540 Murrhardt Baden-Württemberg DE · seit 2026-11-24
 - [Ausbildung Heilerziehungspflege / Heilerziehungsassistenz](https://jobs.paulinenpflege.de/Ausbildung-Heilerziehungspflege-Heilerziehungsassistenz-de-j3407.html) · 71522 Backnang Baden-Württemberg DE / 71540 Murrhardt Baden-Württemberg DE / 71364 Winnenden Baden-Württemberg DE · seit 2026-11-08
 - [Duales Studium Soziale Arbeit](https://jobs.paulinenpflege.de/Duales-Studium-Soziale-Arbeit-de-j3405.html) · x Rems-Murr-Kreis DE · seit 2026-11-08
-- [Erzieher/ pädagogische Hilfskraft / Quereinsteiger (m/w/d) in Teilzeit I  Mittagspausenbetreuung an der Lehenbachschule in Winterbach](https://jobs.paulinenpflege.de/Erzieher-paedagogische-Hilfskraft-Quereinsteiger-mwd-in-Te-de-j3484.html) · 73650 Winterbach Baden-Württemberg DE · seit 2026-11-08
 - [Freiwilliges Soziales Jahr oder Bundesfreiwilligendienst](https://jobs.paulinenpflege.de/Freiwilliges-Soziales-Jahr-oder-Bundesfreiwilligendienst-de-j3458.html) · x Rems-Murr-Kreis DE · seit 2026-11-08
 - [Heilerziehungspfleger / Pflegefachkraft (m/w/d) in Vollzeit I Bezugsbetreuung Wohnangebot Martin-Gruner-Haus](https://jobs.paulinenpflege.de/Heilerziehungspfleger-Pflegefachkraft-mwd-in-Vollzeit-I-Be-de-j3500.html) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-26
 - [Heilerziehungspfleger / Pädagogische Fachkraft (m/w/d) in Teilzeit / Vollzeit | Sozialpsychiatrisches Wohnangebot "Haus Plattenwald"](https://jobs.paulinenpflege.de/Heilerziehungspfleger-Paedagogische-Fachkraft-mwd-in-Teilz-de-j3503.html) · 71522 Backnang Baden-Württemberg DE · seit 2026-12-02
 - [Heilerziehungspfleger / Sozialpädagoge (m/w/d) in Teilzeit / Vollzeit I Sozialpsychiatrische Außenwohngruppe](https://jobs.paulinenpflege.de/Heilerziehungspfleger-Sozialpaedagoge-mwd-in-Teilzeit-Voll-de-j3504.html) · 71522 Backnang Baden-Württemberg DE · seit 2026-12-03
-- [Jugend- und Heimerzieher / Erzieher / Kindheitspädagoge (m/w/d)  in Teilzeit I Kinderwohngruppe in Winnenden](https://jobs.paulinenpflege.de/Jugend-und-Heimerzieher-Erzieher-Kindheitspaedagoge-mwd-in-de-j3493.html) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-20
 - [Praxisintegrierte Ausbildung Jugend- und Heimerziehung](https://jobs.paulinenpflege.de/Praxisintegrierte-Ausbildung-Jugend-und-Heimerziehung-de-j3408.html) · x Rems-Murr-Kreis DE · seit 2026-11-08
 - [Sachbearbeitung (m/w/d) in Teilzeit I Verwaltung Jugendhilfeverbund](https://jobs.paulinenpflege.de/Sachbearbeitung-mwd-in-Teilzeit-I-Verwaltung-Jugendhilfeve-de-j3502.html) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-27
 - [Sozialpädagoge / Sozialarbeiter (m/w/d) in Teilzeit I Abteilungsleitung  stationäre Jugendhilfe](https://jobs.paulinenpflege.de/Sozialpaedagoge-Sozialarbeiter-mwd-in-Teilzeit-I-Abteilung-de-j3497.html) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-24
@@ -3635,7 +4063,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 ### Paulinenpflege Winnenden e.V.
 
 - [Arbeitserzieher / Fachkraft für Arbeits- und Berufsförderung (m/w/d) in Teilzeit I Arbeitsgruppenleitung Werkstatt für Menschen mit Behinderung](https://rems-murr-jobs.de/job/arbeitserzieher-fachkraft-fuer-arbeits-und-berufsfoerderung-mwd-teilzeit-i-arbeitsgruppenleitung-1811781) · 71540 Murrhardt Baden-Württemberg DE · seit 2026-11-25
-- [Erzieher/ pädagogische Hilfskraft / Quereinsteiger (m/w/d) in Teilzeit I Mittagspausenbetreuung an der Lehenbachschule in Winterbach](https://rems-murr-jobs.de/job/erzieher-paedagogische-hilfskraft-quereinsteiger-mwd-teilzeit-i-mittagspausenbetreuung-der-1811041) · 73 Winterbach Baden-Württemberg DE · seit 2026-11-30
 - [Heilerziehungspfleger / Pflegefachkraft (m/w/d) in Vollzeit I Bezugsbetreuung Wohnangebot Martin-Gruner-Haus](https://rems-murr-jobs.de/job/heilerziehungspfleger-pflegefachkraft-mwd-vollzeit-i-bezugsbetreuung-wohnangebot-martin-gruner-haus-1811945) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-30
 - [Heilerziehungspfleger / Pädagogische Fachkraft (m/w/d) in Teilzeit / Vollzeit | Sozialpsychiatrisches Wohnangebot "Haus Plattenwald"](https://rems-murr-jobs.de/job/heilerziehungspfleger-paedagogische-fachkraft-mwd-teilzeit-vollzeit-sozialpsychiatrisches-1812034) · 71522 Backnang Baden-Württemberg DE · seit 2026-12-03
 
@@ -3829,6 +4256,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Elektrohelfer](https://www.persona.de/jobs/elektrohelfer-ammerbuch/b101b1cb-76d4-4530-92ff-dcf4afc7070e) · 72119 Ammerbuch BW DE · seit 2026-11-22
 - [Elektrohelfer (m/w/d)](https://www.persona.de/jobs/elektrohelfer-m-w-d-tuebingen/0ca7ff36-ef3b-4e3d-a827-9bd13658a064) · 72072 Tübingen BW DE · seit 2026-11-22
 - [Elektroinstallateur (m/w/d)](https://www.persona.de/jobs/elektroinstallateur-m-w-d-waiblingen/7e6b3e92-cba4-4a73-b125-75a6aab827a9) · 71332 Waiblingen BW DE · seit 2026-11-22
+- [Elektroniker (m/w/d)](https://www.persona.de/jobs/elektroniker-m-w-d-tuebingen/f675de60-204f-432d-a51d-29b649d2fd6e) · 72805 Tübingen BW DE · seit 2026-12-07
 - [Elektroniker (m/w/d)](https://www.persona.de/jobs/elektroniker-m-w-d-nuertingen/81a90683-0d23-4781-b3f0-1946bac7b9f7) · 72622 Nürtingen BW DE · seit 2026-11-22
 - [Elektroniker (m/w/d)](https://www.persona.de/jobs/elektroniker-m-w-d-backnang/5471f4f0-4f3d-4678-85b7-19ece3ae2cc7) · 71522 Backnang BW DE · seit 2026-11-22
 - [Elektroniker Automatisierungstechnik (m/w/d)](https://www.persona.de/jobs/elektroniker-automatisierungstechnik-m-w-d-backnang-plus/718c8c80-04ce-44ed-9366-aa5ac20979a5) · 71522 Backnang + Rems-Murr-Kreis BW DE · seit 2026-11-22
@@ -3858,7 +4286,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Galvaniseur Teilegalvanik (m/w/d)](https://www.persona.de/jobs/galvaniseur-teilegalvanik-m-w-d-backnang/272ffabd-5c4c-487c-aa8c-ece0bf3471e9) · 71522 Backnang BW DE · seit 2026-11-22
 - [Goldschmied (m/w/d)](https://www.persona.de/jobs/goldschmied-m-w-d-pforzheim/ea54511f-8f00-4f98-b070-feeb7f755a20) · 75172 Pforzheim BW DE · seit 2026-12-03
 - [Grünanlagenpfleger (m/w/d)](https://www.persona.de/jobs/gruenanlagenpfleger-m-w-d-tuebingen/5ee6b679-a84b-4bb2-8af0-b60a0cb5046a) · 72070 Tübingen BW DE · seit 2026-12-04
-- [HR Administrator Payroll (m/w/d)](https://www.persona.de/jobs/hr-administrator-payroll-m-w-d-murr/1dc56bde-9e55-409c-8b1e-20bd94222dfb) · 71711 Murr BW DE · seit 2026-11-22
 - [HR Spezialist (m/w/d)](https://www.persona.de/jobs/hr-spezialist-m-w-d-pforzheim/2f929885-37a8-4755-b1fb-bcf86f3c58a9) · 75179 Pforzheim BW DE · seit 2026-11-22
 - [Industrieelektriker (m/w/d)](https://www.persona.de/jobs/industrieelektriker-m-w-d-markgroenigen/ce92a024-b041-4bd6-9311-1cea09d2ba0b) · 71706 Markgrönigen BW DE · seit 2026-11-22
 - [Industriekaufmann (m/w/d)](https://www.persona.de/jobs/industriekaufmann-m-w-d-backnang/4144847b-b2e7-4797-bcf5-e4a0449eb3f2) · 71522 Backnang BW DE · seit 2026-11-22
@@ -3925,6 +4352,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Mechaniker Maschinenbau (m/w/d)](https://www.persona.de/jobs/mechaniker-maschinenbau-m-w-d-winterbach/23b2d590-7e11-49be-b83d-e372ed6a46cc) · 73650 Winterbach BW DE · seit 2026-11-30
 - [Mechaniker Raumfahrt Equipment (m/w/d)](https://www.persona.de/jobs/mechaniker-raumfahrt-equipment-m-w-d-backnang/e1a5334a-2da5-4473-bd1a-193209831d36) · 71522 Backnang BW DE · seit 2026-11-22
 - [Mechatroniker (m/w/d)](https://www.persona.de/jobs/mechatroniker-m-w-d-schorndorf/9706057a-a483-4f75-a971-e40899d27fe0) · 73614 Schorndorf BW DE · seit 2026-11-22
+- [Mechatroniker (m/w/d)](https://www.persona.de/jobs/mechatroniker-m-w-d-neu-donautal/e32bd1f4-77e9-4a54-b98b-61d24a2ec187) · 73230 Neu-Donautal BW DE · seit 2026-12-07
 - [Mechatroniker (m/w/d)](https://www.persona.de/jobs/mechatroniker-m-w-d-riederich/5683beb2-2a7a-46ef-a8c3-b4c132963c1a) · 72585 Riederich BW DE · seit 2026-11-22
 - [Mechatroniker (m/w/d)](https://www.persona.de/jobs/mechatroniker-m-w-d-langenmorgen-6/c2b8ee18-04dd-468a-a51f-3a315f7bb368) · 75015 Langenmorgen 6 BW DE · seit 2026-11-22
 - [Mechatroniker (m/w/d)](https://www.persona.de/jobs/mechatroniker-m-w-d-neckartenzlinge/e72d5d83-efa2-430c-9c3e-7e755c9a86f9) · 72654 Neckartenzlingen BW DE · seit 2026-11-22
@@ -4003,6 +4431,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Staplerfahrer (m/w/d)](https://www.persona.de/jobs/staplerfahrer-m-w-d-illingen/d44b8a3c-607f-4cd3-9c75-11ebbab3ba72) · 75428 Illingen BW DE · seit 2026-11-22
 - [Staplerfahrer (m/w/d)](https://www.persona.de/jobs/staplerfahrer-m-w-d-renningen/747e2cf6-2280-4f85-abe4-15cffa5806ac) · 71229 Renningen BW DE · seit 2026-11-22
 - [Staplerfahrer (m/w/d)](https://www.persona.de/jobs/staplerfahrer-m-w-d-friolzheim/740b4362-3067-4f34-8caf-503c501a7ef4) · 71292 Friolzheim BW DE · seit 2026-11-22
+- [Staplerfahrer (m/w/d)](https://www.persona.de/jobs/staplerfahrer-m-w-d-hohenacker/085d3d38-552e-4d3c-849e-38975a5eb83c) · 71336 Hohenacker BW DE · seit 2026-12-07
 - [Staplerfahrer (m/w/d)](https://www.persona.de/jobs/staplerfahrer-m-w-d-aspach/0f4b7007-ab66-4690-8f43-ef6f0c71b7b2) · 71546 Aspach BW DE · seit 2026-11-22
 - [Staplerfahrer (m/w/d)](https://www.persona.de/jobs/staplerfahrer-m-w-d-backnang/7f7d7945-586c-456a-8779-d9694c27fb61) · 71522 Backnang BW DE · seit 2026-11-22
 - [Steuerfachwirt (m/w/d)](https://www.persona.de/jobs/steuerfachwirt-m-w-d-erligheim/93a7fbae-8eba-47b0-8856-f0f57d73c53a) · 74391 Erligheim BW DE · seit 2026-11-25
@@ -4270,7 +4699,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Aushilfe / Minijob Reinigung (m/w/d)](https://karriere.rewe.de/jobs/rewe/980641-de_DE/Aushilfe-Minijob-Reinigung-m-w-d-Leinfelden-Echterdingen.html?feedId=172701) · 70771 Leinfelden-Echterdingen BW DE · seit 2026-11-23
 - [Aushilfe / Minijob Reinigung (m/w/d)](https://karriere.rewe.de/jobs/rewe/988400-de_DE/Aushilfe-Minijob-Reinigung-m-w-d-Esslingen-am-Neckar.html?feedId=172701) · 73734 Esslingen am Neckar BW DE · seit 2026-11-30
 - [Bereichsleiter Frischetheke (m/w/d)](https://karriere.rewe.de/jobs/rewe/988521-de_DE/Bereichsleiter-Frischetheke-m-w-d-Stuttgart-Weilimdorf.html?feedId=172701) · 70499 Stuttgart Weilimdorf BW DE · seit 2026-12-01
-- [Bereichsleitung Frischetheke (m/w/d)](https://karriere.rewe.de/jobs/rewe/980036-de_DE/Bereichsleitung-Frischetheke-m-w-d-Oehringen.html?feedId=172701) · 74613 Öhringen BW DE · seit 2026-11-23
 - [Bereichsleitung Frischetheke (m/w/d)](https://karriere.rewe.de/jobs/rewe/980331-de_DE/Bereichsleitung-Frischetheke-m-w-d-Beilstein.html?feedId=172701) · 71717 Beilstein BW DE · seit 2026-11-23
 - [Duales Bachelor-Studium (B.A.), Studienrichtung Handel](https://karriere.rewe.de/jobs/rewe/984799-de_DE/Duales-Bachelor-Studium-B-A-Studienrichtung-Handel-Stuttgart-Ost.html?feedId=172701) · 70188 Stuttgart/Ost Bade DE · seit 2026-11-23
 - [Duales Bachelor-Studium (B.A.), Studienrichtung Handel](https://karriere.rewe.de/jobs/rewe/985793-de_DE/Duales-Bachelor-Studium-B-A-Studienrichtung-Handel-Neckarsulm.html?feedId=172701) · 74172 Neckarsulm Bade DE · seit 2026-11-23
@@ -4318,6 +4746,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Verkäufer Frischetheke (m/w/d)](https://karriere.rewe.de/jobs/rewe/980337-de_DE/Verkaeufer-Frischetheke-m-w-d-Beilstein.html?feedId=172701) · 71717 Beilstein BW DE · seit 2026-11-23
 - [Verkäufer Frischetheke (m/w/d)](https://karriere.rewe.de/jobs/rewe/982714-de_DE/Verkaeufer-Frischetheke-m-w-d-Metzingen.html?feedId=172701) · 72555 Metzingen BW DE · seit 2026-11-23
 - [Verkäufer Frischetheke (m/w/d)](https://karriere.rewe.de/jobs/rewe/980792-de_DE/Verkaeufer-Frischetheke-m-w-d-Leinfelden-Echterdingen.html?feedId=172701) · 70771 Leinfelden-Echterdingen BW DE · seit 2026-11-23
+- [Verkäufer Frischetheke (m/w/d)](https://karriere.rewe.de/jobs/rewe/989142-de_DE/Verkaeufer-Frischetheke-m-w-d-Stuttgart-Weilimdorf.html?feedId=172701) · 70499 Stuttgart Weilimdorf BW DE · seit 2026-12-07
 - [Verkäufer Frischetheke (m/w/d)](https://karriere.rewe.de/jobs/rewe/986811-de_DE/Verkaeufer-Frischetheke-m-w-d-Stuttgart-Degerloch.html?feedId=172701) · 70597 Stuttgart Degerloch BW DE · seit 2026-11-23
 - [Verkäufer Frischetheke (m/w/d)](https://karriere.rewe.de/jobs/rewe/988305-de_DE/Verkaeufer-Frischetheke-m-w-d-Asperg.html?feedId=172701) · 71679 Asperg BW DE · seit 2026-11-27
 - [Verkäufer Frischetheke (m/w/d)](https://karriere.rewe.de/jobs/rewe/981017-de_DE/Verkaeufer-Frischetheke-m-w-d-Deizisau.html?feedId=172701) · 73779 Deizisau BW DE · seit 2026-11-23
@@ -4326,6 +4755,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Verkäufer Getränke (m/w/d)](https://karriere.rewe.de/jobs/rewe/988516-de_DE/Verkaeufer-Getraenke-m-w-d-Kirchheim-unter-Teck.html?feedId=172701) · 73230 Kirchheim unter Teck BW DE · seit 2026-12-01
 - [Verkäufer mit Kassiertätigkeit (m/w/d)](https://karriere.rewe.de/jobs/rewe/986649-de_DE/Verkaeufer-mit-Kassiertaetigkeit-m-w-d-Schwaebisch-Hall.html?feedId=172701) · 74523 Schwäbisch Hall BW DE · seit 2026-11-23
 - [Verkäufer mit Kassiertätigkeit (m/w/d)](https://karriere.rewe.de/jobs/rewe/983775-de_DE/Verkaeufer-mit-Kassiertaetigkeit-m-w-d-Fellbach.html?feedId=172701) · 70736 Fellbach BW DE · seit 2026-11-23
+- [Verkäufer mit Kassiertätigkeit (m/w/d)](https://karriere.rewe.de/jobs/rewe/989108-de_DE/Verkaeufer-mit-Kassiertaetigkeit-m-w-d-Metzingen.html?feedId=172701) · 72555 Metzingen BW DE · seit 2026-12-07
 - [Verkäufer mit Kassiertätigkeit (m/w/d)](https://karriere.rewe.de/jobs/rewe/983772-de_DE/Verkaeufer-mit-Kassiertaetigkeit-m-w-d-Waiblingen.html?feedId=172701) · 71334 Waiblingen BW DE · seit 2026-11-23
 - [Verkäufer mit Kassiertätigkeit (m/w/d)](https://karriere.rewe.de/jobs/rewe/982986-de_DE/Verkaeufer-mit-Kassiertaetigkeit-m-w-d-Fellbach.html?feedId=172701) · 70736 Fellbach BW DE · seit 2026-11-23
 - [Verkäufer mit Kassiertätigkeit (m/w/d)](https://karriere.rewe.de/jobs/rewe/981012-de_DE/Verkaeufer-mit-Kassiertaetigkeit-m-w-d-Plochingen.html?feedId=172701) · 73207 Plochingen BW DE · seit 2026-11-23
@@ -4359,6 +4789,8 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 
 ### RIVA FACILITIES GmbH
 
+- [Anlagenmechaniker SHK – Geselle (m/w/d)](https://mpire.jobs.personio.de/job/2924375) · Backnang Lerchenäcker · seit 2026-12-07
+- [Installateur- und Heizungsbauermeister (m/w/d)](https://mpire.jobs.personio.de/job/2921970) · Backnang Lerchenäcker · seit 2026-12-07
 - [Meister für Energie- und Gebäudetechnik (m/w/d)](https://mpire.jobs.personio.de/job/2748027) · Backnang Lerchenäcker · seit 2026-11-08
 
 ### RIVA GmbH Engineering
@@ -4379,7 +4811,6 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 ### Robert Bosch Krankenhaus GmbH
 
 - [Akademisch qualifizierte Pflegefachperson (AQP) innerhalb des stationären Settings am Standort Gerokstraße](https://jobs.smartrecruiters.com/robertboschkrankenhausgmbh/744000162480999-akademisch-qualifizierte-pflegefachperson-aqp-innerhalb-des-stationaren-settings-am-standort-gerokstra-e) · Gerokstraße, Stuttgart, Baden-Württemberg · seit 2026-11-19
-- [Akademisch qualifizierte Pflegefachperson (AQP) innerhalb des stationären Settings am Standort Hohenheimer Straße](https://jobs.smartrecruiters.com/robertboschkrankenhausgmbh/744000162480789-akademisch-qualifizierte-pflegefachperson-aqp-innerhalb-des-stationaren-settings-am-standort-hohenheimer-stra-e-) · Hohenheimer Straße 70, Stuttgart, 70184, Baden-Württemberg · seit 2026-11-19
 - [Akademisch qualifizierte Pflegefachperson mit zweijähriger Berufserfahrung (AQP+) am Standort Burgholzhof (m/w/d)](https://jobs.smartrecruiters.com/robertboschkrankenhausgmbh/744000163830101-akademisch-qualifizierte-pflegefachperson-mit-zweijahriger-berufserfahrung-aqp-am-standort-burgholzhof-m-w-d-) · Auerbachstraße, Stuttgart, 70, Baden-Württemberg · seit 2026-11-26
 - [Dualer Student (m/w/d) für unser primärqualifizierendes Studium  „Pflege B.Sc.“](https://jobs.smartrecruiters.com/robertboschkrankenhausgmbh/744000165209054-dualer-student-m-w-d-fur-unser-primarqualifizierendes-studium-pflege-b-sc-) · Auerbachstraße 110, Stuttgart, 70376, Baden-Württemberg · seit 2026-12-04
 - [Medizinische/r Mitarbeiter/in (m/w/d) für die onkologische Ambulanz in Teilzeit (50%)](https://jobs.smartrecruiters.com/robertboschkrankenhausgmbh/744000165042239-medizinische-r-mitarbeiter-in-m-w-d-fur-die-onkologische-ambulanz-in-teilzeit-50-) · Auerbachstraße 110, Stuttgart, 70376, Baden-Württemberg · seit 2026-12-04
@@ -4558,9 +4989,9 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [KONSTRUKTEUR (m|w|d)](https://rems-murr-jobs.de/job/konstrukteur-mwd-1798086) · 73642 Welzheim Baden-Württemberg DE · seit 2026-11-23
 - [Produktionsleitung  (m|w|d)](https://rems-murr-jobs.de/job/produktionsleitung-mwd-1803947) · 73642 Welzheim Baden-Württemberg DE · seit 2026-12-04
 
-### Stadt Murrhardt und Stadtwerke Murrhardt
+### ST Stanztechnik GmbH
 
-- [Monteur / Anlagenmechaniker / Fachkraft für Wasserversorgungstechnik (m/w/d)](https://rems-murr-jobs.de/job/monteur-anlagenmechaniker-fachkraft-fuer-wasserversorgungstechnik-mwd-1800653) · 71540 Murrhardt Baden-Württemberg DE · seit 2026-11-30
+- [Assistenz im Projektmanagement (m/w/d)](https://neckarfilsjobs.de/job/assistenz-im-projektmanagement-mwd-1252363) · 72669 Unterensingen Baden-Württemberg DE · seit 2026-12-07
 
 ### Stadt Nürtingen
 
@@ -4576,6 +5007,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Ehrenamtliche Verstärkung für die Sprachförderung Schorndorf (m/w/d)](https://karriere.schorndorf.de/Ehrenamtliche-Verstaerkung-fuer-die-Sprachfoerderung-Schor-de-j1210.html) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-11-08
 - [FSJ (m/w/d) in einer unserer Kindertagesstätten  zum 01.09.2027](https://karriere.schorndorf.de/FSJ-mwd-in-einer-unserer-Kindertagesstaetten-zum-01092027-de-j1233.html) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-11-17
 - [FSJ (m/w/d) zum nächstmöglichen Zeitpunkt](https://karriere.schorndorf.de/FSJ-mwd-zum-naechstmoeglichen-Zeitpunkt-de-j1221.html) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-11-18
+- [Leitung unserer Kindertagesstätte Schurwaldwichtel (m/w/d)](https://karriere.schorndorf.de/Leitung-unserer-Kindertagesstaette-Schurwaldwichtel-mwd-de-j1239.html) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-12-07
 - [Teamleitung Schulkindbetreuung der Fuchshofschule und Reinhold-Maier-Schule (m/w/d)](https://karriere.schorndorf.de/Teamleitung-Schulkindbetreuung-der-Fuchshofschule-und-Rein-de-j1237.html) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-11-24
 
 ### Stadt Waiblingen
@@ -4720,7 +5152,7 @@ Stand: 2026-12-06T18:12:11+00:00 · 4149 Stellen aus 64 von 73 Quellen
 - [Logistics Coordinator EMEA (f-m-d) Milwaukee®](https://ttiemea.wd3.myworkdayjobs.com/de-DE/TTI/job/Winnenden-Germany/Logistics-Coordinator-EMEA--f-m-d--Milwaukee-_JR5149) · DE Winnenden ELC Deutschland · seit 2026-11-27
 - [Packaging Engineer (f-m-d) - Milwaukee®](https://ttiemea.wd3.myworkdayjobs.com/de-DE/TTI/job/Winnenden-Germany/Packaging-Engineer--f-m-d-_JR5163) · DE Winnenden ELC Deutschland · seit 2026-11-26
 - [Senior HR Business Partner (m/f/d)](https://ttiemea.wd3.myworkdayjobs.com/de-DE/TTI/job/Winnenden-Germany/Senior-HR-Business-Partner--m-f-d-_JR5168) · DE Winnenden ELC Deutschland · seit 2026-11-27
-- [Supply Chain Intern (f-m-d) - Milwaukee®](https://ttiemea.wd3.myworkdayjobs.com/de-DE/TTI/job/Winnenden-Germany/Supply-Chain-Intern--f-m-d----Milwaukee-_JR5089) · DE Winnenden ELC Deutschland · seit 2026-11-17
+- [Service & Processes Project Manager (f-m-d)](https://ttiemea.wd3.myworkdayjobs.com/de-DE/TTI/job/Winnenden-Germany/Service---Processes-Project-Manager--f-m-d-_JR5055) · DE Winnenden ELC Deutschland · seit 2026-12-07
 - [Trainer (f-m-d)](https://ttiemea.wd3.myworkdayjobs.com/de-DE/TTI/job/Winnenden-Germany/Trainer--w-m-d-_JR5147) · DE Winnenden ELC Deutschland · seit 2026-11-24
 - [Werkstudent (w-m-d) im HR](https://ttiemea.wd3.myworkdayjobs.com/de-DE/TTI/job/Winnenden-Germany/Werkstudent--w-m-d--im-HR_JR4973) · DE Winnenden ELC Deutschland · seit 2026-11-17
 - [Working Student Product Management — Full-Stack Developer (m/f/d) Milwaukee®](https://ttiemea.wd3.myworkdayjobs.com/de-DE/TTI/job/Winnenden-Germany/Working-Student-Product-Management---Full-Stack-Developer--m-f-d--Milwaukee-_JR5164-1) · DE Winnenden ELC Deutschland · seit 2026-12-04
