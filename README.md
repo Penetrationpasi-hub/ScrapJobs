@@ -185,6 +185,15 @@ mit Begründung in `scrapling-server/ohne_stellen_ok.json` und zählen nicht. Wi
 bekommt sie wieder Stellen), erscheint ein Hinweis: dann aus der Liste streichen. Ein Test stellt sicher, dass dort
 nur Quellen des Katalogs stehen.
 
+**Einbruch (gelb):** Liefert eine Quelle mit Stellen weniger als die Hälfte des Medians ihrer letzten fünf erfolgreichen
+Läufe (und lag der Median bei mindestens 10), warnt „Quellen prüfen“ (`eingebrochen` in `pruefen.py`). So fallen stille
+Teilausfälle auf, die als `done` durchrutschen (Beispiel: GPM ab 06.12.2026 nur noch 28 statt rund 155 Stellen).
+
+**Warum jeden Tag ein roter und ein grüner Lauf?** Es gibt zwei Cron-Termine (04:05 und 05:05 UTC, der zweite als Reserve).
+Der erste Lauf sammelt; ist er rot, liegt das an „Quellen prüfen“. Der zweite wartet (concurrency) bis der erste fertig ist,
+sieht dann den heutigen Stand in `stellen.json` und überspringt alles – deshalb ist er grün, ohne etwas zu sammeln.
+Maßgeblich ist immer der Lauf mit dem Schritt *Sammeln*.
+
 **Wiederholung:** Quellen, die im Hauptdurchlauf mit einem vorübergehenden Fehler ausfallen (Timeout, Netzwerkfehler,
 5xx, robots.txt nicht lesbar), werden bis zu zweimal erneut abgefragt (nach 90 s und nach weiteren 180 s;
 `collect_with_retry` in `batch.py`); nur ein Erfolg ersetzt das erste Ergebnis. Für langsame Portale gilt ein längeres Zeitlimit je Abruf (`SLOW_REQUESTS`). Bleibt eine Quelle auch

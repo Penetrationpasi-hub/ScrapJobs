@@ -48,6 +48,18 @@ class PruefenTest(unittest.TestCase):
         fehler, _, _, _ = pruefen.pruefe([neu], {})
         self.assertEqual(fehler, [])  # nur Warnung, kein roter Lauf
 
+    def test_einbruch_gegen_den_median_der_letzten_laeufe(self):
+        rows = []
+        for tag, (a, b, c) in enumerate([(155, 20, 8), (160, 22, 8), (150, 21, 8), (155, 20, 8)]):
+            lauf = f"2026-12-0{tag + 1}T10"
+            rows += [zeile(lauf, "a", n=a), zeile(lauf, "b", n=b), zeile(lauf, "c", n=c)]
+        lauf = "2026-12-05T10"
+        rows += [zeile(lauf, "a", n=28), zeile(lauf, "b", n=11), zeile(lauf, "c", n=2)]
+        # a: 28 < 155/2 -> Warnung; b: 11 >= 21/2 -> keine; c: zu klein fuer eine Aussage
+        self.assertEqual([(r["quelle"], m) for r, m in pruefen.eingebrochen(rows)], [("a", 155)])
+        # zu wenig Vorlaeufe: keine Aussage
+        self.assertEqual(pruefen.eingebrochen(rows[-6:]), [])
+
     def test_laeufe_in_folge(self):
         rows = [zeile("2026-11-16T1", "a"), zeile("2026-11-17T1", "a", "timeout", 0), zeile("2026-11-18T1", "a", "timeout", 0)]
         self.assertEqual(pruefen.seit(rows, "a"), 2)

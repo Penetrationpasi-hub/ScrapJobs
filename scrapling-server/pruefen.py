@@ -58,6 +58,32 @@ def abgeschnitten(rows):
     return [r for r in rows if r["lauf"] == lauf and "timeout nach" in (r["detail"] or "")]
 
 
+def eingebrochen(rows, anteil=0.5, mindestens=10, vergleich=5):
+    """Quellen des juengsten Laufs mit Stellen, aber weniger als `anteil` des Medians der letzten Laeufe.
+
+    Faengt stille Ausfaelle ab (Anbieter liefert nur noch einen Teil, Seitenwechsel greift nicht mehr), die als
+    `done` mit Stellen durchrutschen. Nur Warnung: der Rueckgang kann echt sein. -> [(zeile, median)]
+    """
+    if not rows:
+        return []
+    lauf = max(r["lauf"] for r in rows)
+    treffer = []
+    for r in (r for r in rows if r["lauf"] == lauf):
+        n = int(r["stellen_lauf"] or 0)
+        if n == 0:
+            continue  # leer meldet pruefe()
+        frueher = sorted((x for x in rows if x["quelle"] == r["quelle"] and x["lauf"] < lauf
+                          and x["status"] == "done" and int(x["stellen_lauf"] or 0) > 0),
+                         key=lambda x: x["lauf"])[-vergleich:]
+        if len(frueher) < 3:
+            continue
+        werte = sorted(int(x["stellen_lauf"]) for x in frueher)
+        median = werte[len(werte) // 2]
+        if median >= mindestens and n < median * anteil:
+            treffer.append((r, median))
+    return sorted(treffer, key=lambda t: t[0]["label"].casefold())
+
+
 def seit(rows, quelle):
     """Laeufe ohne Ergebnis in Folge (neueste zuerst gezaehlt)."""
     n = 0
@@ -89,6 +115,10 @@ def main(argv=None):
     for r in teilweise:
         print(f"::warning::{r['label']} ({r['quelle']}) nicht vollständig gelesen: {r['detail']} - "
               f"Zeitbudget in batch.py (SLOW_SOURCES) erhöhen.")
+    einbruch = eingebrochen(rows)
+    for r, median in einbruch:
+        print(f"::warning::{r['label']} ({r['quelle']}): nur {r['stellen_lauf']} Stellen, zuletzt meist {median} - "
+              f"Quelle prüfen (Seitenwechsel, Schnittstelle, Filter).")
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a", encoding="utf-8") as fh:
@@ -104,6 +134,9 @@ def main(argv=None):
                 fh.write("\nVorübergehend nicht erreichbar (nur Warnung): " + ", ".join(r["quelle"] for r in warnungen) + "\n")
             if entbehrlich:
                 fh.write("\nVon der Ausnahmeliste streichen: " + ", ".join(r["quelle"] for r in entbehrlich) + "\n")
+            if einbruch:
+                fh.write("\nDeutlich weniger Stellen als sonst (nur Warnung): "
+                         + ", ".join(f"{r['quelle']} ({r['stellen_lauf']} statt meist {median})" for r, median in einbruch) + "\n")
             if teilweise:
                 fh.write("\nNicht vollständig gelesen (Zeitbudget, nur Warnung): "
                          + ", ".join(f"{r['quelle']} ({r['stellen_lauf']} Stellen)" for r in teilweise) + "\n")
