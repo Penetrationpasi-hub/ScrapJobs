@@ -1,84 +1,84 @@
 # Stellenkatalog
 
-Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
+Stand: 2026-12-09T22:33:54+00:00 · 4693 Stellen aus 64 von 73 Quellen
 
 ## Quellen
 
 | Quelle | Status | Stellen | Letzter Erfolg | Detail |
 | --- | --- | ---: | --- | --- |
-| Festo | done | 13 | 2026-12-08 |  |
+| Festo | done | 13 | 2026-12-09 |  |
 | Bosch | unsafe_target | 0 | – | Host nicht freigegeben: jobs.bosch.com |
 | ALDI SÜD | robots_unavailable | 413 | 2026-12-07 | HTTP 403 von karriere.aldi-sued.de (auch nach 2 Wiederholungen) |
-| dm-drogerie markt | done | 263 | 2026-12-08 |  |
-| toom Baumarkt | done | 28 | 2026-12-08 |  |
-| REWE | done | 216 | 2026-12-08 |  |
-| PENNY | done | 151 | 2026-12-08 |  |
+| dm-drogerie markt | done | 276 | 2026-12-09 |  |
+| toom Baumarkt | done | 28 | 2026-12-09 |  |
+| REWE | done | 222 | 2026-12-09 |  |
+| PENNY | done | 154 | 2026-12-09 |  |
 | Mercedes-Benz | unsupported | 0 | – | keine Anzeigenlinks auf https://jobs.mercedes-benz.com/ (3257 Zeichen, 0 Links, Titel «») |
-| STIHL | done | 118 | 2026-12-08 | 5 außerhalb 50 km um Waiblingen |
-| MAHLE / MAHLE Aftermarket | done | 49 | 2026-12-08 |  |
-| Diakonie Stetten | done | 61 | 2026-12-08 |  |
-| Robert Bosch Krankenhaus | done | 10 | 2026-12-08 |  |
-| Kärcher | done | 77 | 2026-12-08 |  |
-| Rems-Murr-Kliniken · Winnenden / Schorndorf | done | 12 | 2026-12-08 |  |
-| Landratsamt Rems-Murr-Kreis | done | 25 | 2026-12-08 |  |
-| Paulinenpflege Winnenden | done | 11 | 2026-12-08 |  |
-| Kreissparkasse Waiblingen | done | 5 | 2026-12-08 |  |
-| Stadt Waiblingen | done | 15 | 2026-12-08 |  |
-| TESAT-Spacecom | done | 33 | 2026-12-08 |  |
-| Airbus (Stuttgart, Laupheim, Backnang) | done | 5 | 2026-12-08 | 10 außerhalb 50 km um Waiblingen |
-| Klinikum Schloß Winnenden | done | 11 | 2026-12-08 |  |
-| Volksbank Stuttgart | done | 8 | 2026-12-08 |  |
-| Klinikum Stuttgart · Bad Cannstatt | done | 71 | 2026-12-08 |  |
-| Stadt Schorndorf | done | 6 | 2026-12-08 |  |
-| Oskar Frech / Frech-Gruppe | done | 2 | 2026-12-08 |  |
-| Peter Hahn | done | 1 | 2026-12-08 |  |
-| Syntegon | done | 5 | 2026-12-08 | 0 Stellen: 53 Adressen gelesen, 0 passend, 0 verworfen |
-| Catalent | done | 10 | 2026-12-08 |  |
+| STIHL | done | 118 | 2026-12-09 | 5 außerhalb 50 km um Waiblingen |
+| MAHLE / MAHLE Aftermarket | done | 48 | 2026-12-09 |  |
+| Diakonie Stetten | done | 61 | 2026-12-09 |  |
+| Robert Bosch Krankenhaus | done | 10 | 2026-12-09 |  |
+| Kärcher | done | 77 | 2026-12-09 |  |
+| Rems-Murr-Kliniken · Winnenden / Schorndorf | done | 12 | 2026-12-09 |  |
+| Landratsamt Rems-Murr-Kreis | done | 25 | 2026-12-09 |  |
+| Paulinenpflege Winnenden | done | 11 | 2026-12-09 |  |
+| Kreissparkasse Waiblingen | done | 4 | 2026-12-09 |  |
+| Stadt Waiblingen | done | 15 | 2026-12-09 |  |
+| TESAT-Spacecom | done | 33 | 2026-12-09 |  |
+| Airbus (Stuttgart, Laupheim, Backnang) | done | 5 | 2026-12-09 | 10 außerhalb 50 km um Waiblingen |
+| Klinikum Schloß Winnenden | done | 11 | 2026-12-09 |  |
+| Volksbank Stuttgart | done | 8 | 2026-12-09 |  |
+| Klinikum Stuttgart · Bad Cannstatt | done | 74 | 2026-12-09 |  |
+| Stadt Schorndorf | done | 6 | 2026-12-09 |  |
+| Oskar Frech / Frech-Gruppe | done | 2 | 2026-12-09 |  |
+| Peter Hahn | done | 1 | 2026-12-09 |  |
+| Syntegon | done | 5 | 2026-12-09 | 0 Stellen: 55 Adressen gelesen, 0 passend, 0 verworfen |
+| Catalent | done | 12 | 2026-12-09 |  |
 | Sana · Karl-Olga-Krankenhaus | unsupported | 0 | – | keine Anzeigenlinks auf https://jobs.sana.de/de/sites/CX_4025/jobs?lastSelectedFacet=ORGANIZATIONS&selectedOrganizationsFacet=300000012347373 (13150 Zeichen, 0 Links, Titel «Sana») |
-| Emil Löffelhardt | done | 10 | 2026-12-08 | 10 außerhalb 50 km um Waiblingen |
-| REMS | done | 3 | 2026-12-08 | 1 außerhalb 50 km um Waiblingen |
-| stoba Backnang | done | 5 | 2026-12-08 |  |
-| Deutsche Post / DHL | done | 61 | 2026-12-08 |  |
-| d&b audiotechnik | done | 7 | 2026-12-08 | 2 außerhalb 50 km um Waiblingen |
+| Emil Löffelhardt | done | 10 | 2026-12-09 | 9 außerhalb 50 km um Waiblingen |
+| REMS | done | 3 | 2026-12-09 | 1 außerhalb 50 km um Waiblingen |
+| stoba Backnang | done | 5 | 2026-12-09 |  |
+| Deutsche Post / DHL | done | 64 | 2026-12-09 |  |
+| d&b audiotechnik | done | 7 | 2026-12-09 | 2 außerhalb 50 km um Waiblingen |
 | SWR Stuttgart | unsupported | 0 | – | keine Anzeigenlinks auf https://www.swr.de/unternehmen/karriere/stellenangebote-110.html (125231 Zeichen, 103 Links, Titel «Jobs SWR | Stellenangebote») |
-| TTI / AEG / Milwaukee | done | 23 | 2026-12-08 | 81 außerhalb 50 km um Waiblingen |
-| Burger Schloz Automobile | done | 9 | 2026-12-08 |  |
-| Klöpfer | done | 4 | 2026-12-08 |  |
+| TTI / AEG / Milwaukee | done | 23 | 2026-12-09 | 83 außerhalb 50 km um Waiblingen |
+| Burger Schloz Automobile | done | 9 | 2026-12-09 |  |
+| Klöpfer | done | 4 | 2026-12-09 |  |
 | JUDO Wasseraufbereitung | robots_unavailable | 40 | 2026-12-07 | unsafe_target (auch nach 2 Wiederholungen) |
-| RIVA-Gruppe / Mpire | done | 20 | 2026-12-08 |  |
-| WIRmachenDRUCK | done | 12 | 2026-12-08 | 1 außerhalb 50 km um Waiblingen |
-| Eisenmann Services / Personal-Service | done | 3 | 2026-12-08 |  |
-| Bäckerei Maurer | done | 15 | 2026-12-08 |  |
-| Elanders Waiblingen | done | 10 | 2026-12-08 |  |
+| RIVA-Gruppe / Mpire | done | 20 | 2026-12-09 |  |
+| WIRmachenDRUCK | done | 12 | 2026-12-09 | 1 außerhalb 50 km um Waiblingen |
+| Eisenmann Services / Personal-Service | done | 3 | 2026-12-09 |  |
+| Bäckerei Maurer | done | 15 | 2026-12-09 |  |
+| Elanders Waiblingen | done | 10 | 2026-12-09 |  |
 | Scutum Sicherheit | unsafe_target | 0 | – | Host nicht freigegeben: www.scutum-group.com |
-| Brunold Automobile | done | 1 | 2026-12-08 |  |
+| Brunold Automobile | done | 1 | 2026-12-09 |  |
 | KÜBLER Workwear | unsupported | 0 | – | keine Anzeigenlinks auf https://kuebler.karriere.vision/jobs (1683 Zeichen, 0 Links, Titel «Online-Bewerbermanagement») |
-| Swoboda | done | 0 | 2026-12-08 | 13 außerhalb 50 km um Waiblingen |
-| Autohaus Walter Mulfinger | done | 6 | 2026-12-08 | 1 außerhalb 50 km um Waiblingen |
-| Adolf Föhl | done | 7 | 2026-12-08 |  |
-| Stadtwerke Waiblingen | done | 9 | 2026-12-08 |  |
-| FESSMANN | done | 2 | 2026-12-08 |  |
-| Soehnle Industrial Solutions | done | 14 | 2026-12-08 |  |
-| Gotthilf Benz Turngeräte | done | 6 | 2026-12-08 |  |
-| RIANI | done | 5 | 2026-12-08 | 2 außerhalb 50 km um Waiblingen |
-| Dusyma | done | 8 | 2026-12-08 |  |
-| Zeitungsverlag Waiblingen | no_verified_jobs | 0 | 2026-11-30 | verworfen, z. B. https://rems-murr-jobs.de/job/mitarbeiter-mwd-zur-verteilung-der-tageszeitungen-endersbach-1195764 (ld+json 3, JobPosting 1, 241773 Zeichen, Titel «Mitarbeiter (m/w/d) zur Verteilung der Tageszeitun») → Firma passt nicht zum Muster |
+| Swoboda | done | 0 | 2026-12-09 | 13 außerhalb 50 km um Waiblingen |
+| Autohaus Walter Mulfinger | done | 6 | 2026-12-09 | 1 außerhalb 50 km um Waiblingen |
+| Adolf Föhl | done | 7 | 2026-12-09 |  |
+| Stadtwerke Waiblingen | done | 9 | 2026-12-09 |  |
+| FESSMANN | done | 2 | 2026-12-09 |  |
+| Soehnle Industrial Solutions | done | 14 | 2026-12-09 |  |
+| Gotthilf Benz Turngeräte | done | 6 | 2026-12-09 |  |
+| RIANI | done | 5 | 2026-12-09 | 2 außerhalb 50 km um Waiblingen |
+| Dusyma | done | 8 | 2026-12-09 |  |
+| Zeitungsverlag Waiblingen | done | 2 | 2026-12-09 |  |
 | Stadtwerke Schorndorf | robots_denied | 0 | – |  |
-| Abfallwirtschaft Rems-Murr | done | 1 | 2026-12-08 |  |
-| Murrelektronik | done | 29 | 2026-12-08 | 2 außerhalb 50 km um Waiblingen |
-| PFISTERER | done | 23 | 2026-12-08 | 11 außerhalb 50 km um Waiblingen |
-| Hahn Automobile | done | 10 | 2026-12-08 |  |
-| Klingele Paper & Packaging | done | 7 | 2026-12-08 | 29 außerhalb 50 km um Waiblingen |
-| Harro Höfliger | done | 21 | 2026-12-08 |  |
-| SOCCO | done | 17 | 2026-12-08 | 8 außerhalb 50 km um Waiblingen |
-| Rems-Murr-JOBS | done | 549 | 2026-12-08 | teilweise: rems_murr_jobs timeout nach 544 Stellen · 12 außerhalb 50 km um Waiblingen |
-| persona service | done | 235 | 2026-12-08 | 659 außerhalb 50 km um Waiblingen |
-| Lidl | done | 1235 | 2026-12-08 | 422 außerhalb 50 km um Waiblingen |
-| Kaufland | done | 313 | 2026-12-08 | 308 außerhalb 50 km um Waiblingen |
+| Abfallwirtschaft Rems-Murr | done | 1 | 2026-12-09 |  |
+| Murrelektronik | done | 30 | 2026-12-09 | 2 außerhalb 50 km um Waiblingen |
+| PFISTERER | done | 23 | 2026-12-09 | 11 außerhalb 50 km um Waiblingen |
+| Hahn Automobile | done | 12 | 2026-12-09 |  |
+| Klingele Paper & Packaging | done | 7 | 2026-12-09 | 29 außerhalb 50 km um Waiblingen |
+| Harro Höfliger | done | 16 | 2026-12-09 |  |
+| SOCCO | done | 17 | 2026-12-09 | 8 außerhalb 50 km um Waiblingen |
+| Rems-Murr-JOBS | done | 558 | 2026-12-09 | teilweise: rems_murr_jobs timeout nach 552 Stellen · 12 außerhalb 50 km um Waiblingen |
+| persona service | done | 240 | 2026-12-09 | 668 außerhalb 50 km um Waiblingen |
+| Lidl | done | 1240 | 2026-12-09 | 419 außerhalb 50 km um Waiblingen |
+| Kaufland | done | 314 | 2026-12-09 | 308 außerhalb 50 km um Waiblingen |
 | Trabajo.org | done | 10 | 2026-11-22 |  |
-| GPM Personalservice | done | 155 | 2026-12-08 |  |
-| Liebert GmbH | done | 95 | 2026-12-08 | 12 außerhalb 50 km um Waiblingen |
-| iits-consulting | done | 3 | 2026-12-08 |  |
+| GPM Personalservice | done | 210 | 2026-12-09 | 12 außerhalb 50 km um Waiblingen |
+| Liebert GmbH | done | 95 | 2026-12-09 | 12 außerhalb 50 km um Waiblingen |
+| iits-consulting | done | 3 | 2026-12-09 |  |
 
 ## Stellen
 
@@ -895,10 +895,12 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 ### Catalent
 
 - [Analytical Method Development Scientist (m/w/d)](https://careers.catalent.com/us/en/job/0097955/Analytical-Method-Development-Scientist-m-w-d) · 73614 Schorndorf Baden-Wurttemberg DE · seit 2026-11-27
+- [Associate Project Manager (m/w/d)](https://careers.catalent.com/us/en/job/0096895/Associate-Project-Manager-m-w-d) · 73614 Schorndorf Baden-Wurttemberg DE · seit 2026-12-09
 - [Ausbildung zum Chemielaboranten (m/w/d)](https://careers.catalent.com/us/en/job/0097010/Ausbildung-zum-Chemielaboranten-m-w-d) · 73614 Schorndorf Baden-Wurttemberg DE · seit 2026-11-23
 - [Ausbildung zum Industriekaufmann/-frau (m/w/d)](https://careers.catalent.com/us/en/job/0097012/Ausbildung-zum-Industriekaufmann-frau-m-w-d) · 73614 Schorndorf DE · seit 2026-11-23
 - [Ausbildung zum Maschinen- und Anlagenführer/in Metall- und Kunststofftechnik (m/w/d)](https://careers.catalent.com/us/en/job/0097612/Ausbildung-zum-Maschinen-und-Anlagenf%C3%BChrer-in-Metall-und-Kunststofftechnik-m-w-d) · 73614 Schorndorf Baden-Wurttemberg DE · seit 2026-12-02
 - [Ausbildung zum Pharmakanten (m/w/d)](https://careers.catalent.com/us/en/job/0097009/Ausbildung-zum-Pharmakanten-m-w-d) · 73614 Schorndorf Baden-Wurttemberg DE · seit 2026-11-23
+- [Batch Processing Manager I, Qualified Person (m/w/d) - befristet auf 2 Jahre](https://careers.catalent.com/us/en/job/0098080/Batch-Processing-Manager-I-Qualified-Person-m-w-d-befristet-auf-2-Jahre) · 73614 Schorndorf Baden-Wurttemberg DE · seit 2026-12-09
 - [Director, Project Management (M/F/D)](https://careers.catalent.com/us/en/job/0097217/Director-Project-Management-M-F-D) · 73614 Schorndorf Baden-Wurttemberg DE · seit 2026-12-02
 - [Inside Sales Associate - Clinical Supply Services Europe](https://careers.catalent.com/us/en/job/0097863/Inside-Sales-Associate-Clinical-Supply-Services-Europe) · 73614 Schorndorf Baden-Wurttemberg DE · seit 2026-11-23
 - [Senior Manager, Continuous Improvement (m/w/d)](https://careers.catalent.com/us/en/job/0094938/Senior-Manager-Continuous-Improvement-m-w-d) · 73614 Schorndorf Baden-Wurttemberg DE · seit 2026-11-27
@@ -955,6 +957,8 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Ausbildung zur Fachkraft für Lagerlogistik (m/w/d)](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV387393DEEUEXTERNAL/Ausbildung-zur-Fachkraft-f%C3%BCr-Lagerlogistik-m-w-d) · Renningen Baden-Württemberg DE · seit 2026-11-22
 - [Betriebstechniker (m/w/d) in Vollzeit](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV71625DEEUEXTERNAL/Betriebstechniker-m-w-d-in-Vollzeit) · Köngen Baden-Württemberg DE · seit 2026-11-21
 - [Customs Operations Specialist (m/w/d)](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV384447DEEUEXTERNAL/Customs-Operations-Specialist-m-w-d) · Stuttgart Baden-Württemberg DE · seit 2026-11-21
+- [Disponent*in International (m/w/d)](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV378472DEEUEXTERNAL/Disponent-in-International-m-w-d) · Renningen Baden-Württemberg DE · seit 2026-12-09
+- [Disponent*in National (m/w/d)](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV396187DEEUEXTERNAL/Disponent-in-National-m-w-d) · Renningen Baden-Württemberg DE · seit 2026-12-09
 - [Disponent*in NTBO  (m/w/d)](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV378472DEEUEXTERNAL/Disponent-in-NTBO-m-w-d) · Renningen Baden-Württemberg DE · seit 2026-11-22
 - [Duales Studium: Bachelor of Arts BWL-Dienstleistungsmgmt/Logistik-/SupplyChain Management](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV347973DEEUEXTERNAL/Duales-Studium-Bachelor-of-Arts-BWL-Dienstleistungsmgmt-Logistik-SupplyChain-Management) · Waiblingen Baden-Württemberg DE · seit 2026-11-21
 - [Duales Studium: Bachelor of Science Data Science und Künstliche Intelligenz in 2027](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV387940DEEUEXTERNAL/Duales-Studium-Bachelor-of-Science-Data-Science-und-K%C3%BCnstliche-Intelligenz-in-2027) · Stuttgart Baden-Württemberg DE · seit 2026-11-21
@@ -982,6 +986,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Senior Experte Business Analyse, Datenmanagement und Prozessentwicklung bAV (m/w/d)](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV396072DEEUEXTERNAL/Senior-Experte-Business-Analyse-Datenmanagement-und-Prozessentwicklung-bAV-m-w-d) · Stuttgart Baden-Württemberg DE / Köln Nordrhein-Westfalen DE · seit 2026-12-08
 - [Senior IT-Spezialist / SAP HCM Berater (m/w/d)](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV368615DEEUEXTERNAL/Senior-IT-Spezialist-SAP-HCM-Berater-m-w-d) · Stuttgart Baden-Württemberg DE / Köln Nordrhein-Westfalen DE / Berlin Berlin DE · seit 2026-11-21
 - [Servicemanager (m/w/d) Premiumkundenservice Post](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV361792DEEUEXTERNAL/Servicemanager-m-w-d-Premiumkundenservice-Post) · Nürnberg Bayern DE / München Bayern DE / Bruchsal Baden-Württemberg DE / Stuttgart Baden-Württemberg DE · seit 2026-11-23
+- [stellvertretende Schichtführer*in (m/w/d) Nachtschicht](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV378471DEEUEXTERNAL/stellvertretende-Schichtf%C3%BChrer-in-m-w-d-Nachtschicht) · Renningen Baden-Württemberg DE · seit 2026-12-09
 - [Team Leader Business Development Management (m/w/d)](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV358707DEEUEXTERNAL/Team-Leader-Business-Development-Management-m-w-d) · Frankfurt am Main Hessen DE / Düsseldorf Nordrhein-Westfalen DE / Hamburg Hamburg DE / Munich Bayern DE / Stuttgart Baden-Württemberg DE / Nürnberg Bayern DE · seit 2026-11-23
 - [Teamleiter*in Disposition NTBO (m/w/d)](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV385547DEEUEXTERNAL/Teamleiter-in-Disposition-NTBO-m-w-d) · Renningen Baden-Württemberg DE · seit 2026-11-22
 - [Verkäufer Postfiliale (m/w/d) in 70329 Stuttgart in Geringfügigkeit (Minijob)](https://careers.dhl.com/eu/de/job/DPDHGLOBALAV389356DEEUEXTERNAL/Verk%C3%A4ufer-Postfiliale-m-w-d-in-70329-Stuttgart-in-Geringf%C3%BCgigkeit-Minijob) · Stuttgart Baden-Württemberg DE · seit 2026-11-21
@@ -1234,6 +1239,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Ausbildung Drogist (w/m/d) 2027 in 75417 Mühlacker](https://www.dm-jobs.de/job/ausbildung-drogist-w-m-d-2027-in-75417-muehlacker/262783) · 75417 Mühlacker DE · seit 2026-11-25
 - [Aushilfe für die Warenverräumung (w/m/d) 3 Std./Wo. in 73563 Mögglingen](https://www.dm-jobs.de/job/aushilfe-fuer-die-warenverraeumung-w-m-d-3-std-wo-in-73563-moegglingen/274982) · 73563 Mögglingen DE · seit 2026-12-05
 - [Duales Studium BWL-Handel (B. A.) 2027 in 70173 Stuttgart](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-70173-stuttgart/263226) · 70173 Stuttgart DE · seit 2026-11-25
+- [Duales Studium BWL-Handel (B. A.) 2027 in 70435 Stuttgart](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-70435-stuttgart/275137) · 70435 Stuttgart DE · seit 2026-12-09
 - [Duales Studium BWL-Handel (B. A.) 2027 in 70499 Stuttgart](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-70499-stuttgart/274268) · 70499 Stuttgart DE · seit 2026-11-25
 - [Duales Studium BWL-Handel (B. A.) 2027 in 70597 Stuttgart](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-70597-stuttgart/263229) · 70597 Stuttgart DE · seit 2026-11-25
 - [Duales Studium BWL-Handel (B. A.) 2027 in 70736 Fellbach](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-70736-fellbach/263236) · 70736 Fellbach DE · seit 2026-11-25
@@ -1247,6 +1253,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Duales Studium BWL-Handel (B. A.) 2027 in 72070 Tübingen](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-72070-tuebingen/263251) · 72070 Tübingen DE · seit 2026-11-25
 - [Duales Studium BWL-Handel (B. A.) 2027 in 72793 Pfullingen](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-72793-pfullingen/263254) · 72793 Pfullingen DE · seit 2026-11-25
 - [Duales Studium BWL-Handel (B. A.) 2027 in 72810 Gomaringen](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-72810-gomaringen/263259) · 72810 Gomaringen DE · seit 2026-11-25
+- [Duales Studium BWL-Handel (B. A.) 2027 in 73033 Göppingen](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-73033-goeppingen/274121) · 73033 Göppingen DE · seit 2026-12-09
 - [Duales Studium BWL-Handel (B. A.) 2027 in 73614 Schorndorf](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-73614-schorndorf/263228) · 73614 Schorndorf DE · seit 2026-11-25
 - [Duales Studium BWL-Handel (B. A.) 2027 in 73728 Esslingen am Neckar](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-73728-esslingen-am-neckar/263235) · 73728 Esslingen am Neckar DE · seit 2026-11-25
 - [Duales Studium BWL-Handel (B. A.) 2027 in 75031 Eppingen](https://www.dm-jobs.de/job/duales-studium-bwl-handel-b-a-2027-in-75031-eppingen/263214) · 75031 Eppingen DE · seit 2026-11-25
@@ -1365,16 +1372,27 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Stellvertretender Filialleiter (w/m/d) 37,5 Std./Wo. im Großraum Göppingen](https://www.dm-jobs.de/job/stellvertretender-filialleiter-w-m-d-37-5-std-wo-im-grossraum-goeppingen/258987) · 73033 Göppingen DE · seit 2026-11-25
 - [Verkäufer (w/m/d) 10 Std./Wo. in 71720 Oberstenfeld](https://www.dm-jobs.de/job/verkaeufer-w-m-d-10-std-wo-in-71720-oberstenfeld/274873) · 71720 Oberstenfeld DE · seit 2026-12-04
 - [Verkäufer (w/m/d) 6 Std./Wo. in 71720 Oberstenfeld](https://www.dm-jobs.de/job/verkaeufer-w-m-d-6-std-wo-in-71720-oberstenfeld/274875) · 71720 Oberstenfeld DE · seit 2026-12-04
+- [Warenverräumer (w/m/d) 3 Std./Wo. in 70435 Stuttgart](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-70435-stuttgart/275138) · 70435 Stuttgart DE · seit 2026-12-09
+- [Warenverräumer (w/m/d) 3 Std./Wo. in 70499 Stuttgart](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-70499-stuttgart/275096) · 70499 Stuttgart DE · seit 2026-12-09
+- [Warenverräumer (w/m/d) 3 Std./Wo. in 70619 Stuttgart](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-70619-stuttgart/274011) · 70619 Stuttgart DE · seit 2026-12-09
+- [Warenverräumer (w/m/d) 3 Std./Wo. in 71134 Aidlingen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-71134-aidlingen/267691) · 71134 Aidlingen DE · seit 2026-12-09
 - [Warenverräumer (w/m/d) 3 Std./Wo. in 71296 Heimsheim](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-71296-heimsheim/274678) · 71296 Heimsheim DE · seit 2026-11-30
 - [Warenverräumer (w/m/d) 3 Std./Wo. in 71297 Mönsheim](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-71297-moensheim/273763) · 71297 Mönsheim DE · seit 2026-11-25
-- [Warenverräumer (w/m/d) 3 Std./Wo. in 73033 Göppingen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-73033-goeppingen/273835) · 73033 Göppingen DE · seit 2026-12-03
+- [Warenverräumer (w/m/d) 3 Std./Wo. in 71634 Ludwigsburg](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-71634-ludwigsburg/273470) · 71634 Ludwigsburg DE · seit 2026-12-09
+- [Warenverräumer (w/m/d) 3 Std./Wo. in 71665 Vaihingen an der Enz](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-71665-vaihingen-an-der-enz/274990) · 71665 Vaihingen an der Enz DE · seit 2026-12-09
 - [Warenverräumer (w/m/d) 3 Std./Wo. in 73079 Süßen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-73079-suessen/274353) · 73079 Süßen DE · seit 2026-12-04
 - [Warenverräumer (w/m/d) 3 Std./Wo. in 75015 Bretten](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-75015-bretten/265462) · 75015 Bretten DE · seit 2026-11-25
 - [Warenverräumer (w/m/d) 3 Std./Wo. in 75015 Bretten](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-75015-bretten/256967) · 75015 Bretten DE · seit 2026-11-25
+- [Warenverräumer (w/m/d) 3 Std./Wo. in 75031 Eppingen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-75031-eppingen/272506) · 75031 Eppingen DE · seit 2026-12-09
+- [Warenverräumer (w/m/d) 3 Std./Wo. in 75365 Calw](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-std-wo-in-75365-calw/275264) · 75365 Calw DE · seit 2026-12-09
+- [Warenverräumer (w/m/d) 3-6 Std./Wo. in 72138 Kirchentellinsfurt](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-6-std-wo-in-72138-kirchentellinsfurt/274279) · 72138 Kirchentellinsfurt DE · seit 2026-12-09
 - [Warenverräumer (w/m/d) 3-6 Std./Wo. in 72760 Reutlingen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-6-std-wo-in-72760-reutlingen/274784) · 72760 Reutlingen DE · seit 2026-12-05
+- [Warenverräumer (w/m/d) 3-6 Std./Wo. in 74177 Bad Friedrichshall](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-6-std-wo-in-74177-bad-friedrichshall/274984) · 74177 Bad Friedrichshall DE · seit 2026-12-09
+- [Warenverräumer (w/m/d) 3-6 Std./Wo. in 74629 Pfedelbach](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-3-6-std-wo-in-74629-pfedelbach/274995) · 74629 Pfedelbach DE · seit 2026-12-09
 - [Warenverräumer (w/m/d) 4 Std./Wo. in 71254 Ditzingen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-4-std-wo-in-71254-ditzingen/275169) · 71254 Ditzingen DE · seit 2026-12-07
+- [Warenverräumer (w/m/d) 6 Std./Wo. in 70794 Filderstadt](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-6-std-wo-in-70794-filderstadt/275412) · 70794 Filderstadt DE · seit 2026-12-09
 - [Warenverräumer (w/m/d) 6 Std./Wo. in 72070 Tübingen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-6-std-wo-in-72070-tuebingen/274453) · 72070 Tübingen DE · seit 2026-12-07
-- [Warenverräumer (w/m/d) 6 Std./Wo. in 72810 Gomaringen](https://www.dm-jobs.de/job/warenverraeumer-w-m-d-6-std-wo-in-72810-gomaringen/266394) · 72810 Gomaringen DE · seit 2026-12-02
+- [Warenverräumer 4 Std./Woche in 71634 Ludwigsburg](https://www.dm-jobs.de/job/warenverraeumer-4-std-woche-in-71634-ludwigsburg/273055) · 71634 Ludwigsburg DE · seit 2026-12-09
 
 ### Dres. Gaa GbR
 
@@ -1436,13 +1454,13 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Erzieher*in (m/w/d) – 46 % - Ev. Kindergarten "Geschwister Scholl" - Backnang](https://rems-murr-jobs.de/job/erzieherin-mwd-46-ev-kindergarten-geschwister-scholl-backnang-1812198) · 71 Backnang Baden-Württemberg DE · seit 2026-12-07
 - [Erzieher*in (m/w/d) – 60 % - Ev. Kindergarten ERBSTETTEN - 71576 Burgstetten](https://rems-murr-jobs.de/job/erzieherin-mwd-60-ev-kindergarten-erbstetten-71576-burgstetten-1811204) · 71 Burgstetten Baden-Württemberg DE · seit 2026-11-22
 - [Freiwilliges Soziales Jahr - FSJ - BFD – Bundesfreiwilligendienst - ab September 2026 – Kita / Kindergarten](https://rems-murr-jobs.de/job/freiwilliges-soziales-jahr-fsj-bfd-bundesfreiwilligendienst-ab-september-2026-kita-kindergarten-1802594) · Waiblingen Baden-Württemberg DE / 71364 Winnenden Baden-Württemberg DE / 71 Korb Baden-Württemberg DE / 71 Weinstadt Baden-Württemberg DE · seit 2026-12-04
-- [Kindergartenleitung - Erzieher/in (m/w/d) - Ev. Kindergarten Hohenacker - Leitung](https://rems-murr-jobs.de/job/kindergartenleitung-erzieherin-mwd-ev-kindergarten-hohenacker-leitung-1810332) · 71336 Waiblingen Baden-Württemberg DE · seit 2026-11-21
 - [PiA - Praxisintegrierte Ausbildung zur/zum Erzieher*in (m/w/d) - Sept. 27](https://rems-murr-jobs.de/job/pia-praxisintegrierte-ausbildung-zurzum-erzieherin-mwd-sept-27-1812215) · 71332 Waiblingen Baden-Württemberg DE · seit 2026-12-07
 - [Pädagogische Fachkraft - Erzieher*in  (m/w/d) - Fröbelkindergarten - Kindergartengruppe](https://rems-murr-jobs.de/job/paedagogische-fachkraft-erzieherin-mwd-froebelkindergarten-kindergartengruppe-1580692) · 71404 Korb Baden-Württemberg DE · seit 2026-12-06
 - [Pädagogische Fachkraft / Erzieher*in (m/w/d) - Ev. "Marie Huzel Kindergarten" – Winnenden](https://rems-murr-jobs.de/job/paedagogische-fachkraft-erzieherin-mwd-ev-marie-huzel-kindergarten-winnenden-1811849) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-27
 
 ### Evangelische Verbundkirchengemeinde Remshalden
 
+- [Einrichtungsleitung m/w/d für die Kindertagesstätte Wilhelm-Enßle-Straße](https://rems-murr-jobs.de/job/einrichtungsleitung-mwd-fuer-die-kindertagesstaette-wilhelm-enssle-strasse-1812296) · 73630 Remshalden Baden-Württemberg DE · seit 2026-12-09
 - [Pädagogische Fachkräfte (m/w/d)](https://rems-murr-jobs.de/job/paedagogische-fachkraefte-mwd-1196115) · 73630 Remshalden Baden-Württemberg DE · seit 2026-12-04
 
 ### Evangelischer Verein Fellbach e.V.
@@ -1556,7 +1574,6 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 
 ### Gemeinde Leutenbach
 
-- [Ausbildung Erzieher/-in (PIA oder Anerkennungspraktikum)](https://rems-murr-jobs.de/job/ausbildung-erzieher-pia-oder-anerkennungspraktikum-1811500) · 71 Leutenbach Baden-Württemberg DE · seit 2026-11-22
 - [Auszubildende Verwaltungsfachangestellte/r](https://rems-murr-jobs.de/job/auszubildende-verwaltungsfachangestellter-1810439) · 71 Leutenbach Baden-Württemberg DE · seit 2026-12-04
 - [Freiwilliges Soziales Jahr](https://rems-murr-jobs.de/job/freiwilliges-soziales-jahr-1811815) · 71 Leutenbach Baden-Württemberg DE · seit 2026-11-26
 
@@ -1612,161 +1629,216 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 
 ### GPM - Gesellschaft für Personalmanagement mbH
 
-- [Altenpflegehelfer (m/w/d)](https://www.persy.jobs/persy/l/job-judvh-a-stellenangebote-Altenpflegehelfer-m-w-d-Vollzeit-job-in-Fellbach-70734-Baden-Wuerttemberg) · 70734 Fellbach Deutschland · seit 2026-11-21
-- [Altenpfleger (m/w/d)](https://www.persy.jobs/persy/l/job-judv4-a-stellenangebote-Altenpfleger-m-w-d-Vollzeit-job-in-Leonberg-Wuerttemberg-71229-Baden-Wuerttemberg) · 71229 Leonberg, Württemberg Deutschland · seit 2026-11-21
-- [Aluschweißer (m/w/d](https://www.persy.jobs/persy/l/job-judvr-a-stellenangebote-Aluschweisser-m-w-d-job-in-Ebersbach-an-der-Fils-73061-Baden-Wuerttemberg) · 73061 Ebersbach an der Fils Deutschland · seit 2026-11-21
-- [Anerkannte Erzieher/in (m/w/d)](https://www.persy.jobs/persy/l/job-judqv-a-stellenangebote-Anerkannte-Erzieher-in-m-w-d-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-11-22
-- [Anlagenführer/Maschinenbediner (m/w/d)](https://www.persy.jobs/persy/l/job-judtc-a-stellenangebote-Anlagenfuehrer-Maschinenbediner-m-w-d-job-in-Erdmannhausen-71729-Baden-Wuerttemberg) · 71729 Erdmannhausen Deutschland · seit 2026-11-22
-- [Anlagenmechaniker Sanitär-, Heizungs- und Klimatechnik (m/w/d)](https://www.persy.jobs/persy/l/job-judu3-a-stellenangebote-Anlagenmechaniker-Sanitaer-Heizungs-und-Klimatechnik-m-w-d-Vollzeit-job-in-Stuttgart-70469-Baden-Wuerttemberg) · 70469 Stuttgart Deutschland · seit 2026-11-22
-- [Assistenz (m/w/d) der Vorarbeiter/in in Vollzeit](https://www.persy.jobs/persy/l/job-judsz-a-stellenangebote-Assistenz-m-w-d-der-Vorarbeiter-in-in-Vollzeit-Vollzeit-job-in-Ludwigsburg-Wuerttemberg-71642-Baden-Wuerttemberg) · 71642 Ludwigsburg, Württemberg Deutschland · seit 2026-11-22
-- [Betriebselektriker (m/w/d)](https://www.persy.jobs/persy/l/job-judv9-a-stellenangebote-Betriebselektriker-m-w-d-Vollzeit-job-in-Esslingen-am-Neckar-73734-Baden-Wuerttemberg) · 73734 Esslingen am Neckar Deutschland · seit 2026-11-21
-- [Betriebslektriker  (m/w/d)](https://www.persy.jobs/persy/l/job-juds4-a-stellenangebote-Betriebslektriker-m-w-d-job-in-Ludwigsburg-71638-Baden-Wuerttemberg) · 71638 Ludwigsburg Deutschland · seit 2026-11-22
-- [Betriebsschlosser (m/w/d)](https://www.persy.jobs/persy/l/job-judvk-a-stellenangebote-Betriebsschlosser-m-w-d-Vollzeit-job-in-Waiblingen-71332-Baden-Wuerttemberg) · 71332 Waiblingen Deutschland · seit 2026-11-21
-- [Betriebsschlosser (m/w/d)](https://www.persy.jobs/persy/l/job-judvj-a-stellenangebote-Betriebsschlosser-m-w-d-Vollzeit-job-in-Heilbronn-Neckar-74076-Baden-Wuerttemberg) · 74076 Heilbronn, Neckar Deutschland · seit 2026-11-21
-- [Buchhalter (m/w/d)](https://www.persy.jobs/persy/l/job-judpw-a-stellenangebote-Buchhalter-m-w-d-job-in-Fellbach-70736-Baden-Wuerttemberg) · 70736 Fellbach Deutschland · seit 2026-11-22
-- [Bürogehilf(e) (m/w/d)](https://www.persy.jobs/persy/l/job-judrn-a-stellenangebote-Buerogehilf-e-m-w-d-job-in-Sternenfels-75447-Baden-Wuerttemberg) · 75447 Sternenfels Deutschland · seit 2026-11-22
-- [Bürokaufmann / Bürokauffrau (m/w/d)](https://www.persy.jobs/persy/l/job-judrk-a-stellenangebote-Buerokaufmann-Buerokauffrau-m-w-d-job-in-Leinfelden-Echterdingen-70771-Baden-Wuerttemberg) · 70771 Leinfelden-Echterdingen Deutschland · seit 2026-11-22
-- [CNC- Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-judtf-a-stellenangebote-CNC-Dreher-m-w-d-Vollzeit-job-in-Stuttgart-70569-Baden-Wuerttemberg) · 70569 Stuttgart Deutschland · seit 2026-11-22
+- [Altenpflegehelfer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhc-a-stellenangebote-Altenpflegehelfer-m-w-d-Vollzeit-job-in-Stuttgart-70378-Baden-Wuerttemberg) · 70378 Stuttgart Deutschland · seit 2026-12-09
+- [Altenpflegehelfer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhd-a-stellenangebote-Altenpflegehelfer-m-w-d-Vollzeit-job-in-Waiblingen-71332-Baden-Wuerttemberg) · 71332 Waiblingen Deutschland · seit 2026-12-09
+- [Altenpflegehelfer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhe-a-stellenangebote-Altenpflegehelfer-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-12-09
+- [Altenpflegehelfer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhh-a-stellenangebote-Altenpflegehelfer-m-w-d-Vollzeit-job-in-Fellbach-70734-Baden-Wuerttemberg) · 70734 Fellbach Deutschland · seit 2026-12-09
+- [Altenpfleger (m/w/d)](https://www.persy.jobs/persy/l/job-jyveu-a-stellenangebote-Altenpfleger-m-w-d-Vollzeit-job-in-Leonberg-Wuerttemberg-71229-Baden-Wuerttemberg) · 71229 Leonberg, Württemberg Deutschland · seit 2026-12-09
+- [Aluschweißer (m/w/d](https://www.persy.jobs/persy/l/job-jyur5-a-stellenangebote-Aluschweisser-m-w-d-job-in-Ebersbach-an-der-Fils-73061-Baden-Wuerttemberg) · 73061 Ebersbach an der Fils Deutschland · seit 2026-12-09
+- [Anerkannte Erzieher/in (m/w/d)](https://www.persy.jobs/persy/l/job-jyuq4-a-stellenangebote-Anerkannte-Erzieher-in-m-w-d-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-12-09
+- [Anlagenführer/Maschinenbediner (m/w/d)](https://www.persy.jobs/persy/l/job-jyurg-a-stellenangebote-Anlagenfuehrer-Maschinenbediner-m-w-d-job-in-Erdmannhausen-71729-Baden-Wuerttemberg) · 71729 Erdmannhausen Deutschland · seit 2026-12-09
+- [Anlagenmechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyuql-a-stellenangebote-Anlagenmechaniker-m-w-d-job-in-Feuerbach-70469-Baden-Wuerttemberg) · 70469 Feuerbach Deutschland · seit 2026-12-09
+- [Anlagenmechaniker Sanitär-, Heizungs- und Klimatechnik (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfg-a-stellenangebote-Anlagenmechaniker-Sanitaer-Heizungs-und-Klimatechnik-m-w-d-Vollzeit-job-in-Stuttgart-70469-Baden-Wuerttemberg) · 70469 Stuttgart Deutschland · seit 2026-12-09
+- [Assistenz (m/w/d) der Vorarbeiter/in in Vollzeit](https://www.persy.jobs/persy/l/job-jyvel-a-stellenangebote-Assistenz-m-w-d-der-Vorarbeiter-in-in-Vollzeit-Vollzeit-job-in-Ludwigsburg-Wuerttemberg-71642-Baden-Wuerttemberg) · 71642 Ludwigsburg, Württemberg Deutschland · seit 2026-12-09
+- [Betriebselektriker (m/w/d)](https://www.persy.jobs/persy/l/job-jyve8-a-stellenangebote-Betriebselektriker-m-w-d-Vollzeit-job-in-Esslingen-am-Neckar-73734-Baden-Wuerttemberg) · 73734 Esslingen am Neckar Deutschland · seit 2026-12-09
+- [Betriebslektriker  (m/w/d)](https://www.persy.jobs/persy/l/job-jyur4-a-stellenangebote-Betriebslektriker-m-w-d-job-in-Ludwigsburg-71638-Baden-Wuerttemberg) · 71638 Ludwigsburg Deutschland · seit 2026-12-09
+- [Betriebsschlosser (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhl-a-stellenangebote-Betriebsschlosser-m-w-d-Vollzeit-job-in-Stuttgart-70372-Baden-Wuerttemberg) · 70372 Stuttgart Deutschland · seit 2026-12-09
+- [Betriebsschlosser (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhi-a-stellenangebote-Betriebsschlosser-m-w-d-Vollzeit-job-in-Waiblingen-71332-Baden-Wuerttemberg) · 71332 Waiblingen Deutschland · seit 2026-12-09
+- [Betriebsschlosser (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhk-a-stellenangebote-Betriebsschlosser-m-w-d-Vollzeit-job-in-Korntal-Muenchingen-70825-Baden-Wuerttemberg) · 70825 Korntal-Münchingen Deutschland · seit 2026-12-09
+- [Betriebsschlosser (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhj-a-stellenangebote-Betriebsschlosser-m-w-d-Vollzeit-job-in-Heilbronn-Neckar-74076-Baden-Wuerttemberg) · 74076 Heilbronn, Neckar Deutschland · seit 2026-12-09
+- [Buchhalter (m/w/d)](https://www.persy.jobs/persy/l/job-jyupw-a-stellenangebote-Buchhalter-m-w-d-job-in-Fellbach-70736-Baden-Wuerttemberg) · 70736 Fellbach Deutschland · seit 2026-12-09
+- [Bürogehilf(e) (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqv-a-stellenangebote-Buerogehilf-e-m-w-d-job-in-Sternenfels-75447-Baden-Wuerttemberg) · 75447 Sternenfels Deutschland · seit 2026-12-09
+- [Bürokaufmann / Bürokauffrau (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqr-a-stellenangebote-Buerokaufmann-Buerokauffrau-m-w-d-job-in-Leinfelden-Echterdingen-70771-Baden-Wuerttemberg) · 70771 Leinfelden-Echterdingen Deutschland · seit 2026-12-09
 - [CNC- Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-jxsjo-a-stellenangebote-CNC-Dreher-m-w-d-job-in-Sindelfingen-71065-Baden-Wuerttemberg) · 71065 Sindelfingen Deutschland · seit 2026-12-02
+- [CNC- Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-jyveq-a-stellenangebote-CNC-Dreher-m-w-d-Vollzeit-job-in-Stuttgart-70569-Baden-Wuerttemberg) · 70569 Stuttgart Deutschland · seit 2026-12-09
 - [CNC- Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-jxsjy-a-stellenangebote-CNC-Dreher-m-w-d-job-in-Boeblingen-71034-Baden-Wuerttemberg) · 71034 Böblingen Deutschland · seit 2026-12-02
-- [CNC- Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-judtg-a-stellenangebote-CNC-Dreher-m-w-d-Vollzeit-job-in-Ostfildern-73760-Baden-Wuerttemberg) · 73760 Ostfildern Deutschland · seit 2026-11-22
-- [CNC-Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-judrf-a-stellenangebote-CNC-Dreher-m-w-d-job-in-Welzheim-73642-Baden-Wuerttemberg) · 73642 Welzheim Deutschland · seit 2026-11-22
-- [CNC-Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-juduy-a-stellenangebote-CNC-Dreher-m-w-d-Vollzeit-job-in-Uhingen-73066-Baden-Wuerttemberg) · 73066 Uhingen Deutschland · seit 2026-11-21
-- [CNC-Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-judpq-a-stellenangebote-CNC-Dreher-m-w-d-job-in-Lorch-73547-Baden-Wuerttemberg) · 73547 Lorch Deutschland · seit 2026-11-22
-- [CNC-Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-judru-a-stellenangebote-CNC-Dreher-m-w-d-job-in-Renningen-71272-Baden-Wuerttemberg) · 71272 Renningen Deutschland · seit 2026-11-22
-- [CNC-Dreher/Fräser (m/w/d)](https://www.persy.jobs/persy/l/job-judrg-a-stellenangebote-CNC-Dreher-Fraeser-m-w-d-job-in-Remseck-am-Neckar-71686-Baden-Wuerttemberg) · 71686 Remseck am Neckar Deutschland · seit 2026-11-22
-- [CNC-Fräser (m/w/d)](https://www.persy.jobs/persy/l/job-judu7-a-stellenangebote-CNC-Fraeser-m-w-d-Vollzeit-job-in-Heimsheim-71296-Baden-Wuerttemberg) · 71296 Heimsheim Deutschland · seit 2026-11-22
-- [CNC-Maschinenbediener mit Kranschein (m/w/d)](https://www.persy.jobs/persy/l/job-judrd-a-stellenangebote-CNC-Maschinenbediener-mit-Kranschein-m-w-d-job-in-Gueglingen-74363-Baden-Wuerttemberg) · 74363 Güglingen Deutschland · seit 2026-11-22
-- [Disponent (m/w/d)](https://www.persy.jobs/persy/l/job-judr5-a-stellenangebote-Disponent-m-w-d-job-in-Muehlacker-75417-Baden-Wuerttemberg) · 75417 Mühlacker Deutschland · seit 2026-11-22
-- [Einrichter (m/w/d)](https://www.persy.jobs/persy/l/job-judrv-a-stellenangebote-Einrichter-m-w-d-job-in-Waiblingen-71336-Baden-Wuerttemberg) · 71336 Waiblingen Deutschland · seit 2026-11-22
-- [Einrichter für Pressen und Stanzautomaten (m/w/d)](https://www.persy.jobs/persy/l/job-judte-a-stellenangebote-Einrichter-fuer-Pressen-und-Stanzautomaten-m-w-d-Vollzeit-job-in-Weinstadt-71384-Baden-Wuerttemberg) · 71384 Weinstadt Deutschland · seit 2026-11-22
-- [Elektriker (m/w/d)](https://www.persy.jobs/persy/l/job-judup-a-stellenangebote-Elektriker-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-11-22
-- [Elektriker (m/w/d)](https://www.persy.jobs/persy/l/job-judtn-a-stellenangebote-Elektriker-m-w-d-Vollzeit-job-in-Heilbronn-Neckar-74078-Baden-Wuerttemberg) · 74078 Heilbronn, Neckar Deutschland · seit 2026-11-22
-- [Elektriker (m/w/d)](https://www.persy.jobs/persy/l/job-judto-a-stellenangebote-Elektriker-m-w-d-Vollzeit-job-in-Stuttgart-70180-Baden-Wuerttemberg) · 70180 Stuttgart Deutschland · seit 2026-11-22
-- [Elektriker/Elektroniker (m/w/d)](https://www.persy.jobs/persy/l/job-judvo-a-stellenangebote-Elektriker-Elektroniker-m-w-d-job-in-Renningen-71272-Baden-Wuerttemberg) · 71272 Renningen Deutschland · seit 2026-11-21
-- [Elektriker/Elektroniker/Mechatroniker (m/w/d)](https://www.persy.jobs/persy/l/job-judv8-a-stellenangebote-Elektriker-Elektroniker-Mechatroniker-m-w-d-Vollzeit-job-in-Nuertingen-72622-Baden-Wuerttemberg) · 72622 Nürtingen Deutschland · seit 2026-11-21
-- [Elektroniker - Energie- und Gebäudetechnik (m/w/d)](https://www.persy.jobs/persy/l/job-judvl-a-stellenangebote-Elektroniker-Energie-und-Gebaeudetechnik-m-w-d-Vollzeit-job-in-Remseck-am-Neckar-71686-Baden-Wuerttemberg) · 71686 Remseck am Neckar Deutschland · seit 2026-11-21
-- [Examinierte Pflegefachkraft (m/w/d)](https://www.persy.jobs/persy/l/job-juduc-a-stellenangebote-Examinierte-Pflegefachkraft-m-w-d-Vollzeit-job-in-Tuebingen-72072-Baden-Wuerttemberg) · 72072 Tübingen Deutschland · seit 2026-11-22
-- [Fachkraft - Lagerlogistik (m/w/d)](https://www.persy.jobs/persy/l/job-judue-a-stellenangebote-Fachkraft-Lagerlogistik-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-11-22
-- [Fachkraft - Lagerlogistik (m/w/d)](https://www.persy.jobs/persy/l/job-juduj-a-stellenangebote-Fachkraft-Lagerlogistik-m-w-d-Vollzeit-job-in-Asperg-71679-Baden-Wuerttemberg) · 71679 Asperg Deutschland · seit 2026-11-22
-- [Fachkraft - Lagerwirtschaft (m/w/d)](https://www.persy.jobs/persy/l/job-judua-a-stellenangebote-Fachkraft-Lagerwirtschaft-m-w-d-Vollzeit-job-in-Stuttgart-70499-Baden-Wuerttemberg) · 70499 Stuttgart Deutschland · seit 2026-11-22
-- [Fachkraft - Qualitätssicherung (m/w/d)](https://www.persy.jobs/persy/l/job-judso-a-stellenangebote-Fachkraft-Qualitaetssicherung-m-w-d-Vollzeit-job-in-Esslingen-am-Neckar-73734-Baden-Wuerttemberg) · 73734 Esslingen am Neckar Deutschland · seit 2026-11-22
-- [Fachkraft für Lagerlogistik (m/w/d)](https://www.persy.jobs/persy/l/job-judu4-a-stellenangebote-Fachkraft-fuer-Lagerlogistik-m-w-d-Vollzeit-job-in-Stuttgart-70499-Baden-Wuerttemberg) · 70499 Stuttgart Deutschland · seit 2026-11-22
-- [Fachlagerist (m/w/d)](https://www.persy.jobs/persy/l/job-judu5-a-stellenangebote-Fachlagerist-m-w-d-Vollzeit-job-in-Stuttgart-70499-Baden-Wuerttemberg) · 70499 Stuttgart Deutschland · seit 2026-11-22
-- [Fachlagerist (m/w/d)](https://www.persy.jobs/persy/l/job-judvb-a-stellenangebote-Fachlagerist-m-w-d-Vollzeit-job-in-Asperg-71679-Baden-Wuerttemberg) · 71679 Asperg Deutschland · seit 2026-11-21
-- [Fahrkartenkontrolleur (m/w/d)](https://www.persy.jobs/persy/l/job-judva-a-stellenangebote-Fahrkartenkontrolleur-m-w-d-Vollzeit-job-in-Boeblingen-71034-Baden-Wuerttemberg) · 71034 Böblingen Deutschland · seit 2026-11-21
+- [CNC- Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-jyver-a-stellenangebote-CNC-Dreher-m-w-d-Vollzeit-job-in-Ostfildern-73760-Baden-Wuerttemberg) · 73760 Ostfildern Deutschland · seit 2026-12-09
+- [CNC-Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-jyvez-a-stellenangebote-CNC-Dreher-m-w-d-Vollzeit-job-in-Uhingen-73066-Baden-Wuerttemberg) · 73066 Uhingen Deutschland · seit 2026-12-09
+- [CNC-Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-jyupy-a-stellenangebote-CNC-Dreher-m-w-d-job-in-Renningen-71272-Baden-Wuerttemberg) · 71272 Renningen Deutschland · seit 2026-12-09
+- [CNC-Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-jyupq-a-stellenangebote-CNC-Dreher-m-w-d-job-in-Lorch-73547-Baden-Wuerttemberg) · 73547 Lorch Deutschland · seit 2026-12-09
+- [CNC-Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqm-a-stellenangebote-CNC-Dreher-m-w-d-job-in-Welzheim-73642-Baden-Wuerttemberg) · 73642 Welzheim Deutschland · seit 2026-12-09
+- [CNC-Dreher (m/w/d)](https://www.persy.jobs/persy/l/job-jyur0-a-stellenangebote-CNC-Dreher-m-w-d-job-in-Renningen-71272-Baden-Wuerttemberg) · 71272 Renningen Deutschland · seit 2026-12-09
+- [CNC-Dreher/Fräser (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqo-a-stellenangebote-CNC-Dreher-Fraeser-m-w-d-job-in-Remseck-am-Neckar-71686-Baden-Wuerttemberg) · 71686 Remseck am Neckar Deutschland · seit 2026-12-09
+- [CNC-Fräser (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfn-a-stellenangebote-CNC-Fraeser-m-w-d-Vollzeit-job-in-Heimsheim-71296-Baden-Wuerttemberg) · 71296 Heimsheim Deutschland · seit 2026-12-09
+- [CNC-Fräser (m/w/d)](https://www.persy.jobs/persy/l/job-jyvey-a-stellenangebote-CNC-Fraeser-m-w-d-Vollzeit-job-in-Uhingen-73066-Baden-Wuerttemberg) · 73066 Uhingen Deutschland · seit 2026-12-09
+- [CNC-Maschinenbediener mit Kranschein (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqh-a-stellenangebote-CNC-Maschinenbediener-mit-Kranschein-m-w-d-job-in-Gueglingen-74363-Baden-Wuerttemberg) · 74363 Güglingen Deutschland · seit 2026-12-09
+- [Disponent (m/w/d)](https://www.persy.jobs/persy/l/job-jyuq5-a-stellenangebote-Disponent-m-w-d-job-in-Muehlacker-75417-Baden-Wuerttemberg) · 75417 Mühlacker Deutschland · seit 2026-12-09
+- [Einrichter (m/w/d)](https://www.persy.jobs/persy/l/job-jyur1-a-stellenangebote-Einrichter-m-w-d-job-in-Waiblingen-71336-Baden-Wuerttemberg) · 71336 Waiblingen Deutschland · seit 2026-12-09
+- [Einrichter für Pressen und Stanzautomaten (m/w/d)](https://www.persy.jobs/persy/l/job-jyvep-a-stellenangebote-Einrichter-fuer-Pressen-und-Stanzautomaten-m-w-d-Vollzeit-job-in-Weinstadt-71384-Baden-Wuerttemberg) · 71384 Weinstadt Deutschland · seit 2026-12-09
+- [Elektriker (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgh-a-stellenangebote-Elektriker-m-w-d-Vollzeit-job-in-Stuttgart-70174-Baden-Wuerttemberg) · 70174 Stuttgart Deutschland · seit 2026-12-09
+- [Elektriker (m/w/d)](https://www.persy.jobs/persy/l/job-jyvg7-a-stellenangebote-Elektriker-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-12-09
+- [Elektriker (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgf-a-stellenangebote-Elektriker-m-w-d-Vollzeit-job-in-Fellbach-70734-Baden-Wuerttemberg) · 70734 Fellbach Deutschland · seit 2026-12-09
+- [Elektriker (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgd-a-stellenangebote-Elektriker-m-w-d-Vollzeit-job-in-Waiblingen-71332-Baden-Wuerttemberg) · 71332 Waiblingen Deutschland · seit 2026-12-09
+- [Elektriker (m/w/d)](https://www.persy.jobs/persy/l/job-jyvdz-a-stellenangebote-Elektriker-m-w-d-Vollzeit-job-in-Stuttgart-70180-Baden-Wuerttemberg) · 70180 Stuttgart Deutschland · seit 2026-12-09
+- [Elektriker (m/w/d)](https://www.persy.jobs/persy/l/job-jyvg9-a-stellenangebote-Elektriker-m-w-d-Vollzeit-job-in-Ludwigsburg-Wuerttemberg-71636-Baden-Wuerttemberg) · 71636 Ludwigsburg, Württemberg Deutschland · seit 2026-12-09
+- [Elektriker (m/w/d)](https://www.persy.jobs/persy/l/job-jyvdx-a-stellenangebote-Elektriker-m-w-d-Vollzeit-job-in-Heilbronn-Neckar-74078-Baden-Wuerttemberg) · 74078 Heilbronn, Neckar Deutschland · seit 2026-12-09
+- [Elektriker/Elektroniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyvdq-a-stellenangebote-Elektriker-Elektroniker-m-w-d-job-in-Renningen-71272-Baden-Wuerttemberg) · 71272 Renningen Deutschland · seit 2026-12-09
+- [Elektriker/Elektroniker/Mechatroniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyvg2-a-stellenangebote-Elektriker-Elektroniker-Mechatroniker-m-w-d-Vollzeit-job-in-Nuertingen-72622-Baden-Wuerttemberg) · 72622 Nürtingen Deutschland · seit 2026-12-09
+- [Elektroniker - Energie- und Gebäudetechnik (m/w/d)](https://www.persy.jobs/persy/l/job-jyve6-a-stellenangebote-Elektroniker-Energie-und-Gebaeudetechnik-m-w-d-Vollzeit-job-in-Remseck-am-Neckar-71686-Baden-Wuerttemberg) · 71686 Remseck am Neckar Deutschland · seit 2026-12-09
+- [Examinierte Pflegefachkraft (m/w/d)](https://www.persy.jobs/persy/l/job-jyvft-a-stellenangebote-Examinierte-Pflegefachkraft-m-w-d-Vollzeit-job-in-Gaertringen-71116-Baden-Wuerttemberg) · 71116 Gärtringen Deutschland · seit 2026-12-09
+- [Examinierte Pflegefachkraft (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfv-a-stellenangebote-Examinierte-Pflegefachkraft-m-w-d-Vollzeit-job-in-Tuebingen-72072-Baden-Wuerttemberg) · 72072 Tübingen Deutschland · seit 2026-12-09
+- [Fachkraft - Lagerlogistik (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfw-a-stellenangebote-Fachkraft-Lagerlogistik-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-12-09
+- [Fachkraft - Lagerlogistik (m/w/d)](https://www.persy.jobs/persy/l/job-jyvg0-a-stellenangebote-Fachkraft-Lagerlogistik-m-w-d-Vollzeit-job-in-Asperg-71679-Baden-Wuerttemberg) · 71679 Asperg Deutschland · seit 2026-12-09
+- [Fachkraft - Lagerwirtschaft (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfj-a-stellenangebote-Fachkraft-Lagerwirtschaft-m-w-d-Vollzeit-job-in-Stuttgart-70499-Baden-Wuerttemberg) · 70499 Stuttgart Deutschland · seit 2026-12-09
+- [Fachkraft - Qualitätssicherung (m/w/d)](https://www.persy.jobs/persy/l/job-jyve9-a-stellenangebote-Fachkraft-Qualitaetssicherung-m-w-d-Vollzeit-job-in-Esslingen-am-Neckar-73734-Baden-Wuerttemberg) · 73734 Esslingen am Neckar Deutschland · seit 2026-12-09
+- [Fachkraft für Lagerlogistik (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfk-a-stellenangebote-Fachkraft-fuer-Lagerlogistik-m-w-d-Vollzeit-job-in-Stuttgart-70499-Baden-Wuerttemberg) · 70499 Stuttgart Deutschland · seit 2026-12-09
+- [Fachlagerist (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfl-a-stellenangebote-Fachlagerist-m-w-d-Vollzeit-job-in-Stuttgart-70499-Baden-Wuerttemberg) · 70499 Stuttgart Deutschland · seit 2026-12-09
+- [Fachlagerist (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgu-a-stellenangebote-Fachlagerist-m-w-d-Vollzeit-job-in-Asperg-71679-Baden-Wuerttemberg) · 71679 Asperg Deutschland · seit 2026-12-09
+- [Fahrkartenkontrolleur (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgo-a-stellenangebote-Fahrkartenkontrolleur-m-w-d-Vollzeit-job-in-Boeblingen-71034-Baden-Wuerttemberg) · 71034 Böblingen Deutschland · seit 2026-12-09
 - [Fahrkartenkontrolleur (m/w/d)](https://www.persy.jobs/persy/l/job-jxsko-a-stellenangebote-Fahrkartenkontrolleur-m-w-d-Vollzeit-job-in-Stuttgart-70174-Baden-Wuerttemberg) · 70174 Stuttgart Deutschland · seit 2026-12-02
 - [Feinwerkmechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jxsjp-a-stellenangebote-Feinwerkmechaniker-m-w-d-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-12-02
 - [Feinwerkmechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jxsjr-a-stellenangebote-Feinwerkmechaniker-m-w-d-job-in-Boeblingen-71034-Baden-Wuerttemberg) · 71034 Böblingen Deutschland · seit 2026-12-02
-- [Finanzbuchhalter (m/w/d)](https://www.persy.jobs/persy/l/job-judsd-a-stellenangebote-Finanzbuchhalter-m-w-d-Vollzeit-job-in-Boeblingen-71032-Baden-Wuerttemberg) · 71032 Böblingen Deutschland · seit 2026-11-22
-- [Gabelstaplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-judrr-a-stellenangebote-Gabelstaplerfahrer-m-w-d-job-in-Erdmannhausen-71729-Baden-Wuerttemberg) · 71729 Erdmannhausen Deutschland · seit 2026-11-22
-- [Gabelstaplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-judq7-a-stellenangebote-Gabelstaplerfahrer-m-w-d-job-in-Muehlacker-75417-Baden-Wuerttemberg) · 75417 Mühlacker Deutschland · seit 2026-11-22
-- [Gabelstaplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-judrt-a-stellenangebote-Gabelstaplerfahrer-m-w-d-job-in-Oehringen-74613-Baden-Wuerttemberg) · 74613 Öhringen Deutschland · seit 2026-11-22
-- [Gabelstaplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-judsf-a-stellenangebote-Gabelstaplerfahrer-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-11-22
-- [Geräteelektroniker (m/w/d)](https://www.persy.jobs/persy/l/job-judri-a-stellenangebote-Geraeteelektroniker-m-w-d-job-in-Leinfelden-Echterdingen-70771-Baden-Wuerttemberg) · 70771 Leinfelden-Echterdingen Deutschland · seit 2026-11-22
-- [Hausmeister (m/w/d)](https://www.persy.jobs/persy/l/job-judut-a-stellenangebote-Hausmeister-m-w-d-Vollzeit-job-in-Vaihingen-an-der-Enz-71665-Baden-Wuerttemberg) · 71665 Vaihingen an der Enz Deutschland · seit 2026-11-22
-- [Helfer - Küche (m/w/d)](https://www.persy.jobs/persy/l/job-judv1-a-stellenangebote-Helfer-Kueche-m-w-d-Vollzeit-job-in-Stuttgart-70174-Baden-Wuerttemberg) · 70174 Stuttgart Deutschland · seit 2026-11-21
-- [Helfer - Lagerwirtschaft, Transport (m/w/d)](https://www.persy.jobs/persy/l/job-judrm-a-stellenangebote-Helfer-Lagerwirtschaft-Transport-m-w-d-job-in-Wurmberg-75449-Baden-Wuerttemberg) · 75449 Wurmberg Deutschland · seit 2026-11-22
-- [Helfer - Reinigung in Teilzeit 6 Stunden (m/w/d)](https://www.persy.jobs/persy/l/job-judpz-a-stellenangebote-Helfer-Reinigung-in-Teilzeit-6-Stunden-m-w-d-Teilzeit-Vormittag-job-in-Stuttgart-70174-Baden-Wuerttemberg) · 70174 Stuttgart Deutschland · seit 2026-11-22
-- [Helfer - Ver- und Entsorgung (m/w/d)](https://www.persy.jobs/persy/l/job-judve-a-stellenangebote-Helfer-Ver-und-Entsorgung-m-w-d-job-in-Winnenden-71364-Baden-Wuerttemberg) · 71364 Winnenden Deutschland · seit 2026-11-21
-- [Industriemechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-judun-a-stellenangebote-Industriemechaniker-m-w-d-Vollzeit-job-in-Plochingen-73207-Baden-Wuerttemberg) · 73207 Plochingen Deutschland · seit 2026-11-22
+- [Finanzbuchhalter (m/w/d)](https://www.persy.jobs/persy/l/job-jyvdr-a-stellenangebote-Finanzbuchhalter-m-w-d-Vollzeit-job-in-Boeblingen-71032-Baden-Wuerttemberg) · 71032 Böblingen Deutschland · seit 2026-12-09
+- [Gabelstaplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhu-a-stellenangebote-Gabelstaplerfahrer-m-w-d-Vollzeit-job-in-Waiblingen-71332-Baden-Wuerttemberg) · 71332 Waiblingen Deutschland · seit 2026-12-09
+- [Gabelstaplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-jyuq9-a-stellenangebote-Gabelstaplerfahrer-m-w-d-job-in-Muehlacker-75417-Baden-Wuerttemberg) · 75417 Mühlacker Deutschland · seit 2026-12-09
+- [Gabelstaplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgz-a-stellenangebote-Gabelstaplerfahrer-m-w-d-job-in-Stuttgart-70499-Baden-Wuerttemberg) · 70499 Stuttgart Deutschland · seit 2026-12-09
+- [Gabelstaplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqx-a-stellenangebote-Gabelstaplerfahrer-m-w-d-job-in-Erdmannhausen-71729-Baden-Wuerttemberg) · 71729 Erdmannhausen Deutschland · seit 2026-12-09
+- [Gabelstaplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-jyve3-a-stellenangebote-Gabelstaplerfahrer-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-12-09
+- [Gabelstaplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqz-a-stellenangebote-Gabelstaplerfahrer-m-w-d-job-in-Oehringen-74613-Baden-Wuerttemberg) · 74613 Öhringen Deutschland · seit 2026-12-09
+- [Gabelstaplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhs-a-stellenangebote-Gabelstaplerfahrer-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-12-09
+- [Gabelstaplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvht-a-stellenangebote-Gabelstaplerfahrer-m-w-d-Vollzeit-job-in-Stuttgart-70329-Baden-Wuerttemberg) · 70329 Stuttgart Deutschland · seit 2026-12-09
+- [Geräteelektroniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqq-a-stellenangebote-Geraeteelektroniker-m-w-d-job-in-Leinfelden-Echterdingen-70771-Baden-Wuerttemberg) · 70771 Leinfelden-Echterdingen Deutschland · seit 2026-12-09
+- [Hausmeister (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgn-a-stellenangebote-Hausmeister-m-w-d-Vollzeit-job-in-Fellbach-Wuerttemberg-70736-Baden-Wuerttemberg) · 70736 Fellbach, Württemberg Deutschland · seit 2026-12-09
+- [Hausmeister (m/w/d)](https://www.persy.jobs/persy/l/job-jyvet-a-stellenangebote-Hausmeister-m-w-d-Vollzeit-job-in-Vaihingen-an-der-Enz-71665-Baden-Wuerttemberg) · 71665 Vaihingen an der Enz Deutschland · seit 2026-12-09
+- [Hausmeister (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqj-a-stellenangebote-Hausmeister-m-w-d-job-in-Sued-70180-Baden-Wuerttemberg) · 70180 Süd Deutschland · seit 2026-12-09
+- [Helfer - Küche (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgq-a-stellenangebote-Helfer-Kueche-m-w-d-Vollzeit-job-in-Tuebingen-72070-Baden-Wuerttemberg) · 72070 Tübingen Deutschland · seit 2026-12-09
+- [Helfer - Küche (m/w/d)](https://www.persy.jobs/persy/l/job-jyvg6-a-stellenangebote-Helfer-Kueche-m-w-d-Vollzeit-job-in-Fellbach-Wuerttemberg-70736-Baden-Wuerttemberg) · 70736 Fellbach, Württemberg Deutschland · seit 2026-12-09
+- [Helfer - Küche (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgr-a-stellenangebote-Helfer-Kueche-m-w-d-Vollzeit-job-in-Stuttgart-70174-Baden-Wuerttemberg) · 70174 Stuttgart Deutschland · seit 2026-12-09
+- [Helfer - Lagerwirtschaft, Transport (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqu-a-stellenangebote-Helfer-Lagerwirtschaft-Transport-m-w-d-job-in-Wurmberg-75449-Baden-Wuerttemberg) · 75449 Wurmberg Deutschland · seit 2026-12-09
+- [Helfer - Reinigung in Teilzeit 6 Stunden (m/w/d)](https://www.persy.jobs/persy/l/job-jyuq1-a-stellenangebote-Helfer-Reinigung-in-Teilzeit-6-Stunden-m-w-d-Teilzeit-Vormittag-job-in-Stuttgart-70174-Baden-Wuerttemberg) · 70174 Stuttgart Deutschland · seit 2026-12-09
+- [Helfer - Ver- und Entsorgung (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgy-a-stellenangebote-Helfer-Ver-und-Entsorgung-m-w-d-job-in-Winnenden-71364-Baden-Wuerttemberg) · 71364 Winnenden Deutschland · seit 2026-12-09
+- [Helfer - Ver- und Entsorgung (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgx-a-stellenangebote-Helfer-Ver-und-Entsorgung-m-w-d-Vollzeit-job-in-Stuttgart-70174-Baden-Wuerttemberg) · 70174 Stuttgart Deutschland · seit 2026-12-09
+- [Industrieelektriker - Betriebstechnik (m/w/d)](https://www.persy.jobs/persy/l/job-jyvh4-a-stellenangebote-Industrieelektriker-Betriebstechnik-m-w-d-Vollzeit-job-in-Stuttgart-70372-Baden-Wuerttemberg) · 70372 Stuttgart Deutschland · seit 2026-12-09
+- [Industrieelektriker - Betriebstechnik (m/w/d)](https://www.persy.jobs/persy/l/job-jyvh5-a-stellenangebote-Industrieelektriker-Betriebstechnik-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-12-09
+- [Industrieelektriker - Betriebstechnik (m/w/d)](https://www.persy.jobs/persy/l/job-jyvh6-a-stellenangebote-Industrieelektriker-Betriebstechnik-m-w-d-Vollzeit-job-in-Schorndorf-73614-Baden-Wuerttemberg) · 73614 Schorndorf Deutschland · seit 2026-12-09
+- [Industriemechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyurc-a-stellenangebote-Industriemechaniker-m-w-d-job-in-Plochingen-73207-Baden-Wuerttemberg) · 73207 Plochingen Deutschland · seit 2026-12-09
+- [Industriemechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyvg3-a-stellenangebote-Industriemechaniker-m-w-d-Vollzeit-job-in-Plochingen-73207-Baden-Wuerttemberg) · 73207 Plochingen Deutschland · seit 2026-12-09
+- [Industriemechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyuq6-a-stellenangebote-Industriemechaniker-m-w-d-job-in-Muehlacker-75417-Baden-Wuerttemberg) · 75417 Mühlacker Deutschland · seit 2026-12-09
 - [Industriemechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jxsk0-a-stellenangebote-Industriemechaniker-m-w-d-job-in-Boeblingen-71034-Baden-Wuerttemberg) · 71034 Böblingen Deutschland · seit 2026-12-02
-- [Industriemechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-judq3-a-stellenangebote-Industriemechaniker-m-w-d-job-in-Muehlacker-75417-Baden-Wuerttemberg) · 75417 Mühlacker Deutschland · seit 2026-11-22
-- [Industriemechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-juds9-a-stellenangebote-Industriemechaniker-m-w-d-job-in-Plochingen-73207-Baden-Wuerttemberg) · 73207 Plochingen Deutschland · seit 2026-11-22
 - [Industriemechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jxsjz-a-stellenangebote-Industriemechaniker-m-w-d-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-12-02
-- [Industriemechaniker/Mechatroniker (m/w/d)](https://www.persy.jobs/persy/l/job-juduq-a-stellenangebote-Industriemechaniker-Mechatroniker-m-w-d-Vollzeit-job-in-Esslingen-am-Neckar-73734-Baden-Wuerttemberg) · 73734 Esslingen am Neckar Deutschland · seit 2026-11-22
-- [Instandhalter für Wartung und Reparatur der CNC-Maschinen/Technische Anlagen (m/w/d)](https://www.persy.jobs/persy/l/job-juduh-a-stellenangebote-Instandhalter-fuer-Wartung-und-Reparatur-der-CNC-Maschinen-Technische-Anlagen-m-w-d-Vollzeit-job-in-Stuttgart-70569-Baden-Wuerttemberg) · 70569 Stuttgart Deutschland · seit 2026-11-22
+- [Industriemechaniker/Mechatroniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyveb-a-stellenangebote-Industriemechaniker-Mechatroniker-m-w-d-Vollzeit-job-in-Esslingen-am-Neckar-73734-Baden-Wuerttemberg) · 73734 Esslingen am Neckar Deutschland · seit 2026-12-09
+- [Instandhalter für Wartung und Reparatur der CNC-Maschinen/Technische Anlagen (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfy-a-stellenangebote-Instandhalter-fuer-Wartung-und-Reparatur-der-CNC-Maschinen-Technische-Anlagen-m-w-d-Vollzeit-job-in-Stuttgart-70569-Baden-Wuerttemberg) · 70569 Stuttgart Deutschland · seit 2026-12-09
 - [Instandhaltungstechniker (m/w/d)](https://www.persy.jobs/persy/l/job-jxsjf-a-stellenangebote-Instandhaltungstechniker-m-w-d-job-in-Pforzheim-75172-Baden-Wuerttemberg) · 75172 Pforzheim Deutschland · seit 2026-12-02
-- [Koch/Köchin (m/w/d)](https://www.persy.jobs/persy/l/job-juduz-a-stellenangebote-Koch-Koechin-m-w-d-Vollzeit-job-in-Fellbach-70734-Baden-Wuerttemberg) · 70734 Fellbach Deutschland · seit 2026-11-21
-- [KochKöchin (m/w/d)](https://www.persy.jobs/persy/l/job-judsm-a-stellenangebote-KochKoechin-m-w-d-job-in-Stuttgart-70188-Baden-Wuerttemberg) · 70188 Stuttgart Deutschland · seit 2026-11-22
+- [Kiosk-Imbissverkäufer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvh3-a-stellenangebote-Kiosk-Imbissverkaeufer-m-w-d-Vollzeit-job-in-Stuttgart-70174-Baden-Wuerttemberg) · 70174 Stuttgart Deutschland · seit 2026-12-09
+- [Koch/Köchin (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgm-a-stellenangebote-Koch-Koechin-m-w-d-Vollzeit-job-in-Stuttgart-70174-Baden-Wuerttemberg) · 70174 Stuttgart Deutschland · seit 2026-12-09
+- [Koch/Köchin (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgl-a-stellenangebote-Koch-Koechin-m-w-d-Vollzeit-job-in-Waiblingen-71332-Baden-Wuerttemberg) · 71332 Waiblingen Deutschland · seit 2026-12-09
+- [Koch/Köchin (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgk-a-stellenangebote-Koch-Koechin-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-12-09
+- [Koch/Köchin (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgi-a-stellenangebote-Koch-Koechin-m-w-d-Vollzeit-job-in-Fellbach-70734-Baden-Wuerttemberg) · 70734 Fellbach Deutschland · seit 2026-12-09
+- [KochKöchin (m/w/d)](https://www.persy.jobs/persy/l/job-jyurb-a-stellenangebote-KochKoechin-m-w-d-job-in-Stuttgart-70188-Baden-Wuerttemberg) · 70188 Stuttgart Deutschland · seit 2026-12-09
 - [Konstruktionsmechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jwquv-a-stellenangebote-Konstruktionsmechaniker-m-w-d-job-in-Hemmingen-71282-Baden-Wuerttemberg) · 71282 Hemmingen Deutschland · seit 2026-11-24
-- [Kreditorenbuchhalter (m/w/d)](https://www.persy.jobs/persy/l/job-juduo-a-stellenangebote-Kreditorenbuchhalter-m-w-d-Vollzeit-job-in-Korntal-Muenchingen-70825-Baden-Wuerttemberg) · 70825 Korntal-Münchingen Deutschland · seit 2026-11-22
-- [Lackierer (m/w/d)](https://www.persy.jobs/persy/l/job-judr1-a-stellenangebote-Lackierer-m-w-d-job-in-Esslingen-am-Neckar-73734-Baden-Wuerttemberg) · 73734 Esslingen am Neckar Deutschland · seit 2026-11-22
-- [Lager- und Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-judtw-a-stellenangebote-Lager-und-Produktionsmitarbeiter-m-w-d-Vollzeit-job-in-Weinstadt-71384-Baden-Wuerttemberg) · 71384 Weinstadt Deutschland · seit 2026-11-22
-- [Lager- und Transportarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-judtd-a-stellenangebote-Lager-und-Transportarbeiter-m-w-d-Vollzeit-job-in-Leinfelden-Echterdingen-70771-Baden-Wuerttemberg) · 70771 Leinfelden-Echterdingen Deutschland · seit 2026-11-22
+- [Kraftfahrzeugmechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyvew-a-stellenangebote-Kraftfahrzeugmechaniker-m-w-d-Vollzeit-job-in-Stuttgart-70565-Baden-Wuerttemberg) · 70565 Stuttgart Deutschland · seit 2026-12-09
+- [Kreditorenbuchhalter (m/w/d)](https://www.persy.jobs/persy/l/job-jyvg5-a-stellenangebote-Kreditorenbuchhalter-m-w-d-Vollzeit-job-in-Korntal-Muenchingen-70825-Baden-Wuerttemberg) · 70825 Korntal-Münchingen Deutschland · seit 2026-12-09
+- [Lackierer (m/w/d)](https://www.persy.jobs/persy/l/job-jyupz-a-stellenangebote-Lackierer-m-w-d-job-in-Esslingen-am-Neckar-73734-Baden-Wuerttemberg) · 73734 Esslingen am Neckar Deutschland · seit 2026-12-09
+- [Lager- und Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfb-a-stellenangebote-Lager-und-Produktionsmitarbeiter-m-w-d-Vollzeit-job-in-Weinstadt-71384-Baden-Wuerttemberg) · 71384 Weinstadt Deutschland · seit 2026-12-09
 - [Lager- und Transportarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jxsks-a-stellenangebote-Lager-und-Transportarbeiter-m-w-d-Vollzeit-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-12-02
+- [Lager- und Transportarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyveo-a-stellenangebote-Lager-und-Transportarbeiter-m-w-d-Vollzeit-job-in-Leinfelden-Echterdingen-70771-Baden-Wuerttemberg) · 70771 Leinfelden-Echterdingen Deutschland · seit 2026-12-09
+- [Lagerhelfer (m/w/d)](https://www.persy.jobs/persy/l/job-jyupr-a-stellenangebote-Lagerhelfer-m-w-d-job-in-Weil-der-Stadt-71263-Baden-Wuerttemberg) · 71263 Weil der Stadt Deutschland · seit 2026-12-09
 - [Lagerhelfer (m/w/d)](https://www.persy.jobs/persy/l/job-jxsjk-a-stellenangebote-Lagerhelfer-m-w-d-job-in-Weinstadt-71384-Baden-Wuerttemberg) · 71384 Weinstadt Deutschland · seit 2026-12-02
-- [Lagermitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-judq4-a-stellenangebote-Lagermitarbeiter-m-w-d-job-in-Muehlacker-75417-Baden-Wuerttemberg) · 75417 Mühlacker Deutschland · seit 2026-11-22
-- [Lagermitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-judu9-a-stellenangebote-Lagermitarbeiter-m-w-d-Vollzeit-job-in-Heimsheim-71296-Baden-Wuerttemberg) · 71296 Heimsheim Deutschland · seit 2026-11-22
-- [Lagermitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-judq2-a-stellenangebote-Lagermitarbeiter-m-w-d-job-in-Ditzingen-71254-Baden-Wuerttemberg) · 71254 Ditzingen Deutschland · seit 2026-11-22
+- [Lagermitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyuq7-a-stellenangebote-Lagermitarbeiter-m-w-d-job-in-Muehlacker-75417-Baden-Wuerttemberg) · 75417 Mühlacker Deutschland · seit 2026-12-09
+- [Lagermitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyuq2-a-stellenangebote-Lagermitarbeiter-m-w-d-job-in-Ditzingen-71254-Baden-Wuerttemberg) · 71254 Ditzingen Deutschland · seit 2026-12-09
+- [Lagermitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfo-a-stellenangebote-Lagermitarbeiter-m-w-d-Vollzeit-job-in-Heimsheim-71296-Baden-Wuerttemberg) · 71296 Heimsheim Deutschland · seit 2026-12-09
+- [Lagermitarbeiter mit Kundenbetreuung/Angebotsmanagement (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfc-a-stellenangebote-Lagermitarbeiter-mit-Kundenbetreuung-Angebotsmanagement-m-w-d-Vollzeit-job-in-Ludwigsburg-Wuerttemberg-71634-Baden-Wuerttemberg) · 71634 Ludwigsburg, Württemberg Deutschland · seit 2026-12-09
 - [LKW Fahrer (m/w/d)](https://www.persy.jobs/persy/l/job-jwqut-a-stellenangebote-LKW-Fahrer-m-w-d-job-in-Nufringen-71154-Baden-Wuerttemberg) · 71154 Nufringen Deutschland · seit 2026-11-24
-- [Maler und Lackierer - Maler (m/w/d)](https://www.persy.jobs/persy/l/job-judv0-a-stellenangebote-Maler-und-Lackierer-Maler-m-w-d-Vollzeit-job-in-Sindelfingen-71063-Baden-Wuerttemberg) · 71063 Sindelfingen Deutschland · seit 2026-11-21
-- [Maler und Lackierer - Maler (m/w/d)](https://www.persy.jobs/persy/l/job-judt2-a-stellenangebote-Maler-und-Lackierer-Maler-m-w-d-Vollzeit-job-in-Stuttgart-70372-Baden-Wuerttemberg) · 70372 Stuttgart Deutschland · seit 2026-11-22
+- [Maler und Lackierer - Maler (m/w/d)](https://www.persy.jobs/persy/l/job-jyvh0-a-stellenangebote-Maler-und-Lackierer-Maler-m-w-d-Vollzeit-job-in-Sindelfingen-71063-Baden-Wuerttemberg) · 71063 Sindelfingen Deutschland · seit 2026-12-09
+- [Maler und Lackierer - Maler (m/w/d)](https://www.persy.jobs/persy/l/job-jyven-a-stellenangebote-Maler-und-Lackierer-Maler-m-w-d-Vollzeit-job-in-Stuttgart-70372-Baden-Wuerttemberg) · 70372 Stuttgart Deutschland · seit 2026-12-09
 - [Maler und Lackierer - Maler (m/w/d)](https://www.persy.jobs/persy/l/job-jxskw-a-stellenangebote-Maler-und-Lackierer-Maler-m-w-d-Vollzeit-job-in-Backnang-71522-Baden-Wuerttemberg) · 71522 Backnang Deutschland · seit 2026-12-02
-- [Maler und Lackierer - Maler (m/w/d)](https://www.persy.jobs/persy/l/job-judv7-a-stellenangebote-Maler-und-Lackierer-Maler-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-11-21
 - [Maler und Lackierer - Maler (m/w/d)](https://www.persy.jobs/persy/l/job-jxskv-a-stellenangebote-Maler-und-Lackierer-Maler-m-w-d-Vollzeit-job-in-Waiblingen-71332-Baden-Wuerttemberg) · 71332 Waiblingen Deutschland · seit 2026-12-02
-- [Maschinen- / Anlagenbediener Metallsäge (M|W|D)](https://www.persy.jobs/persy/l/job-judqx-a-stellenangebote-Maschinen-Anlagenbediener-Metallsaege-M-W-D-job-in-Pleidelsheim-74385-Baden-Wuerttemberg) · 74385 Pleidelsheim Deutschland · seit 2026-11-22
-- [Maschinen- und Anlagenführer (m/w/d)](https://www.persy.jobs/persy/l/job-judsr-a-stellenangebote-Maschinen-und-Anlagenfuehrer-m-w-d-Vollzeit-job-in-Backnang-71522-Baden-Wuerttemberg) · 71522 Backnang Deutschland · seit 2026-11-22
-- [Maschinen- und Anlagenführer (m/w/d)](https://www.persy.jobs/persy/l/job-judsv-a-stellenangebote-Maschinen-und-Anlagenfuehrer-m-w-d-Vollzeit-job-in-Sulzbach-71560-Baden-Wuerttemberg) · 71560 Sulzbach Deutschland · seit 2026-11-22
-- [Maschinenbediener (m/w/d)](https://www.persy.jobs/persy/l/job-juds5-a-stellenangebote-Maschinenbediener-m-w-d-job-in-Beuren-72660-Baden-Wuerttemberg) · 72660 Beuren Deutschland · seit 2026-11-22
-- [Maschinenbediener (m/w/d)](https://www.persy.jobs/persy/l/job-juds3-a-stellenangebote-Maschinenbediener-m-w-d-job-in-Spraitbach-73565-Baden-Wuerttemberg) · 73565 Spraitbach Deutschland · seit 2026-11-22
-- [Maschinenbediener (m/w/d)](https://www.persy.jobs/persy/l/job-judtu-a-stellenangebote-Maschinenbediener-m-w-d-Vollzeit-job-in-Weil-der-Stadt-71263-Baden-Wuerttemberg) · 71263 Weil der Stadt Deutschland · seit 2026-11-22
-- [Maschinenbediener (m/w/d)](https://www.persy.jobs/persy/l/job-judq5-a-stellenangebote-Maschinenbediener-m-w-d-job-in-Muehlacker-75417-Baden-Wuerttemberg) · 75417 Mühlacker Deutschland · seit 2026-11-22
-- [Maschinenbediener (m/w/d)](https://www.persy.jobs/persy/l/job-judsk-a-stellenangebote-Maschinenbediener-m-w-d-job-in-Bietigheim-Bissingen-74321-Baden-Wuerttemberg) · 74321 Bietigheim-Bissingen Deutschland · seit 2026-11-22
+- [Maler und Lackierer - Maler (m/w/d)](https://www.persy.jobs/persy/l/job-jyvh2-a-stellenangebote-Maler-und-Lackierer-Maler-m-w-d-Vollzeit-job-in-Stuttgart-70174-Baden-Wuerttemberg) · 70174 Stuttgart Deutschland · seit 2026-12-09
+- [Maler und Lackierer - Maler (m/w/d)](https://www.persy.jobs/persy/l/job-jyvh1-a-stellenangebote-Maler-und-Lackierer-Maler-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-12-09
+- [Maschinen- / Anlagenbediener Metallsäge (M|W|D)](https://www.persy.jobs/persy/l/job-jyupu-a-stellenangebote-Maschinen-Anlagenbediener-Metallsaege-M-W-D-job-in-Pleidelsheim-74385-Baden-Wuerttemberg) · 74385 Pleidelsheim Deutschland · seit 2026-12-09
+- [Maschinen- und Anlagenführer (m/w/d)](https://www.persy.jobs/persy/l/job-jyved-a-stellenangebote-Maschinen-und-Anlagenfuehrer-m-w-d-Vollzeit-job-in-Backnang-71522-Baden-Wuerttemberg) · 71522 Backnang Deutschland · seit 2026-12-09
+- [Maschinen- und Anlagenführer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvef-a-stellenangebote-Maschinen-und-Anlagenfuehrer-m-w-d-Vollzeit-job-in-Sulzbach-71560-Baden-Wuerttemberg) · 71560 Sulzbach Deutschland · seit 2026-12-09
+- [Maschinen- und Anlagenführer (o. Angabe des Schwerpunkts) (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhx-a-stellenangebote-Maschinen-und-Anlagenfuehrer-o-Angabe-des-Schwerpunkts-m-w-d-Vollzeit-job-in-Fellbach-70734-Baden-Wuerttemberg) · 70734 Fellbach Deutschland · seit 2026-12-09
+- [Maschinen- und Anlagenführer (o. Angabe des Schwerpunkts) (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhy-a-stellenangebote-Maschinen-und-Anlagenfuehrer-o-Angabe-des-Schwerpunkts-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-12-09
+- [Maschinen- und Anlagenführer (o. Angabe des Schwerpunkts) (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhw-a-stellenangebote-Maschinen-und-Anlagenfuehrer-o-Angabe-des-Schwerpunkts-m-w-d-Vollzeit-job-in-Stuttgart-70372-Baden-Wuerttemberg) · 70372 Stuttgart Deutschland · seit 2026-12-09
+- [Maschinen- und Anlagenführer (o. Angabe des Schwerpunkts) (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhv-a-stellenangebote-Maschinen-und-Anlagenfuehrer-o-Angabe-des-Schwerpunkts-m-w-d-Vollzeit-job-in-Korntal-Muenchingen-70825-Baden-Wuerttemberg) · 70825 Korntal-Münchingen Deutschland · seit 2026-12-09
+- [Maschinenbediener (m/w/d)](https://www.persy.jobs/persy/l/job-jyur3-a-stellenangebote-Maschinenbediener-m-w-d-job-in-Spraitbach-73565-Baden-Wuerttemberg) · 73565 Spraitbach Deutschland · seit 2026-12-09
+- [Maschinenbediener (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqa-a-stellenangebote-Maschinenbediener-m-w-d-job-in-Muehlacker-75417-Baden-Wuerttemberg) · 75417 Mühlacker Deutschland · seit 2026-12-09
+- [Maschinenbediener (m/w/d)](https://www.persy.jobs/persy/l/job-jyvf8-a-stellenangebote-Maschinenbediener-m-w-d-Vollzeit-job-in-Weil-der-Stadt-71263-Baden-Wuerttemberg) · 71263 Weil der Stadt Deutschland · seit 2026-12-09
+- [Maschinenbediener (m/w/d)](https://www.persy.jobs/persy/l/job-jyur8-a-stellenangebote-Maschinenbediener-m-w-d-job-in-Beuren-72660-Baden-Wuerttemberg) · 72660 Beuren Deutschland · seit 2026-12-09
+- [Maschinenbediener (m/w/d)](https://www.persy.jobs/persy/l/job-jyurf-a-stellenangebote-Maschinenbediener-m-w-d-job-in-Bietigheim-Bissingen-74321-Baden-Wuerttemberg) · 74321 Bietigheim-Bissingen Deutschland · seit 2026-12-09
 - [Maschinenbediener m/w/d](https://www.persy.jobs/persy/l/job-jxsk4-a-stellenangebote-Maschinenbediener-m-w-d-Vollzeit-job-in-Wurmberg-75449-Baden-Wuerttemberg) · 75449 Wurmberg Deutschland · seit 2026-12-02
 - [Maschinenbediener m/w/d](https://www.persy.jobs/persy/l/job-jxsji-a-stellenangebote-Maschinenbediener-m-w-d-Vollzeit-job-in-Pforzheim-75180-Baden-Wuerttemberg) · 75180 Pforzheim Deutschland · seit 2026-12-02
-- [Maschineneinsteller (m/w/d)](https://www.persy.jobs/persy/l/job-judsj-a-stellenangebote-Maschineneinsteller-m-w-d-job-in-Grafenberg-72661-Baden-Wuerttemberg) · 72661 Grafenberg Deutschland · seit 2026-11-22
-- [Mechatroniker (m/w/d)](https://www.persy.jobs/persy/l/job-judud-a-stellenangebote-Mechatroniker-m-w-d-Vollzeit-job-in-Waiblingen-71336-Baden-Wuerttemberg) · 71336 Waiblingen Deutschland · seit 2026-11-22
-- [Mechatroniker in der Instandhaltung (m/w/d)](https://www.persy.jobs/persy/l/job-judui-a-stellenangebote-Mechatroniker-in-der-Instandhaltung-m-w-d-Vollzeit-job-in-Kernen-im-Remstal-71394-Baden-Wuerttemberg) · 71394 Kernen im Remstal Deutschland · seit 2026-11-22
-- [Mitarbeiter für die Endbearbeitung und Versand (m/w/d)](https://www.persy.jobs/persy/l/job-judu0-a-stellenangebote-Mitarbeiter-fuer-die-Endbearbeitung-und-Versand-m-w-d-Vollzeit-job-in-Hemmingen-71282-Baden-Wuerttemberg) · 71282 Hemmingen Deutschland · seit 2026-11-22
-- [Mitarbeiter für die Qualitätssicherung (m/w/d)](https://www.persy.jobs/persy/l/job-judtm-a-stellenangebote-Mitarbeiter-fuer-die-Qualitaetssicherung-m-w-d-Vollzeit-job-in-Korntal-Muenchingen-70825-Baden-Wuerttemberg) · 70825 Korntal-Münchingen Deutschland · seit 2026-11-22
+- [Maschineneinsteller (m/w/d)](https://www.persy.jobs/persy/l/job-jyvdp-a-stellenangebote-Maschineneinsteller-m-w-d-job-in-Grafenberg-72661-Baden-Wuerttemberg) · 72661 Grafenberg Deutschland · seit 2026-12-09
+- [Mechatroniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfq-a-stellenangebote-Mechatroniker-m-w-d-Vollzeit-job-in-Waiblingen-71336-Baden-Wuerttemberg) · 71336 Waiblingen Deutschland · seit 2026-12-09
+- [Mechatroniker in der Instandhaltung (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfz-a-stellenangebote-Mechatroniker-in-der-Instandhaltung-m-w-d-Vollzeit-job-in-Kernen-im-Remstal-71394-Baden-Wuerttemberg) · 71394 Kernen im Remstal Deutschland · seit 2026-12-09
+- [Mitarbeiter für die Endbearbeitung und Versand (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfa-a-stellenangebote-Mitarbeiter-fuer-die-Endbearbeitung-und-Versand-m-w-d-Vollzeit-job-in-Hemmingen-71282-Baden-Wuerttemberg) · 71282 Hemmingen Deutschland · seit 2026-12-09
+- [Mitarbeiter für die Qualitätssicherung (m/w/d)](https://www.persy.jobs/persy/l/job-jyvdv-a-stellenangebote-Mitarbeiter-fuer-die-Qualitaetssicherung-m-w-d-Vollzeit-job-in-Korntal-Muenchingen-70825-Baden-Wuerttemberg) · 70825 Korntal-Münchingen Deutschland · seit 2026-12-09
 - [Mitarbeiter im Versand m/w/d/](https://www.persy.jobs/persy/l/job-jwquw-a-stellenangebote-Mitarbeiter-im-Versand-m-w-d-job-in-Wurmberg-75449-Baden-Wuerttemberg) · 75449 Wurmberg Deutschland · seit 2026-11-24
-- [Mitarbeiter in der CNC-Bearbeitung (m/w/d)](https://www.persy.jobs/persy/l/job-judv6-a-stellenangebote-Mitarbeiter-in-der-CNC-Bearbeitung-m-w-d-Vollzeit-job-in-Weil-der-Stadt-71263-Baden-Wuerttemberg) · 71263 Weil der Stadt Deutschland · seit 2026-11-21
-- [Mitarbeiter Kabelkonfektionierung und Gerätefertigung (m/w/d)](https://www.persy.jobs/persy/l/job-judtp-a-stellenangebote-Mitarbeiter-Kabelkonfektionierung-und-Geraetefertigung-m-w-d-Vollzeit-job-in-Sindelfingen-71063-Baden-Wuerttemberg) · 71063 Sindelfingen Deutschland · seit 2026-11-22
-- [Mitarbeiter Versand und Laserbeschriftung (m/w/d)](https://www.persy.jobs/persy/l/job-judpt-a-stellenangebote-Mitarbeiter-Versand-und-Laserbeschriftung-m-w-d-job-in-Esslingen-am-Neckar-73730-Baden-Wuerttemberg) · 73730 Esslingen am Neckar Deutschland · seit 2026-11-22
-- [Montage und Logistik (m/w/d)](https://www.persy.jobs/persy/l/job-judpx-a-stellenangebote-Montage-und-Logistik-m-w-d-job-in-Gerlingen-70839-Baden-Wuerttemberg) · 70839 Gerlingen Deutschland · seit 2026-11-22
-- [Montagemitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-judtt-a-stellenangebote-Montagemitarbeiter-m-w-d-Vollzeit-job-in-Sindelfingen-71065-Baden-Wuerttemberg) · 71065 Sindelfingen Deutschland · seit 2026-11-22
-- [Monteur (m/w/d)](https://www.persy.jobs/persy/l/job-judqy-a-stellenangebote-Monteur-m-w-d-job-in-Erdmannhausen-71729-Baden-Wuerttemberg) · 71729 Erdmannhausen Deutschland · seit 2026-11-22
-- [Müllwerker (m/w/d)](https://www.persy.jobs/persy/l/job-judrw-a-stellenangebote-Muellwerker-m-w-d-job-in-Winnenden-71364-Baden-Wuerttemberg) · 71364 Winnenden Deutschland · seit 2026-11-22
-- [Pflegefachmann/-frau (Altenpflege) (m/w/d)](https://www.persy.jobs/persy/l/job-judvi-a-stellenangebote-Pflegefachmann-frau-Altenpflege-m-w-d-Vollzeit-job-in-Fellbach-70734-Baden-Wuerttemberg) · 70734 Fellbach Deutschland · seit 2026-11-21
-- [Pflegehelferin (m/w/d)](https://www.persy.jobs/persy/l/job-judus-a-stellenangebote-Pflegehelferin-m-w-d-Vollzeit-job-in-Boeblingen-71034-Baden-Wuerttemberg) · 71034 Böblingen Deutschland · seit 2026-11-22
-- [Produktionsfacharbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-judvn-a-stellenangebote-Produktionsfacharbeiter-m-w-d-Vollzeit-job-in-Boeblingen-71032-Baden-Wuerttemberg) · 71032 Böblingen Deutschland · seit 2026-11-21
-- [Produktionshelfer (m/w/d)](https://www.persy.jobs/persy/l/job-judvc-a-stellenangebote-Produktionshelfer-m-w-d-Vollzeit-job-in-Asperg-71679-Baden-Wuerttemberg) · 71679 Asperg Deutschland · seit 2026-11-21
-- [Produktionshelfer (M/WD)](https://www.persy.jobs/persy/l/job-judvg-a-stellenangebote-Produktionshelfer-M-WD-Vollzeit-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-11-21
-- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-judr6-a-stellenangebote-Produktionsmitarbeiter-m-w-d-job-in-Muehlacker-75417-Baden-Wuerttemberg) · 75417 Mühlacker Deutschland · seit 2026-11-22
-- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-judsl-a-stellenangebote-Produktionsmitarbeiter-m-w-d-job-in-Kirchheim-unter-Teck-73230-Baden-Wuerttemberg) · 73230 Kirchheim unter Teck Deutschland · seit 2026-11-22
-- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-judsh-a-stellenangebote-Produktionsmitarbeiter-m-w-d-job-in-Ditzingen-71254-Baden-Wuerttemberg) · 71254 Ditzingen Deutschland · seit 2026-11-22
-- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-judtx-a-stellenangebote-Produktionsmitarbeiter-m-w-d-Vollzeit-job-in-Asperg-71679-Baden-Wuerttemberg) · 71679 Asperg Deutschland · seit 2026-11-22
-- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-juduk-a-stellenangebote-Produktionsmitarbeiter-m-w-d-Vollzeit-job-in-Plochingen-73207-Baden-Wuerttemberg) · 73207 Plochingen Deutschland · seit 2026-11-22
-- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-juds6-a-stellenangebote-Produktionsmitarbeiter-m-w-d-job-in-Beuren-72660-Baden-Wuerttemberg) · 72660 Beuren Deutschland · seit 2026-11-22
-- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-juduf-a-stellenangebote-Produktionsmitarbeiter-m-w-d-Vollzeit-job-in-Stuttgart-70597-Baden-Wuerttemberg) · 70597 Stuttgart Deutschland · seit 2026-11-22
-- [Produktionsmitarbeiter (m/w/d) für die einfache Montage](https://www.persy.jobs/persy/l/job-judsy-a-stellenangebote-Produktionsmitarbeiter-m-w-d-fuer-die-einfache-Montage-Vollzeit-job-in-Ludwigsburg-Wuerttemberg-71642-Baden-Wuerttemberg) · 71642 Ludwigsburg, Württemberg Deutschland · seit 2026-11-22
-- [Produktionsmitarbeiter / Maschinenbediener (m/w/d)](https://www.persy.jobs/persy/l/job-judrp-a-stellenangebote-Produktionsmitarbeiter-Maschinenbediener-m-w-d-job-in-Albershausen-73095-Baden-Wuerttemberg) · 73095 Albershausen Deutschland · seit 2026-11-22
-- [Produktionsmitarbeiter im Bereich Chemie (m/w/d)](https://www.persy.jobs/persy/l/job-judt0-a-stellenangebote-Produktionsmitarbeiter-im-Bereich-Chemie-m-w-d-Vollzeit-job-in-Heilbronn-Neckar-74076-Baden-Wuerttemberg) · 74076 Heilbronn, Neckar Deutschland · seit 2026-11-22
-- [Produktionsmitarbeiter/in (m/w/d)](https://www.persy.jobs/persy/l/job-judps-a-stellenangebote-Produktionsmitarbeiter-in-m-w-d-job-in-Asperg-71679-Baden-Wuerttemberg) · 71679 Asperg Deutschland · seit 2026-11-22
-- [Reifenmonteur (m/w/d)](https://www.persy.jobs/persy/l/job-judpp-a-stellenangebote-Reifenmonteur-m-w-d-job-in-Stuttgart-70435-Baden-Wuerttemberg) · 70435 Stuttgart Deutschland · seit 2026-11-22
+- [Mitarbeiter in der CNC-Bearbeitung (m/w/d)](https://www.persy.jobs/persy/l/job-jyvf7-a-stellenangebote-Mitarbeiter-in-der-CNC-Bearbeitung-m-w-d-Vollzeit-job-in-Weil-der-Stadt-71263-Baden-Wuerttemberg) · 71263 Weil der Stadt Deutschland · seit 2026-12-09
+- [Mitarbeiter in der Produktion (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqt-a-stellenangebote-Mitarbeiter-in-der-Produktion-m-w-d-job-in-Berglen-73663-Baden-Wuerttemberg) · 73663 Berglen Deutschland · seit 2026-12-09
+- [Mitarbeiter Kabelkonfektionierung und Gerätefertigung (m/w/d)](https://www.persy.jobs/persy/l/job-jyve1-a-stellenangebote-Mitarbeiter-Kabelkonfektionierung-und-Geraetefertigung-m-w-d-Vollzeit-job-in-Sindelfingen-71063-Baden-Wuerttemberg) · 71063 Sindelfingen Deutschland · seit 2026-12-09
+- [Mitarbeiter Versand und Laserbeschriftung (m/w/d)](https://www.persy.jobs/persy/l/job-jyupt-a-stellenangebote-Mitarbeiter-Versand-und-Laserbeschriftung-m-w-d-job-in-Esslingen-am-Neckar-73730-Baden-Wuerttemberg) · 73730 Esslingen am Neckar Deutschland · seit 2026-12-09
+- [Montage und Logistik (m/w/d)](https://www.persy.jobs/persy/l/job-jyupx-a-stellenangebote-Montage-und-Logistik-m-w-d-job-in-Gerlingen-70839-Baden-Wuerttemberg) · 70839 Gerlingen Deutschland · seit 2026-12-09
+- [Montagemitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyve0-a-stellenangebote-Montagemitarbeiter-m-w-d-Vollzeit-job-in-Sindelfingen-71065-Baden-Wuerttemberg) · 71065 Sindelfingen Deutschland · seit 2026-12-09
+- [Monteur (m/w/d)](https://www.persy.jobs/persy/l/job-jyupv-a-stellenangebote-Monteur-m-w-d-job-in-Erdmannhausen-71729-Baden-Wuerttemberg) · 71729 Erdmannhausen Deutschland · seit 2026-12-09
+- [Montierer mit Kranschein (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqi-a-stellenangebote-Montierer-mit-Kranschein-m-w-d-job-in-Gueglingen-74363-Baden-Wuerttemberg) · 74363 Güglingen Deutschland · seit 2026-12-09
+- [Müllwerker (m/w/d)](https://www.persy.jobs/persy/l/job-jyur2-a-stellenangebote-Muellwerker-m-w-d-job-in-Winnenden-71364-Baden-Wuerttemberg) · 71364 Winnenden Deutschland · seit 2026-12-09
+- [Pflegefachmann/-frau (Altenpflege) (m/w/d)](https://www.persy.jobs/persy/l/job-jyvh9-a-stellenangebote-Pflegefachmann-frau-Altenpflege-m-w-d-Vollzeit-job-in-Fellbach-70734-Baden-Wuerttemberg) · 70734 Fellbach Deutschland · seit 2026-12-09
+- [Pflegefachmann/-frau (Altenpflege) (m/w/d)](https://www.persy.jobs/persy/l/job-jyvh7-a-stellenangebote-Pflegefachmann-frau-Altenpflege-m-w-d-Vollzeit-job-in-Schorndorf-73614-Baden-Wuerttemberg) · 73614 Schorndorf Deutschland · seit 2026-12-09
+- [Pflegefachmann/-frau (Altenpflege) (m/w/d)](https://www.persy.jobs/persy/l/job-jyvha-a-stellenangebote-Pflegefachmann-frau-Altenpflege-m-w-d-Vollzeit-job-in-Waiblingen-71332-Baden-Wuerttemberg) · 71332 Waiblingen Deutschland · seit 2026-12-09
+- [Pflegefachmann/-frau (Altenpflege) (m/w/d)](https://www.persy.jobs/persy/l/job-jyvh8-a-stellenangebote-Pflegefachmann-frau-Altenpflege-m-w-d-Vollzeit-job-in-Winnenden-Wuerttemberg-71364-Baden-Wuerttemberg) · 71364 Winnenden, Württemberg Deutschland · seit 2026-12-09
+- [Pflegefachmann/-frau (Altenpflege) (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhb-a-stellenangebote-Pflegefachmann-frau-Altenpflege-m-w-d-Vollzeit-job-in-Stuttgart-70378-Baden-Wuerttemberg) · 70378 Stuttgart Deutschland · seit 2026-12-09
+- [Pflegehelferin (m/w/d)](https://www.persy.jobs/persy/l/job-jyvg1-a-stellenangebote-Pflegehelferin-m-w-d-Vollzeit-job-in-Boeblingen-71034-Baden-Wuerttemberg) · 71034 Böblingen Deutschland · seit 2026-12-09
+- [Pflegehelferin (m/w/d)](https://www.persy.jobs/persy/l/job-jyuq3-a-stellenangebote-Pflegehelferin-m-w-d-Vollzeit-job-in-Stuttgart-70378-Baden-Wuerttemberg) · 70378 Stuttgart Deutschland · seit 2026-12-09
+- [Produktionsfacharbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyvds-a-stellenangebote-Produktionsfacharbeiter-m-w-d-Vollzeit-job-in-Boeblingen-71032-Baden-Wuerttemberg) · 71032 Böblingen Deutschland · seit 2026-12-09
+- [Produktionsfachkraft Chemie (m/w/d)](https://www.persy.jobs/persy/l/job-jyvex-a-stellenangebote-Produktionsfachkraft-Chemie-m-w-d-Vollzeit-job-in-Stuttgart-70565-Baden-Wuerttemberg) · 70565 Stuttgart Deutschland · seit 2026-12-09
+- [Produktionshelfer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgv-a-stellenangebote-Produktionshelfer-m-w-d-Vollzeit-job-in-Asperg-71679-Baden-Wuerttemberg) · 71679 Asperg Deutschland · seit 2026-12-09
+- [Produktionshelfer (M/WD)](https://www.persy.jobs/persy/l/job-jyvgw-a-stellenangebote-Produktionshelfer-M-WD-Vollzeit-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-12-09
+- [Produktionshelfer in der Metallbearbeitung und Kunststoffbearbeitung (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfp-a-stellenangebote-Produktionshelfer-in-der-Metallbearbeitung-und-Kunststoffbearbeitung-m-w-d-Vollzeit-job-in-Heimsheim-71296-Baden-Wuerttemberg) · 71296 Heimsheim Deutschland · seit 2026-12-09
+- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyur6-a-stellenangebote-Produktionsmitarbeiter-m-w-d-job-in-Beuren-72660-Baden-Wuerttemberg) · 72660 Beuren Deutschland · seit 2026-12-09
+- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyvf3-a-stellenangebote-Produktionsmitarbeiter-m-w-d-Vollzeit-job-in-Plochingen-73207-Baden-Wuerttemberg) · 73207 Plochingen Deutschland · seit 2026-12-09
+- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfx-a-stellenangebote-Produktionsmitarbeiter-m-w-d-Vollzeit-job-in-Stuttgart-70597-Baden-Wuerttemberg) · 70597 Stuttgart Deutschland · seit 2026-12-09
+- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfd-a-stellenangebote-Produktionsmitarbeiter-m-w-d-Vollzeit-job-in-Asperg-71679-Baden-Wuerttemberg) · 71679 Asperg Deutschland · seit 2026-12-09
+- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyvf4-a-stellenangebote-Produktionsmitarbeiter-m-w-d-Vollzeit-job-in-Gingen-an-der-Fils-73333-Baden-Wuerttemberg) · 73333 Gingen an der Fils Deutschland · seit 2026-12-09
+- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyurh-a-stellenangebote-Produktionsmitarbeiter-m-w-d-job-in-Ditzingen-71254-Baden-Wuerttemberg) · 71254 Ditzingen Deutschland · seit 2026-12-09
+- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyvf0-a-stellenangebote-Produktionsmitarbeiter-m-w-d-Vollzeit-job-in-Heilbronn-Neckar-74072-Baden-Wuerttemberg) · 74072 Heilbronn, Neckar Deutschland · seit 2026-12-09
+- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyuq8-a-stellenangebote-Produktionsmitarbeiter-m-w-d-job-in-Muehlacker-75417-Baden-Wuerttemberg) · 75417 Mühlacker Deutschland · seit 2026-12-09
+- [Produktionsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyurd-a-stellenangebote-Produktionsmitarbeiter-m-w-d-job-in-Kirchheim-unter-Teck-73230-Baden-Wuerttemberg) · 73230 Kirchheim unter Teck Deutschland · seit 2026-12-09
+- [Produktionsmitarbeiter (m/w/d) für die einfache Montage](https://www.persy.jobs/persy/l/job-jyvek-a-stellenangebote-Produktionsmitarbeiter-m-w-d-fuer-die-einfache-Montage-Vollzeit-job-in-Ludwigsburg-Wuerttemberg-71642-Baden-Wuerttemberg) · 71642 Ludwigsburg, Württemberg Deutschland · seit 2026-12-09
+- [Produktionsmitarbeiter / Maschinenbediener (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqw-a-stellenangebote-Produktionsmitarbeiter-Maschinenbediener-m-w-d-job-in-Albershausen-73095-Baden-Wuerttemberg) · 73095 Albershausen Deutschland · seit 2026-12-09
+- [Produktionsmitarbeiter im Bereich Chemie (m/w/d)](https://www.persy.jobs/persy/l/job-jyvem-a-stellenangebote-Produktionsmitarbeiter-im-Bereich-Chemie-m-w-d-Vollzeit-job-in-Heilbronn-Neckar-74076-Baden-Wuerttemberg) · 74076 Heilbronn, Neckar Deutschland · seit 2026-12-09
+- [Produktionsmitarbeiter/in (m/w/d)](https://www.persy.jobs/persy/l/job-jyups-a-stellenangebote-Produktionsmitarbeiter-in-m-w-d-job-in-Asperg-71679-Baden-Wuerttemberg) · 71679 Asperg Deutschland · seit 2026-12-09
+- [Reifenmonteur (m/w/d)](https://www.persy.jobs/persy/l/job-jyupp-a-stellenangebote-Reifenmonteur-m-w-d-job-in-Stuttgart-70435-Baden-Wuerttemberg) · 70435 Stuttgart Deutschland · seit 2026-12-09
 - [Reinigungskraft mit Kenntnis in der Kleinmontage (m/d/w)](https://www.persy.jobs/persy/l/job-jwqux-a-stellenangebote-Reinigungskraft-mit-Kenntnis-in-der-Kleinmontage-m-d-w-job-in-Renningen-71272-Baden-Wuerttemberg) · 71272 Renningen Deutschland · seit 2026-11-24
-- [Sachbearbeiter - Logistik (m/w/d)](https://www.persy.jobs/persy/l/job-judtv-a-stellenangebote-Sachbearbeiter-Logistik-m-w-d-Vollzeit-job-in-Esslingen-am-Neckar-73734-Baden-Wuerttemberg) · 73734 Esslingen am Neckar Deutschland · seit 2026-11-22
-- [Sachbearbeiter - Rechnungswesen (m/w/d)](https://www.persy.jobs/persy/l/job-judvm-a-stellenangebote-Sachbearbeiter-Rechnungswesen-m-w-d-Vollzeit-job-in-Heilbronn-Neckar-74076-Baden-Wuerttemberg) · 74076 Heilbronn, Neckar Deutschland · seit 2026-11-21
-- [Schlosser/Machaniker (m/w/d)](https://www.persy.jobs/persy/l/job-judv2-a-stellenangebote-Schlosser-Machaniker-m-w-d-Vollzeit-job-in-Plochingen-73207-Baden-Wuerttemberg) · 73207 Plochingen Deutschland · seit 2026-11-21
+- [Sachbearbeiter - Logistik (m/w/d)](https://www.persy.jobs/persy/l/job-jyvea-a-stellenangebote-Sachbearbeiter-Logistik-m-w-d-Vollzeit-job-in-Esslingen-am-Neckar-73734-Baden-Wuerttemberg) · 73734 Esslingen am Neckar Deutschland · seit 2026-12-09
+- [Sachbearbeiter - Rechnungswesen (m/w/d)](https://www.persy.jobs/persy/l/job-jyvdu-a-stellenangebote-Sachbearbeiter-Rechnungswesen-m-w-d-Vollzeit-job-in-Heilbronn-Neckar-74076-Baden-Wuerttemberg) · 74076 Heilbronn, Neckar Deutschland · seit 2026-12-09
+- [Schlosser/Machaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyvf2-a-stellenangebote-Schlosser-Machaniker-m-w-d-Vollzeit-job-in-Plochingen-73207-Baden-Wuerttemberg) · 73207 Plochingen Deutschland · seit 2026-12-09
 - [Schweißer (m/w/d)](https://www.persy.jobs/persy/l/job-jxsjm-a-stellenangebote-Schweisser-m-w-d-job-in-Erdmannhausen-71729-Baden-Wuerttemberg) · 71729 Erdmannhausen Deutschland · seit 2026-12-02
-- [Schweißer MAG (m/w/d)](https://www.persy.jobs/persy/l/job-judr3-a-stellenangebote-Schweisser-MAG-m-w-d-job-in-Brackenheim-74336-Baden-Wuerttemberg) · 74336 Brackenheim Deutschland · seit 2026-11-22
-- [Servicekraft - Gastronomie und Gastgewerbe (m/w/d)](https://www.persy.jobs/persy/l/job-juds7-a-stellenangebote-Servicekraft-Gastronomie-und-Gastgewerbe-m-w-d-job-in-Stuttgart-70188-Baden-Wuerttemberg) · 70188 Stuttgart Deutschland · seit 2026-11-22
+- [Schweißer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhm-a-stellenangebote-Schweisser-m-w-d-Vollzeit-job-in-Waiblingen-71332-Baden-Wuerttemberg) · 71332 Waiblingen Deutschland · seit 2026-12-09
+- [Schweißer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhn-a-stellenangebote-Schweisser-m-w-d-Vollzeit-job-in-Gueglingen-74363-Baden-Wuerttemberg) · 74363 Güglingen Deutschland · seit 2026-12-09
+- [Schweißer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhq-a-stellenangebote-Schweisser-m-w-d-Vollzeit-job-in-Korntal-Muenchingen-70825-Baden-Wuerttemberg) · 70825 Korntal-Münchingen Deutschland · seit 2026-12-09
+- [Schweißer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhr-a-stellenangebote-Schweisser-m-w-d-Vollzeit-job-in-Heilbronn-Neckar-74074-Baden-Wuerttemberg) · 74074 Heilbronn, Neckar Deutschland · seit 2026-12-09
+- [Schweißer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvhp-a-stellenangebote-Schweisser-m-w-d-Vollzeit-job-in-Stuttgart-70372-Baden-Wuerttemberg) · 70372 Stuttgart Deutschland · seit 2026-12-09
+- [Schweißer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvho-a-stellenangebote-Schweisser-m-w-d-Vollzeit-job-in-Fellbach-Wuerttemberg-70736-Baden-Wuerttemberg) · 70736 Fellbach, Württemberg Deutschland · seit 2026-12-09
+- [Schweißer MAG (m/w/d)](https://www.persy.jobs/persy/l/job-jyuq0-a-stellenangebote-Schweisser-MAG-m-w-d-job-in-Brackenheim-74336-Baden-Wuerttemberg) · 74336 Brackenheim Deutschland · seit 2026-12-09
+- [Servicekraft - Gastronomie und Gastgewerbe (m/w/d)](https://www.persy.jobs/persy/l/job-jyura-a-stellenangebote-Servicekraft-Gastronomie-und-Gastgewerbe-m-w-d-job-in-Stuttgart-70188-Baden-Wuerttemberg) · 70188 Stuttgart Deutschland · seit 2026-12-09
 - [Servicemitarbeiterin/Servicemitarbeiter Veranstaltungsservice (m/w/d)](https://www.persy.jobs/persy/l/job-jwquu-a-stellenangebote-Servicemitarbeiterin-Servicemitarbeiter-Veranstaltungsservice-m-w-d-job-in-Stuttgart-70174-Baden-Wuerttemberg) · 70174 Stuttgart Deutschland · seit 2026-11-24
-- [Servicetechniker (m/w/d)](https://www.persy.jobs/persy/l/job-judtq-a-stellenangebote-Servicetechniker-m-w-d-Vollzeit-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-11-22
-- [Speditionskaufmann/-frau (m/w/d)](https://www.persy.jobs/persy/l/job-judul-a-stellenangebote-Speditionskaufmann-frau-m-w-d-Vollzeit-job-in-Moeglingen-Kreis-Ludwigsburg-71696-Baden-Wuerttemberg) · 71696 Möglingen, Kreis Ludwigsburg Deutschland · seit 2026-11-22
+- [Servicetechniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyve4-a-stellenangebote-Servicetechniker-m-w-d-Vollzeit-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-12-09
+- [Speditionskaufmann/-frau (m/w/d)](https://www.persy.jobs/persy/l/job-jyvff-a-stellenangebote-Speditionskaufmann-frau-m-w-d-Vollzeit-job-in-Moeglingen-Kreis-Ludwigsburg-71696-Baden-Wuerttemberg) · 71696 Möglingen, Kreis Ludwigsburg Deutschland · seit 2026-12-09
 - [Spüler (m/w/d)](https://www.persy.jobs/persy/l/job-jxskq-a-stellenangebote-Spueler-m-w-d-Vollzeit-job-in-Tuebingen-72070-Baden-Wuerttemberg) · 72070 Tübingen Deutschland · seit 2026-12-02
-- [Stanzmaschinen und Presseneinrichter (m/d/w)](https://www.persy.jobs/persy/l/job-judsx-a-stellenangebote-Stanzmaschinen-und-Presseneinrichter-m-d-w-Vollzeit-job-in-Esslingen-am-Neckar-73730-Baden-Wuerttemberg) · 73730 Esslingen am Neckar Deutschland · seit 2026-11-22
-- [Staplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-judsg-a-stellenangebote-Staplerfahrer-m-w-d-Vollzeit-job-in-Weil-im-Schoenbuch-71093-Baden-Wuerttemberg) · 71093 Weil im Schönbuch Deutschland · seit 2026-11-22
-- [Staplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-judsb-a-stellenangebote-Staplerfahrer-m-w-d-Vollzeit-job-in-Heilbronn-Neckar-74076-Baden-Wuerttemberg) · 74076 Heilbronn, Neckar Deutschland · seit 2026-11-22
+- [Spüler (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgp-a-stellenangebote-Spueler-m-w-d-Vollzeit-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-12-09
+- [Stanzmaschinen und Presseneinrichter (m/d/w)](https://www.persy.jobs/persy/l/job-jyvei-a-stellenangebote-Stanzmaschinen-und-Presseneinrichter-m-d-w-Vollzeit-job-in-Esslingen-am-Neckar-73730-Baden-Wuerttemberg) · 73730 Esslingen am Neckar Deutschland · seit 2026-12-09
+- [Staplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-jyvdw-a-stellenangebote-Staplerfahrer-m-w-d-Vollzeit-job-in-Heilbronn-Neckar-74076-Baden-Wuerttemberg) · 74076 Heilbronn, Neckar Deutschland · seit 2026-12-09
+- [Staplerfahrer (m/w/d)](https://www.persy.jobs/persy/l/job-jyve2-a-stellenangebote-Staplerfahrer-m-w-d-Vollzeit-job-in-Weil-im-Schoenbuch-71093-Baden-Wuerttemberg) · 71093 Weil im Schönbuch Deutschland · seit 2026-12-09
 - [Teamleitung Buchhaltung (m/w/d)](https://www.persy.jobs/persy/l/job-jxsm3-a-stellenangebote-Teamleitung-Buchhaltung-m-w-d-job-in-Tuebingen-72074-Baden-Wuerttemberg) · 72074 Tübingen Deutschland · seit 2026-12-02
-- [Unterstützung im Backoffice (m/w/d)](https://www.persy.jobs/persy/l/job-judtr-a-stellenangebote-Unterstuetzung-im-Backoffice-m-w-d-Vollzeit-job-in-Boeblingen-71032-Baden-Wuerttemberg) · 71032 Böblingen Deutschland · seit 2026-11-22
-- [Verfahrensmechaniker  (m/w/d)](https://www.persy.jobs/persy/l/job-judrl-a-stellenangebote-Verfahrensmechaniker-m-w-d-job-in-Berglen-73663-Baden-Wuerttemberg) · 73663 Berglen Deutschland · seit 2026-11-22
-- [Verpacker (m/w/d)](https://www.persy.jobs/persy/l/job-judu6-a-stellenangebote-Verpacker-m-w-d-Vollzeit-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-11-22
-- [Versandmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-judst-a-stellenangebote-Versandmitarbeiter-m-w-d-job-in-Beuren-72660-Baden-Wuerttemberg) · 72660 Beuren Deutschland · seit 2026-11-22
+- [Unterstützung im Backoffice (m/w/d)](https://www.persy.jobs/persy/l/job-jyve5-a-stellenangebote-Unterstuetzung-im-Backoffice-m-w-d-Vollzeit-job-in-Boeblingen-71032-Baden-Wuerttemberg) · 71032 Böblingen Deutschland · seit 2026-12-09
+- [Verfahrensmechaniker  (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqs-a-stellenangebote-Verfahrensmechaniker-m-w-d-job-in-Berglen-73663-Baden-Wuerttemberg) · 73663 Berglen Deutschland · seit 2026-12-09
+- [Verpacker (m/w/d)](https://www.persy.jobs/persy/l/job-jyvfm-a-stellenangebote-Verpacker-m-w-d-Vollzeit-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-12-09
+- [Versandmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyur9-a-stellenangebote-Versandmitarbeiter-m-w-d-job-in-Beuren-72660-Baden-Wuerttemberg) · 72660 Beuren Deutschland · seit 2026-12-09
 - [Vertriebsinnendienst (m/w/d)](https://www.persy.jobs/persy/l/job-jxsjh-a-stellenangebote-Vertriebsinnendienst-m-w-d-job-in-Wurmberg-75449-Baden-Wuerttemberg) · 75449 Wurmberg Deutschland · seit 2026-12-02
-- [Vertriebsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-judvd-a-stellenangebote-Vertriebsmitarbeiter-m-w-d-Vollzeit-job-in-Asperg-71679-Baden-Wuerttemberg) · 71679 Asperg Deutschland · seit 2026-11-21
-- [Vertriebsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-judtl-a-stellenangebote-Vertriebsmitarbeiter-m-w-d-Vollzeit-job-in-Stuttgart-70327-Baden-Wuerttemberg) · 70327 Stuttgart Deutschland · seit 2026-11-22
+- [Vertriebsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyvdy-a-stellenangebote-Vertriebsmitarbeiter-m-w-d-Vollzeit-job-in-Stuttgart-70327-Baden-Wuerttemberg) · 70327 Stuttgart Deutschland · seit 2026-12-09
+- [Vertriebsmitarbeiter (m/w/d)](https://www.persy.jobs/persy/l/job-jyvgs-a-stellenangebote-Vertriebsmitarbeiter-m-w-d-Vollzeit-job-in-Asperg-71679-Baden-Wuerttemberg) · 71679 Asperg Deutschland · seit 2026-12-09
 - [Werkzeugmacher (m/w/d)](https://www.persy.jobs/persy/l/job-jxsjv-a-stellenangebote-Werkzeugmacher-m-w-d-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-12-02
 - [Werkzeugmacher (m/w/d)](https://www.persy.jobs/persy/l/job-jxsjw-a-stellenangebote-Werkzeugmacher-m-w-d-job-in-Boeblingen-71034-Baden-Wuerttemberg) · 71034 Böblingen Deutschland · seit 2026-12-02
-- [Werkzeugmechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-judq8-a-stellenangebote-Werkzeugmechaniker-m-w-d-job-in-Muehlacker-75417-Baden-Wuerttemberg) · 75417 Mühlacker Deutschland · seit 2026-11-22
+- [Werkzeugmechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqb-a-stellenangebote-Werkzeugmechaniker-m-w-d-job-in-Muehlacker-75417-Baden-Wuerttemberg) · 75417 Mühlacker Deutschland · seit 2026-12-09
+- [Zerspanungsmechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jyuqy-a-stellenangebote-Zerspanungsmechaniker-m-w-d-job-in-Wurmberg-75449-Baden-Wuerttemberg) · 75449 Wurmberg Deutschland · seit 2026-12-09
 - [Zerspanungsmechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jxsju-a-stellenangebote-Zerspanungsmechaniker-m-w-d-job-in-Stuttgart-70173-Baden-Wuerttemberg) · 70173 Stuttgart Deutschland · seit 2026-12-02
 - [Zerspanungsmechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-jxsk2-a-stellenangebote-Zerspanungsmechaniker-m-w-d-job-in-Wurmberg-75449-Baden-Wuerttemberg) · 75449 Wurmberg Deutschland · seit 2026-12-02
-- [Zerspanungsmechaniker (m/w/d)](https://www.persy.jobs/persy/l/job-judrs-a-stellenangebote-Zerspanungsmechaniker-m-w-d-job-in-Wurmberg-75449-Baden-Wuerttemberg) · 75449 Wurmberg Deutschland · seit 2026-11-22
-- [Zerspanungsmechaniker - Drehtechnik (m/w/d)](https://www.persy.jobs/persy/l/job-judur-a-stellenangebote-Zerspanungsmechaniker-Drehtechnik-m-w-d-Vollzeit-job-in-Ostfildern-73760-Baden-Wuerttemberg) · 73760 Ostfildern Deutschland · seit 2026-11-22
+- [Zerspanungsmechaniker - Drehtechnik (m/w/d)](https://www.persy.jobs/persy/l/job-jyvdt-a-stellenangebote-Zerspanungsmechaniker-Drehtechnik-m-w-d-Vollzeit-job-in-Knittlingen-75438-Baden-Wuerttemberg) · 75438 Knittlingen Deutschland · seit 2026-12-09
 - [Zerspanungsmechaniker - Drehtechnik (m/w/d)](https://www.persy.jobs/persy/l/job-jxsjs-a-stellenangebote-Zerspanungsmechaniker-Drehtechnik-m-w-d-Vollzeit-job-in-Boeblingen-71034-Baden-Wuerttemberg) · 71034 Böblingen Deutschland · seit 2026-12-02
-- [Zerspanungsmechaniker - Drehtechnik (m/w/d)](https://www.persy.jobs/persy/l/job-judsn-a-stellenangebote-Zerspanungsmechaniker-Drehtechnik-m-w-d-Vollzeit-job-in-Knittlingen-75438-Baden-Wuerttemberg) · 75438 Knittlingen Deutschland · seit 2026-11-22
-- [Zerspanungsmechaniker Drehen/Fräsen (m/w/d)](https://www.persy.jobs/persy/l/job-judsp-a-stellenangebote-Zerspanungsmechaniker-Drehen-Fraesen-m-w-d-Vollzeit-job-in-Weinstadt-71384-Baden-Wuerttemberg) · 71384 Weinstadt Deutschland · seit 2026-11-22
+- [Zerspanungsmechaniker - Drehtechnik (m/w/d)](https://www.persy.jobs/persy/l/job-jyves-a-stellenangebote-Zerspanungsmechaniker-Drehtechnik-m-w-d-Vollzeit-job-in-Ostfildern-73760-Baden-Wuerttemberg) · 73760 Ostfildern Deutschland · seit 2026-12-09
+- [Zerspanungsmechaniker Drehen/Fräsen (m/w/d)](https://www.persy.jobs/persy/l/job-jyvec-a-stellenangebote-Zerspanungsmechaniker-Drehen-Fraesen-m-w-d-Vollzeit-job-in-Weinstadt-71384-Baden-Wuerttemberg) · 71384 Weinstadt Deutschland · seit 2026-12-09
 
 ### Greiner Bio-One GmbH
 
@@ -1796,20 +1868,18 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Neuwagendisponent Einzelkunden (m/w/d)](https://ats.sopea-hr.com/ats/JobAd?Job=6213574089) · 70736 Fellbach BW DE · seit 2026-11-26
 - [Serviceassistent (m/w/d)](https://ats.sopea-hr.com/ats/JobAd?Job=0629314587) · 71063 Sindelfingen BW DE · seit 2026-11-24
 - [Serviceassistent Audi (m/w/d)](https://ats.sopea-hr.com/ats/JobAd?Job=3764925018) · 70734 Fellbach BW DE · seit 2026-11-30
+- [Serviceassistent VW (m/w/d)](https://ats.sopea-hr.com/ats/JobAd?Job=7031625894) · 73734 Esslingen BW DE · seit 2026-12-09
+- [Serviceberater VW (m/w/d)](https://ats.sopea-hr.com/ats/JobAd?Job=8153476290) · 73734 Esslingen BW DE · seit 2026-12-09
 - [Serviceberater VW (m/w/d)](https://ats.sopea-hr.com/ats/JobAd?Job=5173094628) · 73037 Göppingen BW DE · seit 2026-11-25
 - [Verkaufsberater Neuwagen Geely (m/w/d)](https://ats.sopea-hr.com/ats/JobAd?Job=4283061975) · 72770 Reutlingen BW DE · seit 2026-12-07
 - [Verkaufsberater VW Nutzfahrzeuge (m/w/d)](https://ats.sopea-hr.com/ats/JobAd?Job=4271890635) · 75172 Pforzheim BW DE · seit 2026-11-26
 
 ### Harro Höfliger Verpackungsmaschinen GmbH
 
-- [Ausbildung zum Elektroniker für Automatisierungstechnik (m/w/d) 2027](https://hoefliger.com/karriere/stellenangebote/ausbildung-zum-elektroniker-fuer-automatisierungstechnik-m-w-d-2027) · Allmersbach · seit 2026-12-03
 - [Ausbildung zum Mechatroniker (m/w/d) 2027](https://hoefliger.com/karriere/stellenangebote/ausbildung-zum-mechatroniker-m-w-d-2027) · Allmersbach · seit 2026-12-01
 - [Controls Engineer - HMI/SCADA/MES Rockwell (m/w/d)](https://hoefliger.com/karriere/stellenangebote/controls-engineer-hmi-scada-mes-rockwell-m-w-d) · Oppenweiler · seit 2026-12-07
-- [Duales Studium: Informatik (B.Sc.) - Schwerpunkt Angewandte Informatik 2027](https://hoefliger.com/karriere/stellenangebote/duales-studium-informatik-b-sc-schwerpunkt-angewandte-informatik-2027) · Allmersbach · seit 2026-11-08
 - [Duales Studium: Informatik (B.Sc.) - Schwerpunkt Cyber Security 2027](https://hoefliger.com/karriere/stellenangebote/duales-studium-informatik-b-sc-schwerpunkt-cyber-security-2027) · Allmersbach · seit 2026-11-08
-- [Duales Studium: Informatik (B.Sc.) - Schwerpunkt Künstliche Intelligenz 2027](https://hoefliger.com/karriere/stellenangebote/duales-studium-informatik-b-sc-schwerpunkt-kuenstliche-intelligenz-2027) · Allmersbach · seit 2026-11-08
 - [Duales Studium: Ulmer Modell: Maschinenbau + Industriemechaniker (m/w/d) 2027](https://hoefliger.com/karriere/stellenangebote/duales-studium-ulmer-modell-maschinenbau-industriemechaniker-m-w-d-2027) · Allmersbach · seit 2026-12-04
-- [Duales Studium: Wirtschaftsingenieurwesen (B.Eng.) - Schwerpunkt IPL 2027](https://hoefliger.com/karriere/stellenangebote/duales-studium-wirtschaftsingenieurwesen-b-eng-schwerpunkt-ipl-2027) · Allmersbach · seit 2026-12-03
 - [Instandhaltungstechniker (m/w/d)](https://hoefliger.com/karriere/stellenangebote/instandhaltungstechniker-m-w-d) · Deutschlandweit · seit 2026-11-30
 - [Konstrukteur Installationstechnik (m/w/d)](https://hoefliger.com/karriere/stellenangebote/konstrukteur-installationstechnik-m-w-d) · Backnang · seit 2026-12-07
 - [Masterarbeit: KI-gestützte Erstellung von Budgetangeboten für Plattformmaschinen im Vertrieb](https://hoefliger.com/karriere/stellenangebote/masterarbeit-ki-gestuetzte-erstellung-von-budgetangeboten-fuer-plattformmaschinen-im-vertrieb) · Allmersbach · seit 2026-11-24
@@ -1818,7 +1888,6 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Mitarbeiter in der Qualitätssicherung / Messtechniker (m/w/d)](https://hoefliger.com/karriere/stellenangebote/mitarbeiter-in-der-qualitaetssicherung-messtechniker-m-w-d) · Aspach · seit 2026-12-06
 - [Sachbearbeiter Kreditorenbuchhaltung (m/w/d) - Vollzeit, befristet auf 2 Jahre](https://hoefliger.com/karriere/stellenangebote/sachbearbeiter-kreditorenbuchhaltung-m-w-d-vollzeit-befristet-auf-2-jahre) · Allmersbach · seit 2026-12-07
 - [SAP Basis Administrator (m/w/d)](https://hoefliger.com/karriere/stellenangebote/sap-basis-administrator-m-w-d) · Allmersbach · seit 2026-12-06
-- [Servicemonteur Maschinenbau 200-Tage (m/w/d)](https://hoefliger.com/karriere/stellenangebote/servicemonteur-maschinenbau-200-tage-m-w-d) · Deutschlandweit · seit 2026-12-03
 - [Teamleiter Facility Management (m/w/d)](https://hoefliger.com/karriere/stellenangebote/teamleiter-facility-management-m-w-d) · Allmersbach · seit 2026-12-06
 - [Werksmitarbeiter Logistik & Produktion / Zerspanungsmechaniker (m/w/d)](https://hoefliger.com/karriere/stellenangebote/werksmitarbeiter-logistik-produktion-zerspanungsmechaniker-m-w-d) · Schlierbach · seit 2026-12-07
 - [Werkstudent (m/w/d) im Bereich Arbeitssicherheit](https://hoefliger.com/karriere/stellenangebote/werkstudent-m-w-d-im-bereich-arbeitssicherheit) · Allmersbach · seit 2026-11-08
@@ -1833,6 +1902,10 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 ### Haus Aichele gemeinnützige GmbH
 
 - [Sozialpädagoginnen/-pädagogen oder Erzieher/-innen](https://neckarfilsjobs.de/job/sozialpaedagoginnen-paedagogen-oder-erzieher-innen-1811895) · 72660 Beuren Baden-Württemberg DE · seit 2026-12-04
+
+### Haus der Familie Nürtingen, Familienbildungsstätte e.V.
+
+- [Fachbereichsleitung Junge Familie](https://neckarfilsjobs.de/job/fachbereichsleitung-junge-familie-1812284) · 72 Nürtingen Baden-Württemberg DE · seit 2026-12-09
 
 ### Heinrich Feeß GmbH & Co. KG
 
@@ -2060,6 +2133,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Senior Consultant Aktionsmanagement International (m/w/d), Heilbronn](https://jobs.kaufland.de/jobs/senior-consultant-aktionsmanagement-international-m-w-d-heilbronn-heilbronn-412805) · 74072 Heilbronn DE · seit 2026-11-22
 - [Senior Consultant Inhouse Consulting (m/w/d)](https://jobs.kaufland.de/jobs/senior-consultant-inhouse-consulting-m-w-d-heilbronn-413347) · 74072 Heilbronn DE · seit 2026-11-21
 - [Senior Manager Inhouse Consulting (m/w/d) - befristet](https://jobs.kaufland.de/jobs/senior-manager-inhouse-consulting-m-w-d-befristet-heilbronn-413332) · 74072 Heilbronn DE · seit 2026-11-22
+- [Spezialist Digitales Marketing - Reporting, Data Analytics & AI (m/w/d)](https://jobs.kaufland.de/jobs/spezialist-digitales-marketing-reporting-data-analytics-amp-ai-m-w-d-heilbronn-412396) · 74072 Heilbronn DE · seit 2026-12-09
 - [Spezialist Eignungsdiagnostik & Personalpsychologie (m/w/d)](https://jobs.kaufland.de/jobs/spezialist-eignungsdiagnostik-amp-personalpsychologie-m-w-d-heilbronn-402384) · 74072 Heilbronn DE · seit 2026-11-22
 - [Teamleiter Qualitätsmanagement Produktentwicklung Food Frische (m/w/d)](https://jobs.kaufland.de/jobs/teamleiter-qualitaetsmanagement-produktentwicklung-food-frische-m-w-d-heilbronn-413362) · 74072 Heilbronn DE · seit 2026-11-22
 - [Trainee Einkauf International (m/w/d) 2027](https://jobs.kaufland.de/jobs/trainee-einkauf-international-m-w-d-2027-heilbronn-412216) · 74072 Heilbronn DE · seit 2026-11-22
@@ -2380,6 +2454,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Anlagenmechaniker SHK (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/anlagenmechaniker-shk-m-w-d-3233) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [Assistenzarzt / Assistenzärztin  in Weiterbildung Psychiatrie Psychotherapie (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/assistenzarzt-assistenzaerztin-in-weiterbildung-psychiatrie-psychotherapie-m-w-d-989) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [Assistenzarzt oder Facharzt  (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/assistenzarzt-oder-facharzt-m-w-d-3407) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
+- [Assistenzarzt Radiologie (m/w/d) mind. 80 %](https://www.klinikum-stuttgart.de/karriere/job/assistenzarzt-radiologie-m-w-d-mind-80-3569) · Stuttgart Baden-Württemberg DE · seit 2026-12-09
 - [Assistenzarzt zur Weiterbildung Strahlentherapie und Radioonkologie (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/assistenzarzt-zur-weiterbildung-strahlentherapie-und-radioonkologie-m-w-d-3535) · Stuttgart Baden-Württemberg DE · seit 2026-11-17
 - [Assistenzarzt/ Assistenzärztin  Psychiatrie  Psychotherapie (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/assistenzarzt-assistenzaerztin-psychiatrie-psychotherapie-m-w-d-1339) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [Bereichsleitung Anästhesie / Herzzentrum (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/bereichsleitung-anaesthesie-herzzentrum-m-w-d-3539) · Stuttgart Baden-Württemberg DE · seit 2026-11-20
@@ -2396,11 +2471,12 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Facharzt / Fachärztin  (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/facharzt-fachaerztin-m-w-d-3542) · Stuttgart Baden-Württemberg DE · seit 2026-11-24
 - [Facharzt / Fachärztin (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/facharzt-fachaerztin-m-w-d-3543) · Stuttgart Baden-Württemberg DE · seit 2026-11-24
 - [Facharzt / Fachärztin Psychiatrie Psychotherapie (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/facharzt-fachaerztin-psychiatrie-psychotherapie-m-w-d-990) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
+- [Facharzt Radiologie (m/w/d) mind. 80%](https://www.klinikum-stuttgart.de/karriere/job/facharzt-radiologie-m-w-d-mind-80-3568) · Stuttgart Baden-Württemberg DE · seit 2026-12-09
 - [Gesundheits- und Krankenpfleger oder  Gesundheits- und Kinderkrankenpfleger oder MFA (m/w/d) für das Herzkatheterlabor](https://www.klinikum-stuttgart.de/karriere/job/gesundheits-und-krankenpfleger-oder-gesundheits-und-kinderkrankenpfleger-oder-mfa-m-w-d-fuer-das-herzkatheterlabor-3551) · Stuttgart Baden-Württemberg DE · seit 2026-11-26
 - [Kunsttherapeut:in (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/kunsttherapeutin-m-w-d-3559) · Stuttgart Baden-Württemberg DE · seit 2026-12-01
 - [Leitende/r  MTL (m/w/d) Routinelabor Pathologie](https://www.klinikum-stuttgart.de/karriere/job/leitende-r-mtl-m-w-d-routinelabor-pathologie-3531) · Stuttgart Baden-Württemberg DE · seit 2026-11-17
-- [Medizinische Fachangestellte / Kinderkrankenschwester (m/w/d) in Teilzeit (40 %)](https://www.klinikum-stuttgart.de/karriere/job/medizinische-fachangestellte-kinderkrankenschwester-m-w-d-in-teilzeit-40-3533) · Stuttgart Baden-Württemberg DE · seit 2026-11-17
-- [Medizinische Fachangestellter / Gesundheits- und Krankpfleger (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/medizinischer-fachangestellter-m-w-d-3566) · Stuttgart Baden-Württemberg DE · seit 2026-12-08
+- [Logopäde (m/w/d) in Teilzeit (50-70%)](https://www.klinikum-stuttgart.de/karriere/job/logopaede-m-w-d-in-teilzeit-50-70-3506) · Stuttgart Baden-Württemberg DE · seit 2026-12-09
+- [Medizinischer Fachangestellter (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/medizinischer-fachangestellter-m-w-d-3566) · Stuttgart Baden-Württemberg DE · seit 2026-12-08
 - [Medizinischer Technologe (MTR) Strahlentherapie (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/medizinischer-technologe-mtr-strahlentherapie-m-w-d-3321) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [Medizinischer Technologe für Radiologie (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/medizinischer-technologe-fuer-radiologie-m-w-d-3411) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [Medizinischer Technologe in der Strahlentherapie (w/m/d)](https://www.klinikum-stuttgart.de/karriere/job/medizinischer-technologe-in-der-strahlentherapie-w-m-d-1794) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
@@ -2430,13 +2506,14 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Pflegefachkraft Pädiatrie (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/pflegefachkraft-paediatrie-m-w-d-3260) · Stuttgart Baden-Württemberg DE · seit 2026-11-17
 - [Pflegepädagogin (m/w/d) 80 -100 %](https://www.klinikum-stuttgart.de/karriere/job/pflegepaedagogin-m-w-d-80-100-1198) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [Physiotherapeut (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/physiotherapeut-m-w-d-3556) · Stuttgart Baden-Württemberg DE · seit 2026-11-30
+- [Physiotherapeut (m/w/d) Sportklinik](https://www.klinikum-stuttgart.de/karriere/job/physiotherapeut-m-w-d-sportklinik-3567) · Stuttgart Baden-Württemberg DE · seit 2026-12-09
 - [Projektleiter Bau (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/projektleiter-bau-m-w-d-3383) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [Projektleiter Elektrotechnik (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/projektleiter-elektrotechnik-m-w-d-3298) · Stuttgart Baden-Württemberg DE · seit 2026-11-08
 - [Projektleitung SAP S4 Umstellung](https://www.klinikum-stuttgart.de/karriere/job/projektleitung-sap-s4-umstellung-3548) · Stuttgart Baden-Württemberg DE · seit 2026-11-25
 - [Psychologe (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/psychologe-m-w-d-3550) · Stuttgart Baden-Württemberg DE · seit 2026-11-25
 - [Psychologe (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/psychologe-m-w-d-3545) · Stuttgart Baden-Württemberg DE · seit 2026-11-23
+- [Senior Controller (m/w/d) - Schwerpunkt G&V-Hochrechnung und Wirtschaftsplan](https://www.klinikum-stuttgart.de/karriere/job/senior-controller-m-w-d-schwerpunkt-gv-hochrechnung-und-wirtschaftsplan-3570) · Stuttgart Baden-Württemberg DE · seit 2026-12-09
 - [Sozialarbeiter/Sozialpädagoge (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/sozialarbeiter-sozialpaedagoge-m-w-d-3553) · Stuttgart Baden-Württemberg DE · seit 2026-11-27
-- [Sozialarbeiter/Sozialpädagoge (m/w/d) in Teilzeit](https://www.klinikum-stuttgart.de/karriere/job/sozialarbeiter-sozialpaedagoge-m-w-d-in-teilzeit-3537) · Stuttgart Baden-Württemberg DE · seit 2026-11-19
 - [Sport- und Bewegungstherapeut (w/m/d)](https://www.klinikum-stuttgart.de/karriere/job/sport-und-bewegungstherapeut-w-m-d-3534) · Stuttgart Baden-Württemberg DE · seit 2026-11-17
 - [Stellvertretende Stationsleitung (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/stellvertretende-stationsleitung-m-w-d-3561) · Stuttgart Baden-Württemberg DE · seit 2026-12-01
 - [Strategischer Einkäufer (m/w/d)](https://www.klinikum-stuttgart.de/karriere/job/strategischer-einkaeufer-m-w-d-3546) · Stuttgart Baden-Württemberg DE · seit 2026-11-23
@@ -2488,7 +2565,6 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 
 ### Kreissparkasse Waiblingen
 
-- [Individualkundenberatung, Beratungscenter Winnenden](https://kskwn.helixjobs.com/ksk/jobad?prj=100052P649) · 71364 Winnenden DE · seit 2026-11-08
 - [Kreditbearbeitung Bauträger Junior, Kompetenzzentrum Marktfolge](https://kskwn.helixjobs.com/ksk/jobad?prj=100052P674) · 71332 Waiblingen DE · seit 2026-11-17
 - [Prüfer / Prüferin Kreditrevision, Revision](https://kskwn.helixjobs.com/ksk/jobad?prj=100052P221) · 71332 Waiblingen DE · seit 2026-11-08
 - [Schülerpraktikum](https://kskwn.helixjobs.com/ksk/jobad?prj=100052P309) · 71364 Winnenden DE / 71332 Waiblingen DE / 71522 Backnang DE / 73614 Schorndorf DE / 70736 Fellbach DE / 73642 Welzheim DE / 71364 Winnenden DE · seit 2026-11-08
@@ -2587,6 +2663,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Duales Studium Supply Chain Management & Logistik (Bachelor of Arts) 2027](https://jobs.lidl.de/jobs/duales-studium-supply-chain-management-amp-logistik-bachelor-of-arts-2027-waldenburg-770570) · 74638 Waldenburg DE · seit 2026-11-25
 - [Kommissionierer für Tiefkühlkost im Logistikzentrum (m/w/d)](https://jobs.lidl.de/jobs/kommissionierer-fuer-tiefkuehlkost-im-logistikzentrum-m-w-d-waldenburg-770574) · 74638 Waldenburg DE · seit 2026-11-22
 - [Kommissionierer mit Stellvertretung im Logistikzentrum (m/w/d)](https://jobs.lidl.de/jobs/kommissionierer-mit-stellvertretung-im-logistikzentrum-m-w-d-waldenburg-762842) · 74638 Waldenburg DE · seit 2026-11-22
+- [Lagermitarbeiter Warenausgang (m/w/d)](https://jobs.lidl.de/jobs/lagermitarbeiter-warenausgang-m-w-d-waldenburg-779602) · 74638 Waldenburg DE · seit 2026-12-09
 - [Praktikum im Logistikzentrum (m/w/d)](https://jobs.lidl.de/jobs/praktikum-im-logistikzentrum-m-w-d-waldenburg-770568) · 74638 Waldenburg DE · seit 2026-11-22
 - [Praktikum Warengeschäft](https://jobs.lidl.de/jobs/praktikum-warengeschaeft-waldenburg-775513) · 74638 Waldenburg DE · seit 2026-11-27
 - [Sachbearbeiter Warenbereitstellung im Logistikzentrum (m/w/d)](https://jobs.lidl.de/jobs/sachbearbeiter-warenbereitstellung-im-logistikzentrum-m-w-d-waldenburg-764711) · 74638 Waldenburg DE · seit 2026-11-22
@@ -2686,6 +2763,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Praktikum Controlling International - Reporting](https://jobs.lidl.de/jobs/praktikum-controlling-international-reporting-neckarsulm-753390) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Controlling International - SAP BI Reporting](https://jobs.lidl.de/jobs/praktikum-controlling-international-sap-bi-reporting-neckarsulm-771819) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Controlling International - Supply Chain](https://jobs.lidl.de/jobs/praktikum-controlling-international-supply-chain-neckarsulm-773344) · 74167 Neckarsulm DE · seit 2026-11-22
+- [Praktikum Controlling International - Vertrieb](https://jobs.lidl.de/jobs/praktikum-controlling-international-vertrieb-neckarsulm-754332) · 74167 Neckarsulm DE · seit 2026-12-09
 - [Praktikum Corporate Communications Reporting & Analytics](https://jobs.lidl.de/jobs/praktikum-corporate-communications-reporting-amp-analytics-neckarsulm-762613) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Praktikum CRM & Loyalty](https://jobs.lidl.de/jobs/praktikum-crm-amp-loyalty-neckarsulm-749782) · 74172 Neckarsulm DE · seit 2026-11-22
 - [Praktikum Data Analytics](https://jobs.lidl.de/jobs/praktikum-data-analytics-neckarsulm-682092) · 74167 Neckarsulm DE · seit 2026-11-22
@@ -3040,6 +3118,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Verkäufer Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-teilzeit-m-w-d-tuebingen-774992) · 72072 Tübingen DE · seit 2026-11-25
 - [Verkäufer Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-teilzeit-m-w-d-reutlingen-767409) · 72770 Reutlingen DE · seit 2026-11-22
 - [Verkäufer Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-teilzeit-m-w-d-gomaringen-759584) · 72810 Gomaringen DE · seit 2026-11-22
+- [Verkäufer Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-teilzeit-m-w-d-reutlingen-777562) · 72770 Reutlingen DE · seit 2026-12-09
 - [Verkäufer Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/verkaeufer-teilzeit-m-w-d-ammerbuch-771065) · 72119 Ammerbuch DE · seit 2026-11-25
 
 ### Lidl Vertriebs-GmbH & Co. KG, Kirchheim/Teck Nord
@@ -3415,6 +3494,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 ### Lidl Vertriebs-GmbH & Co. KG, Kirchheim/Teck Süd
 
 - [Abiturientenprogramm Vertrieb inkl. Handelsfachwirt (m/w/d)](https://jobs.lidl.de/jobs/abiturientenprogramm-vertrieb-inkl.-handelsfachwirt-2027-m-w-d-salach-714199) · 73084 Salach DE · seit 2026-11-22
+- [Abiturientenprogramm Vertrieb inkl. Handelsfachwirt (m/w/d)](https://jobs.lidl.de/jobs/abiturientenprogramm-vertrieb-inkl.-handelsfachwirt-m-w-d-salach-714199) · 73084 Salach DE · seit 2026-12-09
 - [Abiturientenprogramm Vertrieb inkl. Handelsfachwirt 2027 (m/w/d)](https://jobs.lidl.de/jobs/abiturientenprogramm-vertrieb-inkl.-handelsfachwirt-2027-m-w-d-kuchen-719736) · 73329 Kuchen DE · seit 2026-11-22
 - [Abiturientenprogramm Vertrieb inkl. Handelsfachwirt 2027 (m/w/d)](https://jobs.lidl.de/jobs/abiturientenprogramm-vertrieb-inkl.-handelsfachwirt-2027-m-w-d-donzdorf-714196) · 73072 Donzdorf DE · seit 2026-11-22
 - [Abiturientenprogramm Vertrieb inkl. Handelsfachwirt 2027 (m/w/d)](https://jobs.lidl.de/jobs/abiturientenprogramm-vertrieb-inkl.-handelsfachwirt-2027-m-w-d-ebersbach-an-der-fils-723669) · 73061 Ebersbach an der Fils DE · seit 2026-11-22
@@ -3484,6 +3564,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Filialleiter Region Urbach (m/w/d)](https://jobs.lidl.de/jobs/filialleiter-region-urbach-m-w-d-urbach-757716) · 73660 Urbach DE · seit 2026-11-22
 - [Filialleiter Region Welzheim (m/w/d)](https://jobs.lidl.de/jobs/filialleiter-region-welzheim-m-w-d-welzheim-757719) · 73642 Welzheim DE · seit 2026-11-22
 - [Mitarbeiter Warenverräumung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/mitarbeiter-warenverraeumung-teilzeit-m-w-d-schwaebisch-gmuend-774098) · 73525 Schwäbisch Gmünd DE · seit 2026-11-27
+- [Mitarbeiter Warenverräumung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/mitarbeiter-warenverraeumung-teilzeit-m-w-d-uhingen-779858) · 73066 Uhingen DE · seit 2026-12-09
 - [Mitarbeiter Warenverräumung Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/mitarbeiter-warenverraeumung-teilzeit-m-w-d-mutlangen-774105) · 73557 Mutlangen DE · seit 2026-11-27
 - [Mitarbeiter Warenverräumung Teilzeit für die Neueröffnung (m/w/d)](https://jobs.lidl.de/jobs/mitarbeiter-warenverraeumung-teilzeit-fuer-die-neueroeffnung-m-w-d-bad-boll-767656) · 73087 Bad Boll DE · seit 2026-11-22
 - [Reinigungskraft in der Filiale 9 Std./Woche Teilzeit (m/w/d)](https://jobs.lidl.de/jobs/reinigungskraft-in-der-filiale-9-std.-woche-teilzeit-m-w-d-iggingen-774111) · 73574 Iggingen DE · seit 2026-11-27
@@ -3939,18 +4020,17 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 
 - [Abschlussarbeit Leistungselektronikentwicklung für Wireless Charging 22kW+ (m/w/d)](https://careers.mahle.com/job/Stuttgart-Abschlussarbeit-Leistungselektronikentwicklung-f%C3%BCr-Wireless-Charging-22kW%2B-%28mwd%29-70376/1439066233) · Stuttgart, DE, 70376 · seit 2026-12-02
 - [Abschlussarbeit Produktentwicklung - Elektrik/Elektronik (m/w/d)](https://careers.mahle.com/job/Stuttgart-Abschlussarbeit-Produktentwicklung-ElektrikElektronik-%28mwd%29-70469/1449832233) · Stuttgart, DE, 70469 · seit 2026-11-18
-- [Abschlussarbeit Vehicle Systems (m/w/d)](https://careers.mahle.com/job/Stuttgart-Abschlussarbeit-Vehicle-Systems-%28mwd%29-70376/1439096833) · Stuttgart, DE, 70376 · seit 2026-11-18
 - [Ausbildung: Industriemechaniker (m/w/d) 2027](https://careers.mahle.com/job/M%C3%BChlacker-Ausbildung-Industriemechaniker-%28mwd%29-2027-75417/1419092633) · Mühlacker, DE, 75417 · seit 2026-11-08
 - [Ausbildung: Industriemechaniker (m/w/d) 2027](https://careers.mahle.com/job/Markgr%C3%B6ningen-Ausbildung-Industriemechaniker-%28mwd%29-2027-71706/1405005433) · Markgröningen, DE, 71706 · seit 2026-11-18
 - [Ausbildung: Kaufleute für Digitalisierungsmanagement 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Ausbildung-Kaufleute-f%C3%BCr-Digitalisierungsmanagement-2027-%28mwd%29-70376/1388380133) · Stuttgart, DE, 70376 · seit 2026-12-07
 - [Ausbildung: Mechatroniker (m/w/d) 2027](https://careers.mahle.com/job/M%C3%BChlacker-Ausbildung-Mechatroniker-%28mwd%29-2027-75417/1419090033) · Mühlacker, DE, 75417 · seit 2026-11-08
 - [Ausbildung: Technischer Produktdesigner 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Ausbildung-Technischer-Produktdesigner-2027-%28mwd%29-70376/1388328633) · Stuttgart, DE, 70376 · seit 2026-11-19
-- [Doktorand Gesamtfahrzeugsimulation für Heavy-Duty- und Off-Highway-Anwendungen (m/w/d)](https://careers.mahle.com/job/Stuttgart-Doktorand-Gesamtfahrzeugsimulation-f%C3%BCr-Heavy-Duty-und-Off-Highway-Anwendungen-%28mwd%29-70376/1457871633) · Stuttgart, DE, 70376 · seit 2026-11-18
 - [Duales Studium: Allgemeines Wirtschaftsingenieurwesen 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Duales-Studium-Allgemeines-Wirtschaftsingenieurwesen-2027-%28mwd%29-70376/1388265633) · Stuttgart, DE, 70376 · seit 2026-12-01
 - [Duales Studium: Elektrotechnik und Informationstechnik - Elektronik 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Duales-Studium-Elektrotechnik-und-Informationstechnik-Elektronik-2027-%28mwd%29-70376/1388653833) · Stuttgart, DE, 70376 · seit 2026-12-01
 - [Facharbeiter CNC-Maschinenbediener (m/w/d) - befristet](https://careers.mahle.com/job/Markgr%C3%B6ningen-Facharbeiter-CNC-Maschinenbediener-%28mwd%29-befristet-71706/1423379933) · Markgröningen, DE, 71706 · seit 2026-11-18
 - [Kooperatives Studium (m/w/d): Mechatronik Plus 2027](https://careers.mahle.com/job/M%C3%BChlacker-Kooperatives-Studium-%28mwd%29-Mechatronik-Plus-2027-75417/1419093733) · Mühlacker, DE, 75417 · seit 2026-11-08
 - [Kooperatives Studium Plus: Digital Engineering - Robotik 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Kooperatives-Studium-Plus-Digital-Engineering-Robotik-2027-%28mwd%29-70376/1388744833) · Stuttgart, DE, 70376 · seit 2026-11-18
+- [Leitung Entgeltabrechnung und betriebliche Altersversorgung (m/w/d)](https://careers.mahle.com/job/Stuttgart-Leitung-Entgeltabrechnung-und-betriebliche-Altersversorgung-%28mwd%29-70469/1464270433) · Stuttgart, DE, 70469 · seit 2026-12-09
 - [Materialprüfer (m/w/d) Ultraschall- und Röntgenprüfung - befristet](https://careers.mahle.com/job/Markgr%C3%B6ningen-Materialpr%C3%BCfer-%28mwd%29-Ultraschall-und-R%C3%B6ntgenpr%C3%BCfung-befristet-71706/1445912033) · Markgröningen, DE, 71706 · seit 2026-11-18
 - [Mitarbeiter Betriebskantine (m/w/d)](https://careers.mahle.com/job/Stuttgart-Mitarbeiter-Betriebskantine-%28mwd%29-70376/1463873933) · Stuttgart, DE, 70376 · seit 2026-12-07
 - [Mitarbeiter Oberfläche (m/w/d) - befristet](https://careers.mahle.com/job/Markgr%C3%B6ningen-Mitarbeiter-Oberfl%C3%A4che-%28mwd%29-befristet-71706/1420801133) · Markgröningen, DE, 71706 · seit 2026-11-27
@@ -4032,6 +4112,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Mechatroniker / Elektroniker als Anlagen- und Systembetreuer (m/w/d)](https://www.murrelektronik.com/de/landingpages/karriere/stellenangebote/detail/job/mechatroniker-elektroniker-als-anlagen-und-systembetreuer-m-w-d) · 71570 Oppenweiler Deutschland · seit 2026-11-22
 - [Mitarbeiter - Fertigung (m/w/d) befristete Anstellung](https://www.murrelektronik.com/de/landingpages/karriere/stellenangebote/detail/job/mitarbeiter-fertigung-m-w-d-befristete-anstellung) · seit 2026-11-22
 - [Personalleiter (m/w/d) - Standort Stollberg](https://www.murrelektronik.com/de/landingpages/karriere/stellenangebote/detail/job/personalleiter-m-w-d-standort-stollberg) · seit 2026-11-22
+- [Personalreferent/HR-Business Partner (m/w/d)](https://www.murrelektronik.com/de/landingpages/karriere/stellenangebote/detail/job/personalreferent-hr-business-partner-m-w-d) · 71570 Oppenweiler Deutschland · seit 2026-12-09
 - [Produktmanager Netzwerktechnik (Industrial Ethernet) (m/w/d)](https://www.murrelektronik.com/de/landingpages/karriere/stellenangebote/detail/job/produktmanager-netzwerktechnik-industrial-ethernet-m-w-d) · seit 2026-11-22
 - [Projektkoordinator Produktmanagement GBUC (m/w/d)](https://www.murrelektronik.com/de/landingpages/karriere/stellenangebote/detail/job/projektkoordinator-produktmanagement-gbuc-m-w-d) · seit 2026-12-08
 - [Sachbearbeiter (m/w/d) Kreditorenbuchhaltung](https://www.murrelektronik.com/de/landingpages/karriere/stellenangebote/detail/job/sachbearbeiter-m-w-d-kreditorenbuchhaltung) · 71570 Oppenweiler Deutschland · seit 2026-11-22
@@ -4077,8 +4158,10 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 ### Paulinenpflege Winnenden e.V.
 
 - [Arbeitserzieher / Fachkraft für Arbeits- und Berufsförderung (m/w/d) in Teilzeit I Arbeitsgruppenleitung Werkstatt für Menschen mit Behinderung](https://rems-murr-jobs.de/job/arbeitserzieher-fachkraft-fuer-arbeits-und-berufsfoerderung-mwd-teilzeit-i-arbeitsgruppenleitung-1811781) · 71540 Murrhardt Baden-Württemberg DE · seit 2026-11-25
+- [Heilerziehungspfleger / Heilpädagoge (m/w/d) in Vollzeit I Tagestruktur Wohnstätte Murrhardt](https://rems-murr-jobs.de/job/heilerziehungspfleger-heilpaedagoge-mwd-vollzeit-i-tagestruktur-wohnstaette-murrhardt-1812281) · 71540 Murrhardt DE · seit 2026-12-09
 - [Heilerziehungspfleger / Pflegefachkraft (m/w/d) in Vollzeit I Bezugsbetreuung Wohnangebot Martin-Gruner-Haus](https://rems-murr-jobs.de/job/heilerziehungspfleger-pflegefachkraft-mwd-vollzeit-i-bezugsbetreuung-wohnangebot-martin-gruner-haus-1811945) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-30
 - [Heilerziehungspfleger / Pädagogische Fachkraft (m/w/d) in Teilzeit / Vollzeit | Sozialpsychiatrisches Wohnangebot "Haus Plattenwald"](https://rems-murr-jobs.de/job/heilerziehungspfleger-paedagogische-fachkraft-mwd-teilzeit-vollzeit-sozialpsychiatrisches-1812034) · 71522 Backnang Baden-Württemberg DE · seit 2026-12-03
+- [Heilerziehungspfleger / Sozialpädagoge (m/w/d) in Teilzeit / Vollzeit I Sozialpsychiatrische Außenwohngruppe](https://rems-murr-jobs.de/job/heilerziehungspfleger-sozialpaedagoge-mwd-teilzeit-vollzeit-i-sozialpsychiatrische-aussenwohngruppe-1812269) · 71522 Backnang Baden-Württemberg DE · seit 2026-12-09
 
 ### PB MeTech GmbH
 
@@ -4193,6 +4276,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Ausbildung Verkäufer (m/w/d)](https://karriere.penny.de/jobs/penny/979496-de_DE/Ausbildung-Verkaeufer-m-w-d-Reutlingen-Hohbuch.html?feedId=172701) · 72762 Reutlingen/Hohbuch Bade DE · seit 2026-11-23
 - [Ausbildung Verkäufer (m/w/d)](https://karriere.penny.de/jobs/penny/978417-de_DE/Ausbildung-Verkaeufer-m-w-d-Oehringen.html?feedId=172701) · 74613 Oehringen Bade DE · seit 2026-11-23
 - [Ausbildung Verkäufer (m/w/d)](https://karriere.penny.de/jobs/penny/979304-de_DE/Ausbildung-Verkaeufer-m-w-d-Sachsenheim.html?feedId=172701) · 74343 Sachsenheim Bade DE · seit 2026-11-23
+- [Aushilfe (m/w/d)](https://karriere.penny.de/jobs/penny/989408-de_DE/Aushilfe-m-w-d-Heilbronn.html?feedId=172701) · 74080 Heilbronn BW DE · seit 2026-12-09
 - [Aushilfe (m/w/d)](https://karriere.penny.de/jobs/penny/987834-de_DE/Aushilfe-m-w-d-Oedheim.html?feedId=172701) · 74229 Oedheim BW DE · seit 2026-11-24
 - [Aushilfe (m/w/d)](https://karriere.penny.de/jobs/penny/987207-de_DE/Aushilfe-m-w-d-Filderstadt.html?feedId=172701) · 70794 Filderstadt BW DE · seit 2026-11-23
 - [Duales Studium Logistik (B.A.)](https://karriere.penny.de/jobs/penny/978397-de_DE/Duales-Studium-Logistik-B-A-Neuhausen-auf-den-Fildern.html?feedId=172701) · 73765 Neuhausen auf den Fildern Bade DE · seit 2026-11-23
@@ -4215,6 +4299,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Verkäufer / Kassierer (m/w/d)](https://karriere.penny.de/jobs/penny/986599-de_DE/Verkaeufer-Kassierer-m-w-d-Oedheim.html?feedId=172701) · 74229 Oedheim BW DE · seit 2026-11-23
 - [Verkäufer / Kassierer (m/w/d)](https://karriere.penny.de/jobs/penny/983769-de_DE/Verkaeufer-Kassierer-m-w-d-Heiningen.html?feedId=172701) · 73092 Heiningen BW DE · seit 2026-11-23
 - [Verkäufer / Kassierer (m/w/d)](https://karriere.penny.de/jobs/penny/983693-de_DE/Verkaeufer-Kassierer-m-w-d-Boeblingen.html?feedId=172701) · 71034 Böblingen BW DE · seit 2026-11-23
+- [Verkäufer / Kassierer (m/w/d)](https://karriere.penny.de/jobs/penny/989410-de_DE/Verkaeufer-Kassierer-m-w-d-Heilbronn.html?feedId=172701) · 74080 Heilbronn BW DE · seit 2026-12-09
 - [Verkäufer / Kassierer (m/w/d)](https://karriere.penny.de/jobs/penny/967273-de_DE/Verkaeufer-Kassierer-m-w-d-Stuttgart-Wangen.html?feedId=172701) · 70327 Stuttgart Wangen BW DE · seit 2026-11-23
 - [Verkäufer / Kassierer (m/w/d)](https://karriere.penny.de/jobs/penny/983448-de_DE/Verkaeufer-Kassierer-m-w-d-Stuttgart-Birkach.html?feedId=172701) · 70599 Stuttgart Birkach BW DE · seit 2026-11-23
 - [Verkäufer / Kassierer (m/w/d)](https://karriere.penny.de/jobs/penny/984790-de_DE/Verkaeufer-Kassierer-m-w-d-Stuttgart-Stuttgart-Ost.html?feedId=172701) · 70188 Stuttgart Stuttgart-Ost BW DE · seit 2026-11-23
@@ -4233,6 +4318,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Verkäufer / Kassierer mit Vertretungsfunktion (m/w/d)](https://karriere.penny.de/jobs/penny/985522-de_DE/Verkaeufer-Kassierer-mit-Vertretungsfunktion-m-w-d-Korntal-Muenchingen.html?feedId=172701) · 70825 Korntal-Münchingen BW DE · seit 2026-11-23
 - [Verkäufer / Kassierer mit Vertretungsfunktion (m/w/d)](https://karriere.penny.de/jobs/penny/986748-de_DE/Verkaeufer-Kassierer-mit-Vertretungsfunktion-m-w-d-Eislingen-Fils.html?feedId=172701) · 73054 Eislingen/Fils BW DE · seit 2026-11-23
 - [Verkäufer / Kassierer mit Vertretungsfunktion (m/w/d)](https://karriere.penny.de/jobs/penny/985518-de_DE/Verkaeufer-Kassierer-mit-Vertretungsfunktion-m-w-d-Kornwestheim.html?feedId=172701) · 70806 Kornwestheim BW DE · seit 2026-11-23
+- [Verkäufer / Kassierer mit Vertretungsfunktion (m/w/d)](https://karriere.penny.de/jobs/penny/989411-de_DE/Verkaeufer-Kassierer-mit-Vertretungsfunktion-m-w-d-Heilbronn.html?feedId=172701) · 74080 Heilbronn BW DE · seit 2026-12-09
 - [Verkäufer / Kassierer mit Vertretungsfunktion (m/w/d)](https://karriere.penny.de/jobs/penny/987212-de_DE/Verkaeufer-Kassierer-mit-Vertretungsfunktion-m-w-d-Deizisau.html?feedId=172701) · 73779 Deizisau BW DE · seit 2026-11-23
 - [Verkäufer / Kassierer mit Vertretungsfunktion (m/w/d)](https://karriere.penny.de/jobs/penny/979871-de_DE/Verkaeufer-Kassierer-mit-Vertretungsfunktion-m-w-d-Filderstadt.html?feedId=172701) · 70794 Filderstadt BW DE · seit 2026-11-23
 - [Verkäufer / Kassierer mit Vertretungsfunktion (m/w/d)](https://karriere.penny.de/jobs/penny/981551-de_DE/Verkaeufer-Kassierer-mit-Vertretungsfunktion-m-w-d-Leinfelden-Echterdingen.html?feedId=172701) · 70771 Leinfelden-Echterdingen BW DE · seit 2026-11-23
@@ -4322,6 +4408,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Koch DLR (m/w/d)](https://www.persona.de/jobs/koch-dlr-m-w-d-lampoldshausen/9cd3deaa-e60e-4d98-a639-d285f9d9a932) · 74239 Lampoldshausen BW DE · seit 2026-11-22
 - [Kommissionierer (m/w/d)](https://www.persona.de/jobs/kommissionierer-m-w-d-eschach/fa94a588-048c-482a-8922-8890eed348cc) · 73569 Eschach BW DE · seit 2026-11-25
 - [Konfigurationsmanager (m/w/d)](https://www.persona.de/jobs/konfigurationsmanager-m-w-d-backnang/5f59f08a-5daa-4232-bd5e-dcbc468c9abc) · 71522 Backnang BW DE · seit 2026-11-22
+- [Konstruktionsmechaniker (m/w/d)](https://www.persona.de/jobs/konstruktionsmechaniker-m-w-d-neuenstadt/0756eca4-e89f-4655-9eae-57e5ccb5bc3b) · 74196 Neuenstadt BW DE · seit 2026-12-09
 - [Konstruktionsmechaniker (m/w/d)](https://www.persona.de/jobs/konstruktionsmechaniker-m-w-d-goeppingen/51450e28-3e19-4481-8313-b2b74afab38d) · 73037 Göppingen BW DE · seit 2026-12-08
 - [Konventioneller Dreher (m/w/d)](https://www.persona.de/jobs/konventioneller-dreher-m-w-d-korb/4c22de71-f923-47fc-8fc8-6278b198f3a8) · 71404 Korb BW DE · seit 2026-11-30
 - [Kreditorenbuchhalter (m/w/d)](https://www.persona.de/jobs/kreditorenbuchhalter-m-w-d-allmersbach-im/65775aa0-c516-43bf-8a99-d136a1f03a8b) · 71573 Allmersbach im Tal BW DE · seit 2026-11-22
@@ -4339,6 +4426,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Lagermitarbeiter (m/w/d)](https://www.persona.de/jobs/lagermitarbeiter-m-w-d-neuenstadt/607e2112-de0f-4730-9112-750afa84836c) · 74196 Neuenstadt BW DE · seit 2026-11-30
 - [Lagermitarbeiter Stahlhandel (m/w/d)](https://www.persona.de/jobs/lagermitarbeiter-stahlhandel-m-w-d-fellbach/2e4b729b-8d8b-49b7-b6e1-6bec38cd2929) · 70736 Fellbach BW DE · seit 2026-11-26
 - [Lagermitarbeiter Warenversand (m/w/d)](https://www.persona.de/jobs/lagermitarbeiter-warenversand-m-w-d-tuebingen/d45d6d4d-1d6d-45a2-9b9b-532fe50e750f) · 72072 Tübingen BW DE · seit 2026-11-22
+- [Lkw Fahrer (m/w/d)](https://www.persona.de/jobs/lkw-fahrer-m-w-d-winterbach/6cc0d8b1-423a-4835-b49f-c69d186f074c) · 73650 Winterbach BW DE · seit 2026-12-09
 - [Logistikmitarbeiter (m/w/d)](https://www.persona.de/jobs/logistikmitarbeiter-m-w-d-standort/6213a0e2-4083-496b-9151-d55e184570c9) · 71106 Standort BW DE · seit 2026-11-22
 - [Lohn- und Gehaltsbuchhalter (m/w/d)](https://www.persona.de/jobs/lohn-und-gehaltsbuchhalter-m-w-d-schorndorf/f9309d78-de4f-4de4-8484-37f7a0c35329) · 73614 Schorndorf BW DE · seit 2026-11-22
 - [Lohn- und Gehaltsbuchhalter (m/w/d)](https://www.persona.de/jobs/lohn-und-gehaltsbuchhalter-m-w-d-stuttgart/034223a6-8c1b-4b6c-99cc-83721b163ee1) · 70173 Stuttgart BW DE · seit 2026-11-22
@@ -4399,6 +4487,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Produktionshelfer (m/w/d)](https://www.persona.de/jobs/produktionshelfer-m-w-d-kirchardt/d1add52a-d838-4975-9b1c-0af7d349e08e) · 74912 Kirchardt BW DE · seit 2026-11-22
 - [Produktionshelfer (m/w/d)](https://www.persona.de/jobs/produktionshelfer-m-w-d-turnstr-31/1bd92257-0266-4e63-b638-7d5ae0238ea9) · 75228 Turnstr. 31 BW DE · seit 2026-12-04
 - [Produktionshelfer Pharmaindustrie (m/w/d)](https://www.persona.de/jobs/produktionshelfer-pharmaindustrie-m-w-d-schorndorf/94a3ed9a-9adf-45bb-957c-827290fe39b5) · 73614 Schorndorf BW DE · seit 2026-11-25
+- [Produktionshelfer Pharmaindustrie (m/w/d)](https://www.persona.de/jobs/produktionshelfer-pharmaindustrie-m-w-d-schorndorf/5831e554-384e-4c87-93fc-93b8dd229234) · 73614 Schorndorf BW DE · seit 2026-12-09
 - [Produktionsmitarbeiter (m/w/d)](https://www.persona.de/jobs/produktionsmitarbeiter-m-w-d-ditzingen/b8c42c7c-e675-4686-b5bb-7f20a26f4186) · 71229 Ditzingen BW DE · seit 2026-11-22
 - [Produktionsmitarbeiter (m/w/d)](https://www.persona.de/jobs/produktionsmitarbeiter-m-w-d-grossdeinbach/6b8ee17a-522f-44ce-982e-18f7fd2656e2) · 73525 Großdeinbach BW DE · seit 2026-11-22
 - [Produktionsmitarbeiter (m/w/d)](https://www.persona.de/jobs/produktionsmitarbeiter-m-w-d-obersulm/bf09771d-a29e-45e0-b4e8-e5d734ada670) · 74182 Obersulm BW DE · seit 2026-12-01
@@ -4425,6 +4514,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Qualitätsprüfer Labor (m/w/d)](https://www.persona.de/jobs/qualitaetspruefer-labor-m-w-d-waiblingen/6b9d03dd-85f8-49c8-8fca-b2f8a46c08e9) · 71336 Waiblingen Neustadt BW DE · seit 2026-11-22
 - [S](https://www.persona.de/jobs/s-bartholomae/7edfe562-e230-463d-87a3-c6670eb7ce05) · 73566 Bartholomä BW DE · seit 2026-11-22
 - [Sachbearbeiter Auftragsbearbeitung (m/w/d)](https://www.persona.de/jobs/sachbearbeiter-auftragsbearbeitung-m-w-d-eppingen/595af31b-c1e1-48ac-bf5e-684dca474ef7) · 75031 Eppingen BW DE · seit 2026-11-22
+- [Sachbearbeiter Behältermanagement (m/w/d)](https://www.persona.de/jobs/sachbearbeiter-behaeltermanagement-m-w-d-schorndorf/2c124098-8041-4a2c-b88d-21b503a282b8) · 71332 Schorndorf BW DE · seit 2026-12-09
 - [Sachbearbeiter Einkauf (m/w/d)](https://www.persona.de/jobs/sachbearbeiter-einkauf-m-w-d-geislingen-an/2f66e6cf-29e2-47a2-a01e-5e2ce33d93f9) · 73312 Geislingen an der Steige BW DE · seit 2026-11-22
 - [Sachbearbeiter Finanzbuchhaltung (m/w/d)](https://www.persona.de/jobs/sachbearbeiter-finanzbuchhaltung-m-w-d-ostfildern/91c4e44c-0642-4f71-ba21-2c715466a71d) · 73760 Ostfildern BW DE · seit 2026-11-22
 - [Sachbearbeiter Lohn und Gehalt (m/w/d)](https://www.persona.de/jobs/sachbearbeiter-lohn-und-gehalt-m-w-d-stuttgart-halle/1abea72f-97f3-436e-9f99-2a61808c7a3e) · 70597 Stuttgart/Halle BW DE · seit 2026-11-22
@@ -4448,6 +4538,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Staplerfahrer (m/w/d)](https://www.persona.de/jobs/staplerfahrer-m-w-d-tuebingen/1e2762af-ed98-45a3-860b-75e735066fee) · 72072 Tübingen BW DE · seit 2026-11-22
 - [Staplerfahrer (m/w/d)](https://www.persona.de/jobs/staplerfahrer-m-w-d-leonberg/8783df7c-456c-4a85-88ab-7a99a71e486f) · 71229 Leonberg BW DE · seit 2026-11-22
 - [Staplerfahrer (m/w/d)](https://www.persona.de/jobs/staplerfahrer-m-w-d-renningen/97a07dec-ae59-4457-8360-52ab707afda3) · 71229 Renningen BW DE · seit 2026-11-22
+- [Staplerfahrer (m/w/d)](https://www.persona.de/jobs/staplerfahrer-m-w-d-leonberg/df237b84-a542-4ced-9806-74a5c1053bc3) · 71229 Leonberg BW DE · seit 2026-12-09
 - [Staplerfahrer (m/w/d)](https://www.persona.de/jobs/staplerfahrer-m-w-d-illingen/d44b8a3c-607f-4cd3-9c75-11ebbab3ba72) · 75428 Illingen BW DE · seit 2026-11-22
 - [Staplerfahrer (m/w/d)](https://www.persona.de/jobs/staplerfahrer-m-w-d-renningen/747e2cf6-2280-4f85-abe4-15cffa5806ac) · 71229 Renningen BW DE · seit 2026-11-22
 - [Staplerfahrer (m/w/d)](https://www.persona.de/jobs/staplerfahrer-m-w-d-friolzheim/740b4362-3067-4f34-8caf-503c501a7ef4) · 71292 Friolzheim BW DE · seit 2026-11-22
@@ -4745,13 +4836,17 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Mitarbeiter verzehrfertige Speisen / Convenience (m/w/d)](https://karriere.rewe.de/jobs/rewe/988239-de_DE/Mitarbeiter-verzehrfertige-Speisen-Convenience-m-w-d-Tuebingen.html?feedId=172701) · 72074 Tübingen BW DE · seit 2026-11-27
 - [Mitarbeiter Warenverräumung (m/w/d)](https://karriere.rewe.de/jobs/rewe/988232-de_DE/Mitarbeiter-Warenverraeumung-m-w-d-Tuebingen.html?feedId=172701) · 72074 Tübingen BW DE · seit 2026-11-27
 - [Mitarbeiter Warenverräumung (m/w/d)](https://karriere.rewe.de/jobs/rewe/987442-de_DE/Mitarbeiter-Warenverraeumung-m-w-d-Stuttgart.html?feedId=172701) · 70173 Stuttgart BW DE · seit 2026-11-23
+- [Mitarbeiter Warenverräumung (m/w/d)](https://karriere.rewe.de/jobs/rewe/989431-de_DE/Mitarbeiter-Warenverraeumung-m-w-d-Vaihingen-an-der-Enz.html?feedId=172701) · 71665 Vaihingen an der Enz BW DE · seit 2026-12-09
+- [Mitarbeiter Warenverräumung Getränke(m/w/d)](https://karriere.rewe.de/jobs/rewe/989370-de_DE/Mitarbeiter-Warenverraeumung-Getraenke-m-w-d-Kornwestheim.html?feedId=172701) · 70806 Kornwestheim BW DE · seit 2026-12-09
 - [Reinigungskraft (m/w/d)](https://karriere.rewe.de/jobs/rewe/987444-de_DE/Reinigungskraft-m-w-d-Stuttgart.html?feedId=172701) · 70173 Stuttgart BW DE · seit 2026-11-23
 - [Reinigungskraft (m/w/d)](https://karriere.rewe.de/jobs/rewe/984931-de_DE/Reinigungskraft-m-w-d-Kornwestheim.html?feedId=172701) · 70806 Kornwestheim BW DE · seit 2026-11-23
 - [Stellvertretender Filialleiter / Marktmanager Assistent (m/w/d)](https://karriere.rewe.de/jobs/rewe/989232-de_DE/Stellvertretender-Filialleiter-Marktmanager-Assistent-m-w-d-Weissach.html?feedId=172701) · 71287 Weissach BW DE · seit 2026-12-08
 - [Stellvertretender Filialleiter / Marktmanager Assistent (m/w/d)](https://karriere.rewe.de/jobs/rewe/985130-de_DE/Stellvertretender-Filialleiter-Marktmanager-Assistent-m-w-d-Weilheim-an-der-Teck.html?feedId=172701) · 73235 Weilheim an der Teck BW DE · seit 2026-11-23
 - [Verkäufer (m/w/d)](https://karriere.rewe.de/jobs/rewe/983352-de_DE/Verkaeufer-m-w-d-Boeblingen.html?feedId=172701) · 71034 Böblingen BW DE · seit 2026-11-23
 - [Verkäufer (m/w/d)](https://karriere.rewe.de/jobs/rewe/984165-de_DE/Verkaeufer-m-w-d-Esslingen-am-Neckar.html?feedId=172701) · 73734 Esslingen am Neckar BW DE · seit 2026-11-23
+- [Verkäufer (m/w/d)](https://karriere.rewe.de/jobs/rewe/989387-de_DE/Verkaeufer-m-w-d-Boeblingen.html?feedId=172701) · 71034 Böblingen BW DE · seit 2026-12-09
 - [Verkäufer (m/w/d)](https://karriere.rewe.de/jobs/rewe/988526-de_DE/Verkaeufer-m-w-d-Stuttgart-Weilimdorf.html?feedId=172701) · 70499 Stuttgart Weilimdorf BW DE · seit 2026-12-01
+- [Verkäufer (m/w/d)](https://karriere.rewe.de/jobs/rewe/989384-de_DE/Verkaeufer-m-w-d-Stuttgart.html?feedId=172701) · 70197 Stuttgart BW DE · seit 2026-12-09
 - [Verkäufer als Fachkraft / Quereinsteiger Frischetheke (m/w/d)](https://karriere.rewe.de/jobs/rewe/981120-de_DE/Verkaeufer-als-Fachkraft-Quereinsteiger-Frischetheke-m-w-d-Vaihingen-an-der-Enz.html?feedId=172701) · 71665 Vaihingen an der Enz BW DE · seit 2026-11-23
 - [Verkäufer als Fachkraft / Quereinsteiger Frischetheke (m/w/d)](https://karriere.rewe.de/jobs/rewe/986017-de_DE/Verkaeufer-als-Fachkraft-Quereinsteiger-Frischetheke-m-w-d-Murrhardt.html?feedId=172701) · 71540 Murrhardt BW DE · seit 2026-11-23
 - [Verkäufer als Fachkraft / Quereinsteiger Frischetheke (m/w/d)](https://karriere.rewe.de/jobs/rewe/983782-de_DE/Verkaeufer-als-Fachkraft-Quereinsteiger-Frischetheke-m-w-d-Waiblingen.html?feedId=172701) · 71334 Waiblingen BW DE · seit 2026-11-23
@@ -4774,6 +4869,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Verkäufer Frischetheke (m/w/d)](https://karriere.rewe.de/jobs/rewe/981017-de_DE/Verkaeufer-Frischetheke-m-w-d-Deizisau.html?feedId=172701) · 73779 Deizisau BW DE · seit 2026-11-23
 - [Verkäufer Getränke (m/w/d)](https://karriere.rewe.de/jobs/rewe/988637-de_DE/Verkaeufer-Getraenke-m-w-d-Neckarsulm.html?feedId=172701) · 74172 Neckarsulm BW DE · seit 2026-12-02
 - [Verkäufer Getränke (m/w/d)](https://karriere.rewe.de/jobs/rewe/982711-de_DE/Verkaeufer-Getraenke-m-w-d-Metzingen.html?feedId=172701) · 72555 Metzingen BW DE · seit 2026-11-23
+- [Verkäufer Getränke (m/w/d)](https://karriere.rewe.de/jobs/rewe/989385-de_DE/Verkaeufer-Getraenke-m-w-d-Boeblingen.html?feedId=172701) · 71034 Böblingen BW DE · seit 2026-12-09
 - [Verkäufer Getränke (m/w/d)](https://karriere.rewe.de/jobs/rewe/988516-de_DE/Verkaeufer-Getraenke-m-w-d-Kirchheim-unter-Teck.html?feedId=172701) · 73230 Kirchheim unter Teck BW DE · seit 2026-12-01
 - [Verkäufer mit Kassiertätigkeit (m/w/d)](https://karriere.rewe.de/jobs/rewe/983775-de_DE/Verkaeufer-mit-Kassiertaetigkeit-m-w-d-Fellbach.html?feedId=172701) · 70736 Fellbach BW DE · seit 2026-11-23
 - [Verkäufer mit Kassiertätigkeit (m/w/d)](https://karriere.rewe.de/jobs/rewe/989108-de_DE/Verkaeufer-mit-Kassiertaetigkeit-m-w-d-Metzingen.html?feedId=172701) · 72555 Metzingen BW DE · seit 2026-12-07
@@ -4788,6 +4884,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Verkäufer mit Kassiertätigkeit (m/w/d)](https://karriere.rewe.de/jobs/rewe/987702-de_DE/Verkaeufer-mit-Kassiertaetigkeit-m-w-d-Wuestenrot.html?feedId=172701) · 71543 Wüstenrot BW DE · seit 2026-11-23
 - [Verkäufer mit Kassiertätigkeit (m/w/d)](https://karriere.rewe.de/jobs/rewe/983952-de_DE/Verkaeufer-mit-Kassiertaetigkeit-m-w-d-Burgstetten.html?feedId=172701) · 71576 Burgstetten BW DE · seit 2026-11-23
 - [Verkäufer Molkereiprodukte (m/w/d)](https://karriere.rewe.de/jobs/rewe/981568-de_DE/Verkaeufer-Molkereiprodukte-m-w-d-Weilheim-an-der-Teck.html?feedId=172701) · 73235 Weilheim an der Teck BW DE · seit 2026-11-23
+- [Verkäufer Molkereiprodukte (m/w/d)](https://karriere.rewe.de/jobs/rewe/989428-de_DE/Verkaeufer-Molkereiprodukte-m-w-d-Vaihingen-an-der-Enz.html?feedId=172701) · 71665 Vaihingen an der Enz BW DE · seit 2026-12-09
 - [Verkäufer Molkereiprodukte (m/w/d)](https://karriere.rewe.de/jobs/rewe/988768-de_DE/Verkaeufer-Molkereiprodukte-m-w-d-Boeblingen.html?feedId=172701) · 71034 Böblingen BW DE · seit 2026-12-03
 - [Verkäufer Molkereiprodukte (m/w/d)](https://karriere.rewe.de/jobs/rewe/980788-de_DE/Verkaeufer-Molkereiprodukte-m-w-d-Filderstadt.html?feedId=172701) · 70794 Filderstadt BW DE · seit 2026-11-23
 - [Verkäufer Obst & Gemüse (m/w/d)](https://karriere.rewe.de/jobs/rewe/989283-de_DE/Verkaeufer-Obst-Gemuese-m-w-d-Boeblingen.html?feedId=172701) · 71032 Böblingen BW DE · seit 2026-12-08
@@ -5018,7 +5115,6 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 ### Stadt Nürtingen
 
 - [Assistenz (m/w/d) des ersten Bürgermeisters](https://neckarfilsjobs.de/job/assistenz-mwd-des-ersten-buergermeisters-1810586) · 72 Nürtingen Baden-Württemberg DE · seit 2026-12-04
-- [FLEXIBLE SPRINGKRAFT (m/w/d) für die Schulkindbetreuung](https://neckarfilsjobs.de/job/flexible-springkraft-mwd-fuer-die-schulkindbetreuung-1811558) · 72 Nürtingen Baden-Württemberg DE · seit 2026-12-04
 - [GÄRTNER / FORSTWIRT / LANDWIRT (m/w/d)](https://neckarfilsjobs.de/job/gaertner-forstwirt-landwirt-mwd-1811810) · 72 Nürtingen Baden-Württemberg DE · seit 2026-12-04
 - [REINIGUNGSKRÄFTE  FÜR SCHULEN, KINDERTAGESSTÄTTEN UND VERWALTUNGSGEBÄUDE](https://neckarfilsjobs.de/job/reinigungskraefte-fuer-schulen-kindertagesstaetten-und-verwaltungsgebaeude-1811811) · 72 Nürtingen Baden-Württemberg DE · seit 2026-12-04
 - [Sozialpädagoge im Sozialen Dienst (m/w/d)](https://neckarfilsjobs.de/job/sozialpaedagoge-im-sozialen-dienst-mwd-1810259) · 72 Nürtingen Baden-Württemberg DE · seit 2026-12-04
@@ -5075,6 +5171,7 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Eine Leitung (m/w/d) für das Kinderhaus Körnle](https://rems-murr-jobs.de/job/eine-leitung-mwd-fuer-das-kinderhaus-koernle-1812059) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-04
 - [Eine Leitung (m/w/d) für den Waldkindergarten](https://rems-murr-jobs.de/job/eine-leitung-mwd-fuer-den-waldkindergarten-1812062) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-04
 - [Eine/n Mitarbeiter/in (m/w/d) als Fachkraft für Abwassertechnik oder Elektro- und Metallgewerbe](https://rems-murr-jobs.de/job/einen-mitarbeiterin-mwd-als-fachkraft-fuer-abwassertechnik-oder-elektro-und-metallgewerbe-1811916) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-30
+- [Eine/n Mitarbeiter/in für den Bauhof (m/w/d)](https://rems-murr-jobs.de/job/einen-mitarbeiterin-fuer-den-bauhof-mwd-1812285) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-09
 - [Eine/n Sachbearbeiter/in (m/w/d) für das kaufmännische Gebäudemanagement](https://rems-murr-jobs.de/job/einen-sachbearbeiterin-mwd-fuer-das-kaufmaennische-gebaeudemanagement-1811912) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-30
 - [Eine/n Sozialarbeiter/Sozialarbeiterin oder Sozialpädagogen/Sozialpädagogin (m/w/d)](https://rems-murr-jobs.de/job/einen-sozialarbeitersozialarbeiterin-oder-sozialpaedagogensozialpaedagogin-mwd-1812117) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-04
 - [Eine/n Stadtreiniger/in (m/w/d)](https://rems-murr-jobs.de/job/einen-stadtreinigerin-mwd-1809533) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-04
@@ -5100,11 +5197,9 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Portfoliomanager Energie (m/w/d)](https://myjobboard.de/stadtwerke-waiblingen/Stellenangebote/692ef722e55e439714bfe4df) · seit 2026-11-08
 - [Schülerpraktika](https://myjobboard.de/stadtwerke-waiblingen/Stellenangebote/62c2b8b3b14b2bf3d25c050d) · 71332 Waiblingen, Germany DE · seit 2026-11-08
 
-### Stellenanzeige aus einem Partnerportal
+### Stiftung Bibel Liga
 
-- [Expert:in Learning & Development (m/w/d)](https://rems-murr-jobs.de/job/expertin-learning-development-mwd-1811885) · 70372 Stuttgart Baden-Württemberg DE / 50679 Köln Nordrhein-Westfalen DE · seit 2026-12-05
-- [Logistics Coordinator (f/m/d) EMEA Milwaukee](https://rems-murr-jobs.de/job/logistics-coordinator-fmd-emea-milwaukee-1812145) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-05
-- [Packaging Engineer (f/m/d) Milwaukee](https://rems-murr-jobs.de/job/packaging-engineer-fmd-milwaukee-1812144) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-05
+- [Mitarbeiter/in für Fundraising-Services und Auftragsmanagement (100%)](https://rems-murr-jobs.de/job/mitarbeiterin-fuer-fundraising-services-und-auftragsmanagement-100-1812295) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-12-09
 
 ### Stiftung Großheppacher Schwesternschaft
 
@@ -5250,6 +5345,18 @@ Stand: 2026-12-08T20:16:07+00:00 · 4592 Stellen aus 63 von 73 Quellen
 - [Baggerfahrer/Baugeräteführer](https://rems-murr-jobs.de/job/baggerfahrerbaugeraetefuehrer-1795640) · 71560 Sulzbach an der Murr Baden-Württemberg DE · seit 2026-12-04
 - [Maurer](https://rems-murr-jobs.de/job/maurer-1795641) · 71560 Sulzbach an der Murr Baden-Württemberg DE · seit 2026-12-04
 - [Zimmerer](https://rems-murr-jobs.de/job/zimmerer-1795644) · 71560 Sulzbach an der Murr Baden-Württemberg DE · seit 2026-12-04
+
+### Wilhelm Bahmüller Maschinenbau Präzisionswerkzeuge GmbH
+
+- [AREA SALES MANAGER M/W/D](https://rems-murr-jobs.de/job/area-sales-manager-mwd-1812270) · 73 Plüderhausen Baden-Württemberg DE · seit 2026-12-09
+- [AUSBILDUNG ZUM ELEKTRONIKER (M/W/D)](https://rems-murr-jobs.de/job/ausbildung-zum-elektroniker-mwd-1812277) · 73 Plüderhausen Baden-Württemberg DE · seit 2026-12-09
+- [BACHELOR THESIS - KI in der Technischen Dokumentation](https://rems-murr-jobs.de/job/bachelor-thesis-ki-der-technischen-dokumentation-1812278) · 73 Plüderhausen Baden-Württemberg DE · seit 2026-12-09
+- [CNC-DREHER M/W/D](https://rems-murr-jobs.de/job/cnc-dreher-mwd-1812273) · 73 Plüderhausen Baden-Württemberg DE · seit 2026-12-09
+- [FACHKRAFT FÜR LAGERLOGISTIK M/W/D](https://rems-murr-jobs.de/job/fachkraft-fuer-lagerlogistik-mwd-1812275) · 73 Plüderhausen Baden-Württemberg DE · seit 2026-12-09
+- [IT-ANWENDUNGSBETREUER M/W/D (BA264701)](https://rems-murr-jobs.de/job/it-anwendungsbetreuer-mwd-ba264701-1812274) · 73 Plüderhausen Baden-Württemberg DE · seit 2026-12-09
+- [MITARBEITER CONTROLLING M/W/D](https://rems-murr-jobs.de/job/mitarbeiter-controlling-mwd-1812276) · 73 Plüderhausen Baden-Württemberg DE · seit 2026-12-09
+- [SACHBEARBEITER (M/W/D) VERTRIEB / EXPORT](https://rems-murr-jobs.de/job/sachbearbeiter-mwd-vertrieb-export-1812271) · 73 Plüderhausen Baden-Württemberg DE · seit 2026-12-09
+- [VERFAHRENSTECHNIKER FALTSCHACHTEL-KLEBEMASCHINEN M/W/D](https://rems-murr-jobs.de/job/verfahrenstechniker-faltschachtel-klebemaschinen-mwd-1812272) · 73 Plüderhausen Baden-Württemberg DE · seit 2026-12-09
 
 ### Wilhelm Schetter GmbH Haustechnik
 
