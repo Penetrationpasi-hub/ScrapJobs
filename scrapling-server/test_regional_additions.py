@@ -1,3 +1,4 @@
+import dataclasses
 import json
 import os
 import unittest
@@ -7,6 +8,13 @@ from unittest.mock import patch
 from regional_additions import harro, harro_records, judo
 from safe_http import FetchError
 from sources import registry
+
+
+def legacy_judo():
+    """Stand bis 07.12.2026 (WordPress-Stellenportal); der Leser judo_filter bleibt für die Live-Suche erhalten."""
+    return dataclasses.replace(registry()["judo"], search="https://judo.eu/stellenportal/", hosts=("judo.eu",),
+                               detail=r"^/Stellenanzeige/[^/?#]+/?$", adapter="judo_filter",
+                               api="https://judo.eu/wp/wp-admin/admin-ajax.php")
 
 
 def flight(rows):
@@ -24,7 +32,7 @@ class RegionalAdditionsTest(unittest.TestCase):
         self.report = {"filtered": 0, "status": "done"}
 
     def test_judo_actual_filter_get_and_job_location_not_postal_contact(self):
-        source = self.sources["judo"]
+        source = legacy_judo()
         calls = []
         url = "https://judo.eu/Stellenanzeige/logistikmeister-m-w-d/"
 
@@ -55,7 +63,7 @@ class RegionalAdditionsTest(unittest.TestCase):
         self.assertEqual(jobs[0]["url"], url.rstrip("/"))
 
     def test_judo_rejects_foreign_action_or_missing_nonce_without_api_request(self):
-        source = self.sources["judo"]
+        source = legacy_judo()
         for html in ['<form id="filter-all" action="https://evil.test/"></form>',
                      '<form id="filter-all" action="' + source.api + '"></form>']:
             calls = []

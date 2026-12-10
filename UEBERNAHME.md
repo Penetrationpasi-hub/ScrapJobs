@@ -78,3 +78,10 @@ PLZ→Ort (`geo.py`), `murr_adapter.py`, `personio_adapter.py` (Quellenname als 
 `employers.json`: persona, gpm, liebert, iits neu; stadt_waiblingen, catalent, deutsche_post, rems_murr_jobs, jobsuche_bw aktualisiert.
 Bewusst NICHT übernommen: Schritt2-Stand von `zvw` und `db_audiotechnik` (Sammler liest ZVW über rems-murr-jobs.de, d&b über Workday).
 Tests: 328 grün.
+
+## Nachtrag 09.12.2026 (auch in die Live-Suche übernehmen)
+- `extraction.py`: `hiringOrganization` als reiner `@id`-Verweis wird über den Organization-Knoten derselben Seite
+  aufgelöst (`nodes_by_id`). Nötig für die neue JUDO-Seite (TYPO3).
+- `employers.json`: `syntegon.detail` akzeptiert `/jobs/…` (seit 07.12.2026) und weiter `/offer/…`;
+  `judo` liest jetzt die Sitemap von `www.judo.eu` (Adapter `sitemap`, Muster `^/jobs-list/detail/…`). Der alte Leser
+  `judo_filter` bleibt im Code, ist aber an keine Quelle mehr gebunden.

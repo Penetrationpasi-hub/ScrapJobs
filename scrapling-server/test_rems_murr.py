@@ -143,3 +143,73 @@ class ForeignRedirectTest(unittest.TestCase):
         ads, result = self.run_crawl(target)
         self.assertEqual(result["sources"][0]["status"], "done")
         self.assertEqual(sorted(job["url"] for job in result["jobs"]), sorted([ads[0], target, ads[2]]))
+
+
+class CatalogReuseTest(unittest.TestCase):
+    """Katalog: bekannte, weiter gelistete Anzeigen werden aus dem Vorlauf übernommen, nur neue abgerufen."""
+    ADS = [f"https://rems-murr-jobs.de/job/elektriker-mwd-{n}" for n in (1, 2, 3)]
+
+    def run_crawl(self, known, pages=None, listing_pages=1):
+        fetched = []
+
+        def posting():
+            return '<script type="application/ld+json">' + json.dumps({
+                "@type": "JobPosting", "title": "Elektriker (m/w/d)", "hiringOrganization": {"name": "Testarbeitgeber GmbH"},
+                "jobLocation": {"address": {"addressLocality": "Backnang", "postalCode": "71522", "addressCountry": "DE"}}}) + "</script>"
+
+        def factory(budget):
+            class Fixture:
+                last = {}
+
+                def get(self, raw, hosts, authorize=None, **options):
+                    if authorize:
+                        authorize(raw)
+                    if raw.endswith("/robots.txt"):
+                        return raw, "User-agent: *\nAllow: /"
+                    fetched.append(raw)
+                    if "/jobs" in urlsplit(raw).path:
+                        page = int(raw.rsplit("page=", 1)[1]) if "page=" in raw else 1
+                        nxt = (f'<a data-testid="pager_next" href="https://rems-murr-jobs.de/jobs?page={page + 1}">Weiter</a>'
+                               if page < listing_pages else "")
+                        return raw, "".join(f'<a href="{ad}">Elektriker</a>' for ad in self_ads) + nxt
+                    return raw, posting()
+            return Fixture()
+
+        self_ads = self.ADS
+        req = SimpleNamespace(q="", location="", sources=["rems_murr_jobs"], known=known)
+        if pages:
+            req.max_pages = pages
+        with patch.dict(os.environ, {"SCRAPLING_APPROVED_SOURCES": "rems_murr_jobs"}):
+            result = crawl(req, factory)
+        return result, [u for u in fetched if "/job/" in u]
+
+    def test_known_ads_are_not_fetched_again(self):
+        from crawler import known_key
+        old = {"id": "scrapling-alt", "title": "Elektriker alt", "company": "Testarbeitgeber GmbH",
+               "location": "71522 Backnang", "url": "https://neckarfilsjobs.de/job/elektriker-mwd-2", "posted": "2026-12-01"}
+        # Schlüssel ohne Host: die Anzeige war im Vorlauf auf die Schwesterbörse umgeleitet.
+        result, details = self.run_crawl({known_key(old["url"]): old})
+        self.assertEqual(details, [self.ADS[0], self.ADS[2]])
+        self.assertEqual(len(result["jobs"]), 3)
+        self.assertIn(old, [{k: job.get(k) for k in old} for job in result["jobs"]])
+        self.assertEqual(result["sources"][0]["reused"], 1)
+
+    def test_page_limit_is_reported(self):
+        result, _ = self.run_crawl({}, pages=2, listing_pages=5)
+        self.assertEqual(result["sources"][0]["page_limit"], 2)
+        result, _ = self.run_crawl({}, pages=5, listing_pages=5)
+        self.assertNotIn("page_limit", result["sources"][0])
+
+
+class KnownJobsTest(unittest.TestCase):
+    def test_only_reuse_sources_and_recently_seen(self):
+        from batch import known_jobs
+        rows = [{"id": "a", "url": "https://rems-murr-jobs.de/job/x-1", "source": "rems_murr_jobs", "title": "X",
+                 "zuletztGesehen": "2026-12-08"},
+                {"id": "b", "url": "https://rems-murr-jobs.de/job/y-2", "source": "rems_murr_jobs", "title": "Y",
+                 "zuletztGesehen": "2026-12-01"},
+                {"id": "c", "url": "https://www.stihl.de/job/z-3", "source": "stihl", "zuletztGesehen": "2026-12-09"}]
+        found = known_jobs({"stellen": rows}, "2026-12-10")
+        self.assertEqual(list(found), ["rems_murr_jobs"])
+        self.assertEqual(list(found["rems_murr_jobs"]), ["/job/x-1"])
+        self.assertNotIn("zuletztGesehen", found["rems_murr_jobs"]["/job/x-1"])
