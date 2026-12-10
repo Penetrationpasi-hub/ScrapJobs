@@ -92,6 +92,16 @@ Lokal: `python scrapling-server/batch.py --sources aldi_sued,dm,toom --out stell
 Für alle drei Quellen gilt: Nur Anzeigen mit bestätigtem Ort innerhalb des Umkreises werden übernommen;
 erreichte Seiten-/Detailgrenzen werden als unvollständiger Lauf gemeldet.
 
+**Stadt Backnang** (`stadt_backnang`) schreibt ihre Stellen nur über **INTERAMT** (interamt.de) aus;
+backnang.de/karriere und backnang-karriere.de verlinken dorthin. Der Adapter `interamt_adapter.py` liest die
+öffentliche Trefferliste `trefferliste?behoerdenname=Backnang` (Apache Wicket, serverseitig gerendert) samt
+„mehr laden“ mit dem Sitzungs-Cookie der Abrufkette, dann jede Einzelanzeige `stelle?id=<ID>`. Übernommen werden
+nur Zeilen der Behörde „Stadt Backnang“ (`company_pattern`), der Suchfilter trifft auch andere Behörden mit
+„Backnang“ im Namen. Beendete Ausschreibungen („nicht (mehr) ausgeschrieben“) und abgelaufene Fristen werden
+verworfen. Die Adresse in `employers.json` ist an genau eine Behördensuche auf interamt.de gebunden; weitere
+Kommunen mit INTERAMT lassen sich als eigene Zeile mit eigenem `behoerdenname` und `company_pattern` ergänzen.
+Lokal: `python scrapling-server/batch.py --sources stadt_backnang --out stellen.json`.
+
 **Globale Konzernportale** (Festo, MAHLE, Kärcher) listen ohne Suchbegriff weltweit. Für sie gibt es `catalog_locations`
 (in `employers.json`, bei Festo in `sources.py`): Der Katalog fragt die Suche je Ort einmal mit `locationsearch=<Ort>` ab
 und führt die Treffer zusammen. Je Ort wird vollständig gelesen (alle Ergebnisseiten). Aktuell Festo: Esslingen, Ostfildern · Kärcher: Winnenden, Schwaikheim ·
