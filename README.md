@@ -72,6 +72,14 @@ Die Live-Suche behält ihre Grenzen von drei Seiten und zehn Einzelanzeigen.
 
 Rems-Murr-JOBS und ZVW haben 10 s Crawl-Delay und laufen zuletzt.
 
+**Rems-Murr-JOBS vollständig:** Die Börse hat rund 950 Anzeigen auf ~96 Listenseiten. Bei 10 s Abstand dauert ein
+Vollabruf (Listen + jede Einzelanzeige) knapp 3 h, mehr als das Budget von 2,5 h; bis 09.12.2026 brach jeder Lauf nach
+~550 Stellen ab. Deshalb ruft der Katalog die Listenseiten täglich vollständig ab (`SOURCE_PAGES`: bis 300 Seiten),
+aber nur die **neuen** Einzelanzeigen: eine Anzeige, die weiter in der Liste steht und in den letzten 3 Tagen auf ihrer
+Einzelseite geprüft wurde, wird aus dem Vorlauf übernommen (`REUSE_SOURCES`, `known_jobs` in `batch.py`; Abgleich über
+den Pfad, weil einzelne Anzeigen mit gleichem Pfad auf neckarfilsjobs.de umleiten). Fällt eine Anzeige aus der Liste,
+läuft sie wie überall nach 3 Tagen aus. Wird die Seitengrenze erreicht, meldet „Quellen prüfen“ das gelb.
+
 **PENNY** (`penny`) und **REWE** (`rewe`): öffentliche HTML-Suche mit festem Umkreis **50 km um Waiblingen**.
 Der Adapter übergibt die Ortskoordinaten, liest im Katalog alle Ergebnisseiten und prüft
 den Ort jeder JobPosting-Einzelanzeige erneut anhand der lokalen PLZ-/Ortsdaten.

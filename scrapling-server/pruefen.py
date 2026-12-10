@@ -55,7 +55,8 @@ def abgeschnitten(rows):
     if not rows:
         return []
     lauf = max(r["lauf"] for r in rows)
-    return [r for r in rows if r["lauf"] == lauf and "timeout nach" in (r["detail"] or "")]
+    return [r for r in rows if r["lauf"] == lauf
+            and ("timeout nach" in (r["detail"] or "") or "Seitengrenze" in (r["detail"] or ""))]
 
 
 def eingebrochen(rows, anteil=0.5, mindestens=10, vergleich=5):
@@ -114,7 +115,7 @@ def main(argv=None):
     teilweise = abgeschnitten(rows)
     for r in teilweise:
         print(f"::warning::{r['label']} ({r['quelle']}) nicht vollständig gelesen: {r['detail']} - "
-              f"Zeitbudget in batch.py (SLOW_SOURCES) erhöhen.")
+              f"Zeitbudget (SLOW_SOURCES) bzw. Seitengrenze (SOURCE_PAGES) in batch.py prüfen.")
     einbruch = eingebrochen(rows)
     for r, median in einbruch:
         print(f"::warning::{r['label']} ({r['quelle']}): nur {r['stellen_lauf']} Stellen, zuletzt meist {median} - "

@@ -8,7 +8,7 @@ from urllib.robotparser import RobotFileParser
 import geo
 import jobsuche_bw
 from scrapling import Selector
-from extraction import discovery, entries, extract, is_detail, plain
+from extraction import canonical, discovery, entries, extract, is_detail, plain
 from safe_http import Budget, FetchError, Transport, USER_AGENT, RUN_SECONDS
 from sources import registry, approved_sources
 from employer_adapters import adapter_jobs
@@ -31,6 +31,13 @@ def probe(html):
     except Exception:
         return "(Seite nicht lesbar)"
     return f"(ld+json {len(scripts)}, JobPosting {postings}, {len(html)} Zeichen, Titel «{title}»)"
+
+
+def known_key(raw):
+    """Schlüssel für bekannte Anzeigen einer Quelle: Pfad ohne Host (Rems-Murr-JOBS leitet einzelne Anzeigen mit
+    gleichem Pfad auf die Schwesterbörse neckarfilsjobs.de um)."""
+    u = urlsplit(canonical(raw))
+    return u.path + ("?" + u.query if u.query else "")
 
 
 def crawl(req, transport_factory=Transport):
@@ -130,6 +137,7 @@ def crawl(req, transport_factory=Transport):
                 if report["filtered"] and not report["kept"]:
                     report["status"] = "no_verified_jobs"
                 continue
+            known = (getattr(req, "known", None) or {}) if not req.q else {}
             start = source.start(req.q, req.location)
             if key == "stepstone" and not req.location:
                 start = start.replace("/in-", "")
@@ -143,7 +151,8 @@ def crawl(req, transport_factory=Transport):
             if key == "jobsuche_bw":
                 start, listing_origin = jobsuche_bw.plan(req, source, allowed_get, report)
                 next_url = start
-            for _ in range(getattr(req, "max_pages", source.max_pages)):
+            page_limit = getattr(req, "max_pages", source.max_pages)
+            for _ in range(page_limit):
                 if not next_url or next_url in visited:
                     break
                 visited.add(next_url)
@@ -166,6 +175,9 @@ def crawl(req, transport_factory=Transport):
                 # With a place filter further list pages are only worth their crawl delay while detail slots are free.
                 if near and len(details) >= getattr(req, "max_details", source.max_details):
                     break
+            if next_url and next_url not in visited and not near and len(visited) >= page_limit:
+                # Weitere Ergebnisseiten vorhanden, aber die Seitengrenze ist erreicht: nicht vollständig gelesen.
+                report["page_limit"] = page_limit
             # Rank across both discovered pages, not only within each page.
             terms = req.q.casefold().split()
             details.sort(key=lambda link: -sum(term in link.casefold() for term in terms))
@@ -181,6 +193,15 @@ def crawl(req, transport_factory=Transport):
                 if url in seen:
                     continue
                 seen.add(url)
+                # Nur Katalog: Anzeige steht weiter in der Liste und wurde in einem der letzten Läufe auf ihrer
+                # Einzelseite geprüft -> Datensatz aus dem Vorlauf übernehmen, statt sie erneut abzurufen
+                # (Rems-Murr-JOBS: ~950 Anzeigen bei 10 s Crawl-Delay passen sonst nicht in den Lauf).
+                reuse = known.get(known_key(url)) if known else None
+                if reuse:
+                    jobs.append(dict(reuse))
+                    report["kept"] += 1
+                    report["reused"] = report.get("reused", 0) + 1
+                    continue
                 try:
                     final, html = allowed_get(url, source)
                 except FetchError as error:
