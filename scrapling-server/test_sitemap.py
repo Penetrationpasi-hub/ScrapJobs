@@ -62,12 +62,61 @@ class SitemapSourcesTest(unittest.TestCase):
             "diakonie_stetten": ("https://deinjob.diakonie-stetten.de/jobs/23893460/Mitarbeiter-m-w-d-in-der-Reinigung/", "https://deinjob.diakonie-stetten.de/"),
             "syntegon": ("https://jobs.syntegon.com/offer/hse-manager-m-w-d/1c3136a0-a713-41b7-9e23-b5789225c66e", "https://jobs.syntegon.com/search"),
         }
+        # Seit 07.12.2026 liegen die Syntegon-Anzeigen unter /jobs/ statt /offer/.
+        cases["syntegon_neu"] = ("https://jobs.syntegon.com/jobs/monteur-maschinenbau-m-w-d/de91f899-14e8-41f4-b3e0-cae0a7249171", "https://jobs.syntegon.com/jobs")
         cases["stihl"] = ("https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-produktfunktionen-in-der-vorentwicklung-sf38922", "https://corporate.stihl.de/de/karriere/stellenangebote")
         # d&b audiotechnik ist bewusst nicht eingetragen (www.dbaudio.com antwortet von GitHub aus nicht).
         cases["klinikum_stuttgart"] = ("https://www.klinikum-stuttgart.de/karriere/job/pflegefachkraft-m-w-d-3502", "https://www.klinikum-stuttgart.de/karriere/jobs")
         for key, (ad, listing) in cases.items():
             with self.subTest(key=key):
-                source = registry()[key]
+                source = registry()[key.removesuffix("_neu")]
                 self.assertEqual(source.adapter, "sitemap")
                 self.assertTrue(is_detail(ad, source))
                 self.assertFalse(is_detail(listing, source))
+
+
+class JudoRelaunchTest(unittest.TestCase):
+    """JUDO seit 08.12.2026: TYPO3-Sitemap-Index, Arbeitgeber nur als @id-Verweis im @graph."""
+    INDEX = ('<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+             '<sitemap><loc>https://www.judo.eu/sitemap.xml?tx_seo%5Bsitemap%5D=jobs&amp;cHash=abc</loc></sitemap>'
+             '<sitemap><loc>https://www.judo.eu/sitemap.xml?tx_seo%5Bsitemap%5D=pages&amp;cHash=def</loc></sitemap>'
+             '</sitemapindex>')
+    AD = "https://www.judo.eu/jobs-list/detail/versandmitarbeiter-m-w-d"
+    JOBS = ('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+            f'<url><loc>{AD}</loc></url></urlset>')
+    PAGES = ('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+             '<url><loc>https://www.judo.eu/karriere</loc></url></urlset>')
+    HTML = ('<script type="application/ld+json">{"@context":"https://schema.org","@graph":['
+            '{"@type":"JobPosting","@id":"' + AD + '#jobPosting","url":"' + AD + '","title":"Versandmitarbeiter (m/w/d)",'
+            '"jobLocation":{"@type":"Place","address":{"@type":"PostalAddress","postalCode":"71522",'
+            '"addressLocality":"Backnang-Waldrems","addressCountry":"DE"}},"datePosted":"2026-12-08T08:12:04+01:00",'
+            '"hiringOrganization":{"@id":"https://www.judo.eu/#organization"}},'
+            '{"@type":"Organization","@id":"https://www.judo.eu/#organization","name":"JUDO Wasseraufbereitung GmbH"}'
+            ']}</script>')
+
+    def test_jobs_part_of_the_index_and_organization_reference(self):
+        source = registry()["judo"]
+        self.assertEqual(source.adapter, "sitemap")
+
+        def get(raw, src, **options):
+            if raw == source.api:
+                return raw, self.INDEX
+            if "sitemap%5D=jobs" in raw:
+                return raw, self.JOBS
+            if "sitemap%5D=pages" in raw:
+                return raw, self.PAGES
+            return raw, self.HTML
+
+        report = {"filtered": 0, "kept": 0}
+        jobs = list(adapter_jobs(source, SimpleNamespace(q="", location="", max_details=10), get, report))
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0]["company"], "JUDO Wasseraufbereitung GmbH")
+        self.assertEqual(jobs[0]["location"], "71522 Backnang-Waldrems DE")
+        self.assertEqual(report["matched"], 1)
+
+    def test_a_reference_to_a_missing_or_foreign_node_gives_no_employer(self):
+        from extraction import extract
+        source = registry()["judo"]
+        for html in [self.HTML.replace('"name":"JUDO Wasseraufbereitung GmbH"', '"name":"Andere GmbH"'),
+                     self.HTML.replace('"@id":"https://www.judo.eu/#organization","name"', '"@id":"x","name"')]:
+            self.assertIsNone(extract(html, self.AD, source))

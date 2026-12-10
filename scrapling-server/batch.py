@@ -64,8 +64,6 @@ RUN_SECONDS = 5 * 3600
 # Faktor 3 (1,5 h); die Partnerbörsen rufen nur noch neue Nummern ab, Faktor 2 (1 h) je Börse. Die übrigen Quellen
 # brauchen rund 2 h 15 min, die Gesamtzeit RUN_SECONDS (5 h) begrenzt den Lauf weiterhin.
 SLOW_SOURCES = {"pfisterer": 4, "dm": 3, "rems_murr_jobs": 3, "neckarfils_jobs": 2, "jobs_ludwigsburg": 2, "jobs_bb": 2}
-# Ergebnisseiten je Quelle, wo CATALOG_PAGES nicht reicht (NeckarFilsJOBS: rund 1450 Anzeigen, 10 je Seite).
-PAGE_LIMITS = {key: 200 for key in JOBIQO_NETWORK}
 # Zeitlimit (s) je einzelnem Abruf, wo 8 s zu knapp sind (langsame Portale, grosse Sitemaps).
 # dm: Jobs-Sitemap rund 1 MB; mit 8 s lief sie am 23./24.11.2026 auf dem Runner in den Timeout.
 SLOW_REQUESTS = {"db_audiotechnik": 20, "dm": 30, "ksk_waiblingen": 15, "volksbank_stuttgart": 15, "landratsamt_rmk": 15}
@@ -78,6 +76,14 @@ RETRY_PAUSES = (90, 180)
 # Läufe binnen 20 Minuten). Deshalb 2 s Abstand und höchstens so viele Anzeigen wie vor dem Wegfall der Grenzen.
 # ALDI SÜD und dm rufen je rund 270-400 Einzelanzeigen nacheinander ab.
 MIN_DELAY = {"diakonie_stetten": 2, "aldi_sued": 2, "dm": 2}
+# Quellen, deren Einzelanzeigen nicht täglich neu abgerufen werden: steht eine Anzeige weiter in der Liste und
+# wurde sie in den letzten grace_days Tagen auf ihrer Einzelseite geprüft, wird ihr Datensatz übernommen.
+# Jobiqo-Netz: Rems-Murr-JOBS hat rund 950 Anzeigen auf ~96 Listenseiten, bei 10 s Crawl-Delay knapp 3 h je
+# Vollabruf; so werden täglich nur die Listenseiten und die neuen Anzeigen abgerufen (Rems-Murr ~16 min).
+REUSE_SOURCES = set(JOBIQO_NETWORK)
+# Ergebnisseiten je Quelle, wo die Katalog-Grenze (100) zu knapp ist (Jobiqo: 10 Anzeigen je Seite; Rems-Murr-JOBS
+# ~96 Seiten, NeckarFilsJOBS ~145).
+SOURCE_PAGES = {key: 300 for key in JOBIQO_NETWORK}
 # Quellen mit fester Obergrenze an Stellen bzw. Einzelanzeigen je Lauf (statt der Katalog-Grenzen).
 SOURCE_LIMITS = {"diakonie_stetten": 60}
 FIELDS = ("id", "title", "company", "location", "url", "posted")
@@ -96,6 +102,18 @@ def select_sources(configured, only=None, exclude=None):
     # Reihenfolge (die erste Börse ruft eine gemeinsame Anzeigennummer ab, die übrigen überspringen sie).
     return sorted(keys, key=lambda key: (key in ISOLATED_SOURCES,
                                          JOBIQO_NETWORK.index(key) if key in JOBIQO_NETWORK else -1))
+
+
+def known_jobs(previous, today, grace_days=3, sources=REUSE_SOURCES):
+    """Geprüfte Anzeigen des Vorlaufs je Quelle (nur REUSE_SOURCES), Schlüssel wie crawler.known_key."""
+    from crawler import known_key
+    cutoff = (date.fromisoformat(today) - timedelta(days=grace_days)).isoformat()
+    found = {}
+    for row in (previous or {}).get("stellen", []):
+        if (isinstance(row, dict) and row.get("source") in sources and row.get("url") and row.get("id")
+                and str(row.get("zuletztGesehen") or "") >= cutoff):
+            found.setdefault(row["source"], {})[known_key(row["url"])] = {field: row.get(field) or "" for field in FIELDS}
+    return found
 
 
 def make_transport_factory():
@@ -283,7 +301,7 @@ def collect(keys, configured, options, factory=None, sleep=time.sleep, log=print
         # Suchgebiet (AREA), alle anderen einmal ohne Ort.
         area = key in AREA_SEARCH_SOURCES or key in AREA_TEASER_SOURCES
         places = (AREA[0],) if area else tuple(getattr(source, "catalog_locations", ())) or ("",)
-        jobs, seen, failures, done, detail, duplicates = [], set(), [], 0, None, 0
+        jobs, seen, failures, done, detail, duplicates, reused = [], set(), [], 0, None, 0, 0
         started = time.monotonic()
         cap = SOURCE_LIMITS.get(key, options.max_jobs + options.max_details + options.documents)
         for place in places:
@@ -292,7 +310,9 @@ def collect(keys, configured, options, factory=None, sleep=time.sleep, log=print
                 seconds = max(1, min(seconds, deadline - time.monotonic()))
             req = SimpleNamespace(q="", location=place, radius_km=AREA[1] if area else 25, sources=[key],
                                   max_jobs=min(options.max_jobs, cap), max_details=min(options.max_details, cap),
-                                  max_pages=PAGE_LIMITS.get(key, options.max_pages), documents=min(options.documents, cap + 10),
+                                  max_pages=SOURCE_PAGES.get(key, options.max_pages),
+                                  documents=min(options.documents, cap + 10),
+                                  known=(getattr(options, "known", None) or {}).get(key, {}),
                                   robots_missing_ok=not options.strict_robots,
                                   min_delay=MIN_DELAY.get(key, 0),
                                   request_timeout=SLOW_REQUESTS.get(key, 8),
@@ -305,6 +325,10 @@ def collect(keys, configured, options, factory=None, sleep=time.sleep, log=print
             except Exception as error:  # eine kaputte Quelle darf den Lauf nicht beenden
                 report, outcome = {"status": "worker_error"}, {"jobs": []}
                 log(f"  ! {key} {place}: {type(error).__name__}")
+            if report.get("page_limit") and report["status"] == "done":
+                failures.append((place, f"Seitengrenze {report['page_limit']} erreicht nach {len(outcome['jobs'])} Stellen"))
+            if report.get("reused"):
+                reused += report["reused"]
             if report["status"] in {"timeout", "request_limit", "blocked", "result_limit", "incomplete"} and outcome["jobs"]:
                 # Zeit- oder Abrufbudget mitten in einer großen Quelle erschöpft: Gelesenes zählt, Rest im Detail.
                 failures.append((place, f"{report['status']} nach {len(outcome['jobs'])} Stellen"))
@@ -346,7 +370,8 @@ def collect(keys, configured, options, factory=None, sleep=time.sleep, log=print
         else:
             status = failures[0][1]
         results[key] = {"label": source.label, "status": status, "jobs": jobs, "detail": detail}
-        log(f"{key}: {status}, {len(jobs)} Stellen, {time.monotonic() - started:.0f}s" + (f" ({detail})" if detail else ""))
+        log(f"{key}: {status}, {len(jobs)} Stellen, {time.monotonic() - started:.0f}s" + (f" ({detail})" if detail else "")
+            + (f" [{reused} aus dem Vorlauf übernommen]" if reused else ""))
         if index + 1 < len(keys):
             sleep(options.pause)
     return results
@@ -425,6 +450,7 @@ def run(options):
         previous = json.loads(out.read_text(encoding="utf-8")) if out.exists() else None
     except ValueError:
         previous = None
+    options.known = known_jobs(previous, datetime.now(timezone.utc).date().isoformat(), options.grace_days)
     print(f"{len(keys)} Quellen")
     results = collect_with_retry(keys, configured, options, deadline=time.monotonic() + options.run_seconds)
     # Nur Stellen im Umkreis (AREA) in den Katalog, auch aus dem Vorstand.

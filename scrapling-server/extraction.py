@@ -138,6 +138,20 @@ def entries(value):
             yield from entries(value["@graph"])
 
 
+def nodes_by_id(value, found=None):
+    """Alle Knoten mit @id aus JSON-LD (auch im @graph), um Verweise wie {"@id": "…#organization"} aufzulösen."""
+    found = {} if found is None else found
+    if isinstance(value, list):
+        for row in value:
+            nodes_by_id(row, found)
+    elif isinstance(value, dict):
+        if isinstance(value.get("@id"), str) and len(value) > 1:
+            found.setdefault(value["@id"], value)
+        if "@graph" in value:
+            nodes_by_id(value["@graph"], found)
+    return found
+
+
 def norm(value):
     return unicodedata.normalize("NFKD", value).casefold()
 
@@ -154,12 +168,14 @@ def extract(html, raw, source, q="", now=None, why=None):
     text = plain(html)
     if re.search(r"(job|stelle|anzeige).{0,45}(abgelaufen|nicht mehr (verfügbar|online)|bereits besetzt)|no longer accepting|job has expired", text, re.I):
         return no("Text meldet abgelaufen/besetzt")
-    postings = []
+    postings, nodes = [], {}
     for script in page.css('script[type="application/ld+json"]::text').getall():
         try:
-            postings.extend(entries(json.loads(script)))
+            value = json.loads(script)
         except (ValueError, TypeError):
             continue
+        postings.extend(entries(value))
+        nodes_by_id(value, nodes)
     # A page advertising multiple roles is not evidence of a single vacancy.
     if len(postings) > 1:
         return no("mehrere JobPosting")
@@ -167,6 +183,10 @@ def extract(html, raw, source, q="", now=None, why=None):
         row = postings[0]
         title = plain(row.get("title"))
         organization = row.get("hiringOrganization")
+        # Nur ein Verweis (z. B. TYPO3 bei JUDO): Arbeitgeber aus dem Organization-Knoten derselben Seite.
+        if isinstance(organization, dict) and "name" not in organization and isinstance(organization.get("@id"), str):
+            target = nodes.get(organization["@id"])
+            organization = target if isinstance(target, dict) and target.get("@type") == "Organization" else organization
         company = plain(organization.get("name")) if isinstance(organization, dict) else ""
         if row.get("url") and canonical(urljoin(raw, str(row["url"]))) != canonical(raw):
             return no("JobPosting-url weicht ab")

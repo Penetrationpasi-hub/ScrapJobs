@@ -695,7 +695,7 @@ class JobiqoNetworkTest(unittest.TestCase):
             "rems_murr_jobs": [("done", [self.ad("rems-murr-jobs.de", "1"), self.ad("rems-murr-jobs.de", "2")], 0)],
             "neckarfils_jobs": [("done", [self.ad("neckarfilsjobs.de", "3")], 2)],
             "jobs_ludwigsburg": [("done", [], 3)]})
-        self.assertTrue(all((r.location, r.radius_km, r.max_pages) == ("Waiblingen", 50, 200) for r in seen))
+        self.assertTrue(all((r.location, r.radius_km, r.max_pages) == ("Waiblingen", 50, 300) for r in seen))
         self.assertEqual([sorted(r.known_ids) for r in seen], [[], ["1", "2"], ["1", "2", "3"]])
         self.assertEqual(out["neckarfils_jobs"]["detail"], "2 schon über andere Jobiqo-Börse")
         self.assertEqual((out["jobs_ludwigsburg"]["status"], out["jobs_ludwigsburg"]["detail"]),

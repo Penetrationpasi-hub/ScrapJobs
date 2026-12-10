@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/Penetrationpasi-hub/ScrapJobs/main/stellen.jso
    bei regionalen Arbeitgebern stehen, nicht bei bundesweiten Portalen und nicht bei Ortsangaben im Ausland.
    Die Grenzen (5000 Stellen/Einzelanzeigen, 100 Ergebnisseiten, 6000 Abrufe je Quelle) sind nur Sicherungen.
    Zeitbudget 900 s je Quelle (Börsen mit 10 s Crawl-Delay und Sitemaps doppelt, PFISTERER vierfach,
-   Rems-Murr-JOBS 2,5 h, damit die lokale Börse vollständig gelesen wird);
+   Jobiqo-Netz: Rems-Murr-JOBS 1,5 h, Partnerbörsen je 1 h, siehe unten);
    ist es erschöpft, zählt das bis dahin Gelesene („teilweise: timeout nach N Stellen“), und „Quellen prüfen“
    warnt (gelb, nicht rot), dass die Quelle nicht vollständig gelesen wurde. Nach 5 h Gesamtzeit
    beginnt der Lauf keine neue Quelle mehr; diese behalten ihre Stellen aus dem Vorlauf.
@@ -72,6 +72,14 @@ Die Live-Suche behält ihre Grenzen von drei Seiten und zehn Einzelanzeigen.
 
 Rems-Murr-JOBS und ZVW haben 10 s Crawl-Delay und laufen zuletzt.
 
+**Rems-Murr-JOBS vollständig:** Die Börse hat rund 950 Anzeigen auf ~96 Listenseiten. Bei 10 s Abstand dauert ein
+Vollabruf (Listen + jede Einzelanzeige) knapp 3 h, mehr als das damalige Budget von 2,5 h; bis 09.12.2026 brach jeder Lauf nach
+~550 Stellen ab. Deshalb ruft der Katalog die Listenseiten täglich vollständig ab (`SOURCE_PAGES`: bis 300 Seiten; gilt für das ganze Jobiqo-Netz),
+aber nur die **neuen** Einzelanzeigen: eine Anzeige, die weiter in der Liste steht und in den letzten 3 Tagen auf ihrer
+Einzelseite geprüft wurde, wird aus dem Vorlauf übernommen (`REUSE_SOURCES`, `known_jobs` in `batch.py`; Abgleich über
+den Pfad, weil einzelne Anzeigen mit gleichem Pfad auf neckarfilsjobs.de umleiten). Fällt eine Anzeige aus der Liste,
+läuft sie wie überall nach 3 Tagen aus. Wird die Seitengrenze erreicht, meldet „Quellen prüfen“ das gelb.
+
 **PENNY** (`penny`) und **REWE** (`rewe`): öffentliche HTML-Suche mit festem Umkreis **50 km um Waiblingen**.
 Der Adapter übergibt die Ortskoordinaten, liest im Katalog alle Ergebnisseiten und prüft
 den Ort jeder JobPosting-Einzelanzeige erneut anhand der lokalen PLZ-/Ortsdaten.
@@ -91,6 +99,16 @@ sammeln ebenfalls ausschließlich im Umkreis **50 km um Waiblingen** und sind im
 Lokal: `python scrapling-server/batch.py --sources aldi_sued,dm,toom --out stellen.json`.
 Für alle drei Quellen gilt: Nur Anzeigen mit bestätigtem Ort innerhalb des Umkreises werden übernommen;
 erreichte Seiten-/Detailgrenzen werden als unvollständiger Lauf gemeldet.
+
+**Stadt Backnang** (`stadt_backnang`) schreibt ihre Stellen nur über **INTERAMT** (interamt.de) aus;
+backnang.de/karriere und backnang-karriere.de verlinken dorthin. Der Adapter `interamt_adapter.py` liest die
+öffentliche Trefferliste `trefferliste?behoerdenname=Backnang` (Apache Wicket, serverseitig gerendert) samt
+„mehr laden“ mit dem Sitzungs-Cookie der Abrufkette, dann jede Einzelanzeige `stelle?id=<ID>`. Übernommen werden
+nur Zeilen der Behörde „Stadt Backnang“ (`company_pattern`), der Suchfilter trifft auch andere Behörden mit
+„Backnang“ im Namen. Beendete Ausschreibungen („nicht (mehr) ausgeschrieben“) und abgelaufene Fristen werden
+verworfen. Die Adresse in `employers.json` ist an genau eine Behördensuche auf interamt.de gebunden; weitere
+Kommunen mit INTERAMT lassen sich als eigene Zeile mit eigenem `behoerdenname` und `company_pattern` ergänzen.
+Lokal: `python scrapling-server/batch.py --sources stadt_backnang --out stellen.json`.
 
 **Globale Konzernportale** (Festo, MAHLE, Kärcher) listen ohne Suchbegriff weltweit. Für sie gibt es `catalog_locations`
 (in `employers.json`, bei Festo in `sources.py`): Der Katalog fragt die Suche je Ort einmal mit `locationsearch=<Ort>` ab
@@ -184,6 +202,15 @@ betroffenen Quellen steht in der Zusammenfassung des Laufs unter *Actions*. Daue
 mit Begründung in `scrapling-server/ohne_stellen_ok.json` und zählen nicht. Wird eine Quelle repariert (oder
 bekommt sie wieder Stellen), erscheint ein Hinweis: dann aus der Liste streichen. Ein Test stellt sicher, dass dort
 nur Quellen des Katalogs stehen.
+
+**Einbruch (gelb):** Liefert eine Quelle mit Stellen weniger als die Hälfte des Medians ihrer letzten fünf erfolgreichen
+Läufe (und lag der Median bei mindestens 10), warnt „Quellen prüfen“ (`eingebrochen` in `pruefen.py`). So fallen stille
+Teilausfälle auf, die als `done` durchrutschen (Beispiel: GPM ab 06.12.2026 nur noch 28 statt rund 155 Stellen).
+
+**Warum jeden Tag ein roter und ein grüner Lauf?** Es gibt zwei Cron-Termine (04:05 und 05:05 UTC, der zweite als Reserve).
+Der erste Lauf sammelt; ist er rot, liegt das an „Quellen prüfen“. Der zweite wartet (concurrency) bis der erste fertig ist,
+sieht dann den heutigen Stand in `stellen.json` und überspringt alles – deshalb ist er grün, ohne etwas zu sammeln.
+Maßgeblich ist immer der Lauf mit dem Schritt *Sammeln*.
 
 **Wiederholung:** Quellen, die im Hauptdurchlauf mit einem vorübergehenden Fehler ausfallen (Timeout, Netzwerkfehler,
 5xx, robots.txt nicht lesbar), werden bis zu zweimal erneut abgefragt (nach 90 s und nach weiteren 180 s;

@@ -220,7 +220,7 @@ Liste mit Ort Waiblingen/50 km: Der Ort jedes Teasers entscheidet, ob die Einzel
 (jede Börse führt auch Partneranzeigen aus ganz Deutschland). Nummern, die eine frühere Börse im selben
 Lauf erfolgreich geliefert hat, werden nicht erneut abgerufen („N schon über andere Jobiqo-Börse“ im
 Detail; liefert eine Börse nur solche, ist das in `pruefen.py` kein Fehler). Anzeigen ohne erkennbaren
-Ort zählen nicht. Bis zu 200 Ergebnisseiten je Börse; Zeitbudget 1,5 h (Rems-Murr-JOBS) bzw. 1 h.
+Ort zählen nicht. Bis zu 300 Ergebnisseiten je Börse; Zeitbudget 1,5 h (Rems-Murr-JOBS) bzw. 1 h. Anzeigen, die weiter in der Liste stehen und in den letzten 3 Tagen auf ihrer Einzelseite geprüft wurden, werden aus dem Vorlauf übernommen (`REUSE_SOURCES` in `batch.py`); abgerufen werden täglich nur die Listenseiten und neue Anzeigen.
 In der Live-Suche läuft jede Netz-Börse allein in ihrer Gruppe (`ISOLATED_SOURCES`) und wird nur
 ausdrücklich freigegeben, nicht über `employers`. bluum BW (eigener Anzeigenpool) und RegioAlbJOBS
 gehören nicht dazu.
