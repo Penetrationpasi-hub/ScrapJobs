@@ -127,7 +127,7 @@ def registry() -> dict[str, Source]:
             re.compile(source.company_pattern)
         if source.company_capture:
             re.compile(source.company_capture)
-        if source.adapter not in {"html", "workday", "myjobboard", "easyhr", "hahn", "benz_sections", "eisenmann_sections", "judo_filter", "harro_next", "bite", "carsonal", "murr", "dvinci", "rems_list", "personio", "sitemap", "datafeed", "persona_sitemap", "persy_exchange", "waiblingen_page", "phenom_widgets", "lidl_sitemap", "kaufland_sitemap", "trabajo_search", "penny_search", "rewe_search", "aldi_map", "dm_sitemap", "toom_search"}:
+        if source.adapter not in {"html", "workday", "myjobboard", "easyhr", "hahn", "benz_sections", "eisenmann_sections", "judo_filter", "harro_next", "bite", "carsonal", "murr", "dvinci", "rems_list", "personio", "sitemap", "datafeed", "persona_sitemap", "persy_exchange", "waiblingen_page", "phenom_widgets", "lidl_sitemap", "kaufland_sitemap", "trabajo_search", "penny_search", "rewe_search", "aldi_map", "dm_sitemap", "toom_search", "interamt"}:
             raise ValueError("Unknown employer adapter")
         if source.api:
             api = urlparse(source.api)
@@ -187,6 +187,10 @@ def registry() -> dict[str, Source]:
         if source.adapter == "waiblingen_page" and (source.key != "stadt_waiblingen" or source.hosts != ("karriere.waiblingen.de",)
                 or source.search != "https://karriere.waiblingen.de/offene-stellen"):
             raise ValueError("Waiblingen reader is bound to the city's public career list")
+        if source.adapter == "interamt" and (source.hosts != ("interamt.de",) or not source.company_pattern
+                or not re.fullmatch(r"https://interamt\.de/koop/app/trefferliste\?behoerdenname=[A-Za-z0-9+%-]{3,80}", source.search)
+                or source.detail != r"^/koop/app/stelle\?id=\d{4,9}$"):
+            raise ValueError("INTERAMT reader is bound to the public result list of one authority")
         if source.adapter == "phenom_widgets" and (source.key not in PHENOM_TENANTS
                 or source.hosts != (PHENOM_TENANTS[source.key]["host"],)
                 or source.api != f"https://{PHENOM_TENANTS[source.key]['host']}/widgets"):
