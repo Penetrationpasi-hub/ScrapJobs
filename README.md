@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/Penetrationpasi-hub/ScrapJobs/main/stellen.jso
    bei regionalen Arbeitgebern stehen, nicht bei bundesweiten Portalen und nicht bei Ortsangaben im Ausland.
    Die Grenzen (5000 Stellen/Einzelanzeigen, 100 Ergebnisseiten, 6000 Abrufe je Quelle) sind nur Sicherungen.
    Zeitbudget 900 s je Quelle (Börsen mit 10 s Crawl-Delay und Sitemaps doppelt, PFISTERER vierfach,
-   Rems-Murr-JOBS 2,5 h, damit die lokale Börse vollständig gelesen wird);
+   Jobiqo-Netz: Rems-Murr-JOBS 1,5 h, Partnerbörsen je 1 h, siehe unten);
    ist es erschöpft, zählt das bis dahin Gelesene („teilweise: timeout nach N Stellen“), und „Quellen prüfen“
    warnt (gelb, nicht rot), dass die Quelle nicht vollständig gelesen wurde. Nach 5 h Gesamtzeit
    beginnt der Lauf keine neue Quelle mehr; diese behalten ihre Stellen aus dem Vorlauf.
@@ -73,8 +73,8 @@ Die Live-Suche behält ihre Grenzen von drei Seiten und zehn Einzelanzeigen.
 Rems-Murr-JOBS und ZVW haben 10 s Crawl-Delay und laufen zuletzt.
 
 **Rems-Murr-JOBS vollständig:** Die Börse hat rund 950 Anzeigen auf ~96 Listenseiten. Bei 10 s Abstand dauert ein
-Vollabruf (Listen + jede Einzelanzeige) knapp 3 h, mehr als das Budget von 2,5 h; bis 09.12.2026 brach jeder Lauf nach
-~550 Stellen ab. Deshalb ruft der Katalog die Listenseiten täglich vollständig ab (`SOURCE_PAGES`: bis 300 Seiten),
+Vollabruf (Listen + jede Einzelanzeige) knapp 3 h, mehr als das damalige Budget von 2,5 h; bis 09.12.2026 brach jeder Lauf nach
+~550 Stellen ab. Deshalb ruft der Katalog die Listenseiten täglich vollständig ab (`SOURCE_PAGES`: bis 300 Seiten; gilt für das ganze Jobiqo-Netz),
 aber nur die **neuen** Einzelanzeigen: eine Anzeige, die weiter in der Liste steht und in den letzten 3 Tagen auf ihrer
 Einzelseite geprüft wurde, wird aus dem Vorlauf übernommen (`REUSE_SOURCES`, `known_jobs` in `batch.py`; Abgleich über
 den Pfad, weil einzelne Anzeigen mit gleichem Pfad auf neckarfilsjobs.de umleiten). Fällt eine Anzeige aus der Liste,

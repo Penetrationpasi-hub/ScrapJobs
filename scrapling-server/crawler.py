@@ -16,6 +16,12 @@ from robots_exceptions import missing_robots_scope, missing_robots_statuses
 from search_outcomes import festo_no_matches
 
 
+def jobiqo_number(url):
+    """Netzweite Anzeigennummer einer Jobiqo-Einzelanzeige (/job/<slug>-<Nummer>), sonst None."""
+    match = re.search(r"/job/[^/]*-(\d+)$", urlsplit(url).path)
+    return match.group(1) if match else None
+
+
 def probe(html):
     """Kurzbeschreibung einer verworfenen Anzeigenseite für die Diagnose; Inhalte werden nicht übernommen."""
     try:
@@ -175,7 +181,8 @@ def crawl(req, transport_factory=Transport):
                 # With a place filter further list pages are only worth their crawl delay while detail slots are free.
                 if near and len(details) >= getattr(req, "max_details", source.max_details):
                     break
-            if next_url and next_url not in visited and not near and len(visited) >= page_limit:
+            if (next_url and next_url not in visited and len(visited) >= page_limit
+                    and len(details) < getattr(req, "max_details", source.max_details)):
                 # Weitere Ergebnisseiten vorhanden, aber die Seitengrenze ist erreicht: nicht vollständig gelesen.
                 report["page_limit"] = page_limit
             # Rank across both discovered pages, not only within each page.
@@ -187,12 +194,17 @@ def crawl(req, transport_factory=Transport):
                     report["status"] = "unsupported"
                     if report.get("list_note"):
                         report["detail"] = "keine Anzeigenlinks auf " + report["list_note"]
+            # Nur Katalog-Lauf: Anzeigennummern, die eine andere Börse desselben Jobiqo-Netzes schon geliefert hat.
+            known_ids = getattr(req, "known_ids", None)
             for url in details[:getattr(req, "max_details", source.max_details)]:
                 if len(jobs) >= max_jobs:
                     break
                 if url in seen:
                     continue
                 seen.add(url)
+                if known_ids and jobiqo_number(url) in known_ids:
+                    report["duplicates"] = report.get("duplicates", 0) + 1
+                    continue
                 # Nur Katalog: Anzeige steht weiter in der Liste und wurde in einem der letzten Läufe auf ihrer
                 # Einzelseite geprüft -> Datensatz aus dem Vorlauf übernehmen, statt sie erneut abzurufen
                 # (Rems-Murr-JOBS: ~950 Anzeigen bei 10 s Crawl-Delay passen sonst nicht in den Lauf).

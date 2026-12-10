@@ -145,6 +145,57 @@ class ForeignRedirectTest(unittest.TestCase):
         self.assertEqual(sorted(job["url"] for job in result["jobs"]), sorted([ads[0], target, ads[2]]))
 
 
+class JobiqoNetworkCrawlTest(unittest.TestCase):
+    HOSTS = ("rems-murr-jobs.de", "neckarfilsjobs.de", "jobsinludwigsburg.de", "jobsbb.de")
+
+    def test_network_boards_share_hosts_and_list_selectors(self):
+        from sources import JOBIQO_NETWORK, ISOLATED_SOURCES
+        sources = registry()
+        base = sources["rems_murr_jobs"]
+        for key, host in zip(JOBIQO_NETWORK, self.HOSTS):
+            source = sources[key]
+            self.assertEqual(source.hosts, self.HOSTS)
+            self.assertEqual(urlsplit(source.search).hostname, host)
+            self.assertEqual((source.detail, source.next_selector, source.teaser, source.teaser_location),
+                             (base.detail, base.next_selector, base.teaser, base.teaser_location))
+            self.assertIn(key, ISOLATED_SOURCES)
+        with patch.dict(os.environ, {"SCRAPLING_APPROVED_SOURCES": "employers"}):
+            self.assertFalse(set(JOBIQO_NETWORK) & set(approved_sources()))
+
+    def test_only_area_teasers_and_unknown_numbers_are_fetched(self):
+        def teaser(number, place):
+            return (f'<div data-test-id="job-teaser-{number} "><a href="/job/elektriker-mwd-{number}">Elektriker</a>'
+                    f'<div data-testid="jcl-job-teaser-location"><span>location</span><span>{place}</span></div></div>')
+        listing = (teaser(1, "71332 Waiblingen, Deutschland") + teaser(2, "04103 Leipzig, Deutschland")
+                   + teaser(3, "73614 Schorndorf, Deutschland"))
+        posting = '<script type="application/ld+json">' + json.dumps({
+            "@type": "JobPosting", "title": "Elektriker (m/w/d)", "hiringOrganization": {"name": "Testarbeitgeber GmbH"},
+            "jobLocation": {"address": {"addressLocality": "Waiblingen", "postalCode": "71332", "addressCountry": "DE"}},
+            "description": "Konkrete Aufgaben und Anforderungen. " * 20}) + "</script>"
+        fetched = []
+
+        def factory(budget):
+            class Fixture:
+                last = {}
+
+                def get(self, raw, hosts, authorize=None, **options):
+                    if authorize:
+                        authorize(raw)
+                    if raw.endswith("/robots.txt"):
+                        return raw, "User-agent: *\nAllow: /"
+                    fetched.append(raw)
+                    return raw, listing if "/jobs" in urlsplit(raw).path else posting
+            return Fixture()
+
+        req = SimpleNamespace(q="", location="Waiblingen", radius_km=50, sources=["neckarfils_jobs"],
+                              known_ids=frozenset({"3"}))
+        with patch.dict(os.environ, {"SCRAPLING_APPROVED_SOURCES": "neckarfils_jobs"}):
+            result = crawl(req, factory)
+        report = result["sources"][0]
+        self.assertEqual(fetched, ["https://neckarfilsjobs.de/jobs?search=", "https://neckarfilsjobs.de/job/elektriker-mwd-1"])
+        self.assertEqual((report["status"], report["kept"], report["duplicates"]), ("done", 1, 1))
+
+
 class CatalogReuseTest(unittest.TestCase):
     """Katalog: bekannte, weiter gelistete Anzeigen werden aus dem Vorlauf übernommen, nur neue abgerufen."""
     ADS = [f"https://rems-murr-jobs.de/job/elektriker-mwd-{n}" for n in (1, 2, 3)]

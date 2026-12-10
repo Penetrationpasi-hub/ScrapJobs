@@ -20,10 +20,10 @@ from types import SimpleNamespace
 
 import geo
 import safe_http
-from crawler import crawl
+from crawler import crawl, jobiqo_number
 from retail_region import AREA_KM, AREA_NAME
 from safe_http import Transport
-from sources import AGGREGATOR_SOURCES, ISOLATED_SOURCES, registry
+from sources import AGGREGATOR_SOURCES, ISOLATED_SOURCES, JOBIQO_NETWORK, registry
 
 # Bundesweite Börsen/Aggregatoren: ohne Suchbegriff und Ortsfilter nur Rauschen.
 DEFAULT_EXCLUDED = {"indeed", "stepstone", "bluum_bw", *AGGREGATOR_SOURCES}
@@ -42,9 +42,14 @@ AREA = (AREA_NAME, AREA_KM)
 AREA_SOURCES = {"persona", "lidl", "kaufland"}
 # Phenom kann direkt nach Koordinaten suchen; Catalent nutzt dasselbe Gebiet, aber das normale Zeitbudget.
 AREA_SEARCH_SOURCES = AREA_SOURCES | {"catalent"}
-# Ohne erkennbaren Ort nicht in den Katalog: Quellen mit Umkreissuche und Jobbörsen (Trabajo, jobsucheBW), deren
-# Anzeigen ohne Ort meist bundesweite Remote- oder Vermittlerinserate sind („DE“).
-UNKNOWN_PLACE_EXCLUDED = AREA_SEARCH_SOURCES | set(AGGREGATOR_SOURCES)
+# Jobiqo-Partnernetz: jede Börse führt auch Partneranzeigen aus ganz Deutschland. Gelesen wird mit Ort AREA, damit
+# nur Teaser im Umkreis abgerufen werden (Ort aus der Trefferliste, extraction.discovery).
+AREA_TEASER_SOURCES = set(JOBIQO_NETWORK)
+# Ohne erkennbaren Ort nicht in den Katalog: Quellen mit Umkreissuche und Jobbörsen (Trabajo, jobsucheBW, Jobiqo-Netz),
+# deren Anzeigen ohne Ort meist bundesweite Remote- oder Vermittlerinserate sind („DE“).
+UNKNOWN_PLACE_EXCLUDED = AREA_SEARCH_SOURCES | AREA_TEASER_SOURCES | set(AGGREGATOR_SOURCES)
+# Marker im Detail, wenn eine Netz-Börse nur Anzeigen geliefert hätte, die eine andere schon hatte (pruefen.py).
+JOBIQO_DUPLICATES = "schon über andere Jobiqo-Börse"
 AREA_SECONDS = 3600
 # Ortsangaben, die auf einen Standort im Ausland deuten (Stellen ohne auflösbaren deutschen Ort).
 FOREIGN = re.compile(r"\b(?:CH|AT|BE|FR|GB|UK|ES|IT|NL|PL|CZ|US|CN|Schweiz|Österreich|Belgien|Frankreich|Spanien|"
@@ -54,11 +59,11 @@ FOREIGN = re.compile(r"\b(?:CH|AT|BE|FR|GB|UK|ES|IT|NL|PL|CZ|US|CN|Schweiz|Öste
 RUN_SECONDS = 5 * 3600
 # Quellen, deren robots.txt lange Wartezeiten zwischen Abrufen verlangt (PFISTERER: 10 s): Faktor auf das Zeitbudget.
 # dm: rund 270 Einzelanzeigen, im Live-Lauf 894 s (Budget je Quelle sonst 900 s).
-# Rems-Murr-JOBS: rein lokale Börse, soll vollständig gelesen werden. Mit 10 s Crawl-Delay schaffte das
-# Standardbudget (2 x 900 s) nur rund 135 Anzeigen (Läufe 01.-03.12.2026: "timeout nach 136 Stellen"), ältere
-# Anzeigen wie die des Zeitungsverlags Waiblingen fielen heraus. Faktor 5 = 9000 s (2,5 h); die übrigen Quellen
+# Jobiqo-Netz (10 s Crawl-Delay): Rems-Murr-JOBS schaffte mit 2 x 900 s nur rund 135 Anzeigen (01.-03.12.2026),
+# mit Faktor 5 (2,5 h) las es auch Partneranzeigen aus ganz Deutschland. Seit dem Teaser-Filter (nur Umkreis) reicht
+# Faktor 3 (1,5 h); die Partnerbörsen rufen nur noch neue Nummern ab, Faktor 2 (1 h) je Börse. Die übrigen Quellen
 # brauchen rund 2 h 15 min, die Gesamtzeit RUN_SECONDS (5 h) begrenzt den Lauf weiterhin.
-SLOW_SOURCES = {"pfisterer": 4, "dm": 3, "rems_murr_jobs": 5}
+SLOW_SOURCES = {"pfisterer": 4, "dm": 3, "rems_murr_jobs": 3, "neckarfils_jobs": 2, "jobs_ludwigsburg": 2, "jobs_bb": 2}
 # Zeitlimit (s) je einzelnem Abruf, wo 8 s zu knapp sind (langsame Portale, grosse Sitemaps).
 # dm: Jobs-Sitemap rund 1 MB; mit 8 s lief sie am 23./24.11.2026 auf dem Runner in den Timeout.
 SLOW_REQUESTS = {"db_audiotechnik": 20, "dm": 30, "ksk_waiblingen": 15, "volksbank_stuttgart": 15, "landratsamt_rmk": 15}
@@ -73,11 +78,12 @@ RETRY_PAUSES = (90, 180)
 MIN_DELAY = {"diakonie_stetten": 2, "aldi_sued": 2, "dm": 2}
 # Quellen, deren Einzelanzeigen nicht täglich neu abgerufen werden: steht eine Anzeige weiter in der Liste und
 # wurde sie in den letzten grace_days Tagen auf ihrer Einzelseite geprüft, wird ihr Datensatz übernommen.
-# Rems-Murr-JOBS: rund 950 Anzeigen auf ~96 Listenseiten bei 10 s Crawl-Delay = knapp 3 h je Vollabruf; so werden
-# täglich nur die Listenseiten (~16 min) und die neuen Anzeigen abgerufen, und die Börse wird vollständig gelesen.
-REUSE_SOURCES = {"rems_murr_jobs"}
-# Ergebnisseiten je Quelle, wo die Katalog-Grenze (100) zu knapp ist (Rems-Murr-JOBS: 10 Anzeigen je Seite).
-SOURCE_PAGES = {"rems_murr_jobs": 300}
+# Jobiqo-Netz: Rems-Murr-JOBS hat rund 950 Anzeigen auf ~96 Listenseiten, bei 10 s Crawl-Delay knapp 3 h je
+# Vollabruf; so werden täglich nur die Listenseiten und die neuen Anzeigen abgerufen (Rems-Murr ~16 min).
+REUSE_SOURCES = set(JOBIQO_NETWORK)
+# Ergebnisseiten je Quelle, wo die Katalog-Grenze (100) zu knapp ist (Jobiqo: 10 Anzeigen je Seite; Rems-Murr-JOBS
+# ~96 Seiten, NeckarFilsJOBS ~145).
+SOURCE_PAGES = {key: 300 for key in JOBIQO_NETWORK}
 # Quellen mit fester Obergrenze an Stellen bzw. Einzelanzeigen je Lauf (statt der Katalog-Grenzen).
 SOURCE_LIMITS = {"diakonie_stetten": 60}
 FIELDS = ("id", "title", "company", "location", "url", "posted")
@@ -92,8 +98,10 @@ def select_sources(configured, only=None, exclude=None):
         if unknown:
             raise ValueError("Unbekannte Quellen: " + ", ".join(sorted(unknown)))
         keys = [key for key in only if configured[key].available]
-    # Börsen mit langem Crawl-Delay zuletzt, damit ein Hänger die übrigen nicht aufhält.
-    return sorted(keys, key=lambda key: key in ISOLATED_SOURCES)
+    # Börsen mit langem Crawl-Delay zuletzt, damit ein Hänger die übrigen nicht aufhält; das Jobiqo-Netz in seiner
+    # Reihenfolge (die erste Börse ruft eine gemeinsame Anzeigennummer ab, die übrigen überspringen sie).
+    return sorted(keys, key=lambda key: (key in ISOLATED_SOURCES,
+                                         JOBIQO_NETWORK.index(key) if key in JOBIQO_NETWORK else -1))
 
 
 def known_jobs(previous, today, grace_days=3, sources=REUSE_SOURCES):
@@ -277,8 +285,10 @@ def source_seconds(key, source, options):
     return options.seconds * factor * SLOW_SOURCES.get(key, 1)
 
 
-def collect(keys, configured, options, factory=None, sleep=time.sleep, log=print, deadline=None):
+def collect(keys, configured, options, factory=None, sleep=time.sleep, log=print, deadline=None, jobiqo_ids=None):
+    """jobiqo_ids: Anzeigennummern, die eine Börse des Jobiqo-Netzes in diesem Lauf schon erfolgreich geliefert hat."""
     factory = factory or make_transport_factory()
+    jobiqo_ids = set() if jobiqo_ids is None else jobiqo_ids
     results = {}
     for index, key in enumerate(keys):
         source = configured[key]
@@ -289,9 +299,9 @@ def collect(keys, configured, options, factory=None, sleep=time.sleep, log=print
             continue
         # Globale Konzernportale werden je Ort einzeln abgefragt (catalog_locations), bundesweite Sitemaps im
         # Suchgebiet (AREA), alle anderen einmal ohne Ort.
-        area = key in AREA_SEARCH_SOURCES
+        area = key in AREA_SEARCH_SOURCES or key in AREA_TEASER_SOURCES
         places = (AREA[0],) if area else tuple(getattr(source, "catalog_locations", ())) or ("",)
-        jobs, seen, failures, done, detail, reused = [], set(), [], 0, None, 0
+        jobs, seen, failures, done, detail, duplicates, reused = [], set(), [], 0, None, 0, 0
         started = time.monotonic()
         cap = SOURCE_LIMITS.get(key, options.max_jobs + options.max_details + options.documents)
         for place in places:
@@ -307,6 +317,8 @@ def collect(keys, configured, options, factory=None, sleep=time.sleep, log=print
                                   min_delay=MIN_DELAY.get(key, 0),
                                   request_timeout=SLOW_REQUESTS.get(key, 8),
                                   seconds=seconds)
+            if key in JOBIQO_NETWORK:
+                req.known_ids = frozenset(jobiqo_ids)
             try:
                 outcome = crawl(req, factory)
                 report = outcome["sources"][0]
@@ -321,6 +333,7 @@ def collect(keys, configured, options, factory=None, sleep=time.sleep, log=print
                 # Zeit- oder Abrufbudget mitten in einer großen Quelle erschöpft: Gelesenes zählt, Rest im Detail.
                 failures.append((place, f"{report['status']} nach {len(outcome['jobs'])} Stellen"))
                 report = {**report, "status": "done"}
+            duplicates += report.get("duplicates", 0)
             if report["status"] == "done":
                 done += 1
                 for job in outcome["jobs"]:
@@ -346,6 +359,14 @@ def collect(keys, configured, options, factory=None, sleep=time.sleep, log=print
                 detail = "0 Stellen: " + ", ".join(parts) + (f" · {report['detail']}" if report.get("detail") else "")
             else:
                 detail = None
+            if duplicates:
+                note = f"{duplicates} {JOBIQO_DUPLICATES}"
+                if not jobs and not failures and not report.get("filtered"):
+                    detail = "0 neu, " + note
+                else:
+                    detail = (detail + " · " + note) if detail else note
+            if key in JOBIQO_NETWORK:  # nur gelesene Quellen: bei einem Abbruch holt die nächste Börse die Anzeigen
+                jobiqo_ids.update(number for job in jobs if (number := jobiqo_number(job["url"])))
         else:
             status = failures[0][1]
         results[key] = {"label": source.label, "status": status, "jobs": jobs, "detail": detail}
@@ -364,7 +385,9 @@ def collect_with_retry(keys, configured, options, factory=None, sleep=time.sleep
     Wiederholungen nach einer Pause beheben das meist. Ein Erfolg ersetzt den Fehlschlag; sonst bleibt
     das erste Ergebnis, mit dem Hinweis, wie oft es erneut versucht wurde.
     """
-    results = collect(keys, configured, options, factory=factory, sleep=sleep, log=log, deadline=deadline)
+    jobiqo_ids = set()
+    results = collect(keys, configured, options, factory=factory, sleep=sleep, log=log, deadline=deadline,
+                      jobiqo_ids=jobiqo_ids)
     tries = {}
     for pause in pauses:
         again = [key for key in keys if results[key]["status"] in TRANSIENT]
@@ -372,7 +395,8 @@ def collect_with_retry(keys, configured, options, factory=None, sleep=time.sleep
             break
         log(f"\nWiederholung nach {pause} s: {', '.join(again)}")
         sleep(pause)
-        second = collect(again, configured, options, factory=factory, sleep=sleep, log=log, deadline=deadline)
+        second = collect(again, configured, options, factory=factory, sleep=sleep, log=log, deadline=deadline,
+                         jobiqo_ids=jobiqo_ids)
         for key in again:
             tries[key] = tries.get(key, 0) + 1
             if second[key]["status"] == "done":
