@@ -1,6 +1,6 @@
 # Stellenkatalog
 
-Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
+Stand: 2026-12-12T18:15:30+00:00 · 5259 Stellen aus 66 von 77 Quellen
 
 ## Quellen
 
@@ -8,14 +8,14 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 | --- | --- | ---: | --- | --- |
 | Festo | done | 13 | 2026-12-12 |  |
 | Bosch | unsafe_target | 0 | – | Host nicht freigegeben: jobs.bosch.com |
-| ALDI SÜD | robots_unavailable | 413 | 2026-12-07 | HTTP 403 von karriere.aldi-sued.de |
+| ALDI SÜD | done | 422 | 2026-12-12 |  |
 | dm-drogerie markt | done | 279 | 2026-12-12 |  |
 | toom Baumarkt | done | 25 | 2026-12-12 |  |
 | REWE | done | 222 | 2026-12-12 |  |
 | PENNY | done | 154 | 2026-12-12 |  |
 | Mercedes-Benz | unsupported | 0 | – | keine Anzeigenlinks auf https://jobs.mercedes-benz.com/ (3257 Zeichen, 0 Links, Titel «») |
-| STIHL | done | 118 | 2026-12-12 | 5 außerhalb 50 km um Waiblingen |
-| MAHLE / MAHLE Aftermarket | done | 31 | 2026-12-12 |  |
+| STIHL | done | 119 | 2026-12-12 | 5 außerhalb 50 km um Waiblingen |
+| MAHLE / MAHLE Aftermarket | done | 40 | 2026-12-12 |  |
 | Diakonie Stetten | done | 62 | 2026-12-12 |  |
 | Robert Bosch Krankenhaus | done | 15 | 2026-12-12 |  |
 | Kärcher | done | 71 | 2026-12-12 |  |
@@ -24,8 +24,8 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 | Paulinenpflege Winnenden | done | 10 | 2026-12-12 |  |
 | Kreissparkasse Waiblingen | done | 7 | 2026-12-12 |  |
 | Stadt Waiblingen | done | 15 | 2026-12-12 |  |
-| TESAT-Spacecom | done | 31 | 2026-12-12 |  |
-| Airbus (Stuttgart, Laupheim, Backnang) | done | 4 | 2026-12-12 | 12 außerhalb 50 km um Waiblingen |
+| TESAT-Spacecom | blocked | 31 | 2026-12-12 | HTTP 429 von ag.wd3.myworkdayjobs.com |
+| Airbus (Stuttgart, Laupheim, Backnang) | done | 4 | 2026-12-12 | teilweise: airbus blocked nach 3 Stellen · 2 außerhalb 50 km um Waiblingen |
 | Klinikum Schloß Winnenden | done | 11 | 2026-12-12 |  |
 | Volksbank Stuttgart | done | 8 | 2026-12-12 |  |
 | Klinikum Stuttgart · Bad Cannstatt | done | 72 | 2026-12-12 |  |
@@ -40,9 +40,9 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 | REMS | done | 3 | 2026-12-12 | 1 außerhalb 50 km um Waiblingen |
 | stoba Backnang | done | 5 | 2026-12-12 |  |
 | Deutsche Post / DHL | done | 59 | 2026-12-12 |  |
-| d&b audiotechnik | done | 6 | 2026-12-12 | 2 außerhalb 50 km um Waiblingen |
+| d&b audiotechnik | robots_unavailable | 6 | 2026-12-12 | HTTP 429 von dbaudio.wd103.myworkdayjobs.com |
 | SWR Stuttgart | unsupported | 0 | – | keine Anzeigenlinks auf https://www.swr.de/unternehmen/karriere/stellenangebote-110.html (125231 Zeichen, 103 Links, Titel «Jobs SWR | Stellenangebote») |
-| TTI / AEG / Milwaukee | done | 23 | 2026-12-12 | 82 außerhalb 50 km um Waiblingen |
+| TTI / AEG / Milwaukee | robots_unavailable | 23 | 2026-12-12 | HTTP 429 von ttiemea.wd3.myworkdayjobs.com |
 | Burger Schloz Automobile | done | 9 | 2026-12-12 |  |
 | Klöpfer | done | 4 | 2026-12-12 |  |
 | JUDO Wasseraufbereitung | done | 20 | 2026-12-12 | 19 außerhalb 50 km um Waiblingen |
@@ -59,7 +59,7 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 | Adolf Föhl | done | 7 | 2026-12-12 |  |
 | Stadtwerke Waiblingen | done | 9 | 2026-12-12 |  |
 | FESSMANN | done | 2 | 2026-12-12 |  |
-| Soehnle Industrial Solutions | network_error | 14 | 2026-12-10 | TimeoutError www.soehnle-professional.com |
+| Soehnle Industrial Solutions | done | 14 | 2026-12-12 |  |
 | Gotthilf Benz Turngeräte | done | 6 | 2026-12-12 |  |
 | RIANI | done | 5 | 2026-12-12 | 2 außerhalb 50 km um Waiblingen |
 | Dusyma | done | 8 | 2026-12-12 |  |
@@ -72,13 +72,13 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 | Klingele Paper & Packaging | done | 6 | 2026-12-12 | 29 außerhalb 50 km um Waiblingen |
 | Harro Höfliger | done | 15 | 2026-12-12 |  |
 | SOCCO | done | 17 | 2026-12-12 | 8 außerhalb 50 km um Waiblingen |
-| Rems-Murr-JOBS | done | 756 | 2026-12-12 | 8 außerhalb 50 km um Waiblingen |
-| NeckarFilsJOBS | done | 309 | 2026-12-12 | teilweise: Waiblingen timeout nach 363 Stellen · 194 schon über andere Jobiqo-Börse · 62 außerhalb 50 km um Waiblingen |
-| JOBSinLudwigsburg | done | 18 | 2026-12-12 | 695 schon über andere Jobiqo-Börse |
-| jobsBB | robots_unavailable | 0 | – | timeout |
+| Rems-Murr-JOBS | done | 757 | 2026-12-12 | 8 außerhalb 50 km um Waiblingen |
+| NeckarFilsJOBS | done | 389 | 2026-12-12 | teilweise: Waiblingen timeout nach 456 Stellen · 308 schon über andere Jobiqo-Börse · 83 außerhalb 50 km um Waiblingen |
+| JOBSinLudwigsburg | done | 18 | 2026-12-12 | 693 schon über andere Jobiqo-Börse |
+| jobsBB | timeout | 0 | – | robots.txt verlangt 10s Wartezeit zwischen Abrufen (jobsbb.de) |
 | persona service | done | 235 | 2026-12-12 | 682 außerhalb 50 km um Waiblingen |
-| Lidl | done | 1200 | 2026-12-12 | 417 außerhalb 50 km um Waiblingen |
-| Kaufland | done | 309 | 2026-12-12 | 309 außerhalb 50 km um Waiblingen |
+| Lidl | done | 1205 | 2026-12-12 | 414 außerhalb 50 km um Waiblingen |
+| Kaufland | done | 309 | 2026-12-12 | 310 außerhalb 50 km um Waiblingen |
 | Trabajo.org | done | 10 | 2026-11-22 |  |
 | GPM Personalservice | done | 227 | 2026-12-12 | 13 außerhalb 50 km um Waiblingen |
 | Liebert GmbH | done | 99 | 2026-12-12 | 12 außerhalb 50 km um Waiblingen |
@@ -254,6 +254,7 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Altbach-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73776/1420779733) · Altbach, 73776, BW · seit 2026-12-07
 - [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Degerloch-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70597/1420781033) · Stuttgart-Degerloch, 70597, BW · seit 2026-12-07
 - [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Steinenbronn-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71144/1420662733) · Steinenbronn, 71144, BW · seit 2026-12-07
+- [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Murr-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-71711/1449411433) · Murr, 71711, BW · seit 2026-12-12
 - [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wendlingen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-73240/1420784933) · Wendlingen, 73240, BW · seit 2026-12-07
 - [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-70186/1420776933) · Stuttgart, 70186, BW · seit 2026-12-07
 - [Abiturientenprogramm Handelsfachwirt 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Gomaringen-Abiturientenprogramm-Handelsfachwirt-2027-%28mwd%29-BW-72810/1420781433) · Gomaringen, 72810, BW · seit 2026-12-07
@@ -275,6 +276,7 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ludwigsburg-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71638/1427806533) · Ludwigsburg, 71638, BW · seit 2026-12-07
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Esslingen-am-Neckar-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73728/1428769633) · Esslingen am Neckar, 73728, BW · seit 2026-12-07
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Salach-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73084/1429096033) · Salach, 73084, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Murr-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71711/1428265833) · Murr, 71711, BW · seit 2026-12-12
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ostfildern-Ruit-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73760/1429170533) · Ostfildern-Ruit, 73760, BW · seit 2026-12-07
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/WeilheimTeck-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73235/1429168533) · Weilheim/Teck, 73235, BW · seit 2026-12-07
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weil-der-Stadt-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71263/1429159633) · Weil der Stadt, 71263, BW · seit 2026-12-07
@@ -299,7 +301,6 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Murr-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71711/1428334833) · Murr, 71711, BW · seit 2026-12-07
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/OberderdingenFlehingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-75038/1428551833) · Oberderdingen/Flehingen, 75038, BW · seit 2026-12-07
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/B%C3%B6blingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71032/1428746133) · Böblingen, 71032, BW · seit 2026-12-07
-- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Heilbronn-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-74081/1427919133) · Heilbronn, 74081, BW · seit 2026-12-07
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Esslingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73728/1428742733) · Esslingen, 73728, BW · seit 2026-12-07
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/N%C3%BCrtingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72622/1429190733) · Nürtingen, 72622, BW · seit 2026-12-07
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kornwestheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70806/1429668333) · Kornwestheim, 70806, BW · seit 2026-12-07
@@ -329,6 +330,7 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Steinheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71711/1428333333) · Steinheim, 71711, BW · seit 2026-12-07
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Friolzheim-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71292/1427073533) · Friolzheim, 71292, BW · seit 2026-12-07
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-70192/1429136433) · Stuttgart, 70192, BW · seit 2026-12-07
+- [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Murr-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-71711/1428266033) · Murr, 71711, BW · seit 2026-12-12
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/S%C3%BCssen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73079/1429145433) · Süssen, 73079, BW · seit 2026-12-07
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Plochingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-73207/1429125933) · Plochingen, 73207, BW · seit 2026-12-07
 - [Ausbildung Verkäufer / Kaufmann im Einzelhandel 2027 (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Neckartenzlingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-72654/1429125333) · Neckartenzlingen, 72654, BW · seit 2026-12-07
@@ -408,6 +410,7 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Esslingen-am-Neckar-Kassierer-%28mwd%29-BW-73728/1423948033) · Esslingen am Neckar, 73728, BW · seit 2026-12-07
 - [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Bad-Cannstatt-Kassierer-%28mwd%29-BW-70376/1457154833) · Stuttgart-Bad Cannstatt, 70376, BW · seit 2026-12-07
 - [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leonberg-Kassierer-%28mwd%29-BW-71229/1457127533) · Leonberg, 71229, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ostfildern-Ruit-Kassierer-%28mwd%29-BW-73760/1463903133) · Ostfildern-Ruit, 73760, BW · seit 2026-12-12
 - [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Waiblingen-Kassierer-%28mwd%29-BW-71332/1457447633) · Waiblingen, 71332, BW · seit 2026-12-07
 - [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%B6glingen-Kassierer-%28mwd%29-BW-71696/1458395933) · Möglingen, 71696, BW · seit 2026-12-07
 - [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Waiblingen-Kassierer-%28mwd%29-BW-71332/1463758633) · Waiblingen, 71332, BW · seit 2026-12-07
@@ -420,22 +423,27 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/DettingenErms-Kassierer-%28mwd%29-BW-72581/1438384433) · Dettingen/Erms, 72581, BW · seit 2026-12-07
 - [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/N%C3%BCrtingen-Kassierer-%28mwd%29-BW-72622/1395563633) · Nürtingen, 72622, BW · seit 2026-12-07
 - [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Kassierer-%28mwd%29-BW-70192/1449355533) · Stuttgart, 70192, BW · seit 2026-12-07
+- [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Obert%C3%BCrkheim-Kassierer-%28mwd%29-BW-70329/1463902433) · Stuttgart-Obertürkheim, 70329, BW · seit 2026-12-12
 - [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Kassierer-%28mwd%29-BW-70186/1446477433) · Stuttgart, 70186, BW · seit 2026-12-07
 - [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Michelfeld-Kassierer-%28mwd%29-BW-74545/1390276733) · Michelfeld, 74545, BW · seit 2026-12-07
 - [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Welzheim-Kassierer-%28mwd%29-BW-73642/1413813733) · Welzheim, 73642, BW · seit 2026-12-07
 - [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Plochingen-Kassierer-%28mwd%29-BW-73207/1460929033) · Plochingen, 73207, BW · seit 2026-12-07
 - [Kassierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weinstadt-Kassierer-%28mwd%29-BW-71384/1463754033) · Weinstadt, 71384, BW · seit 2026-12-07
+- [Kassierer Minijob (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Wangen-Kassierer-Minijob-%28mwd%29-BW-70327/1452450633) · Stuttgart-Wangen, 70327, BW · seit 2026-12-12
 - [Lagermitarbeiter / Kommissionierer / Quereinsteiger (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Aichtal-Lagermitarbeiter-Kommissionierer-Quereinsteiger-%28mwd%29-BW-72631/1445887933) · Aichtal, 72631, BW · seit 2026-12-07
 - [Lagermitarbeiter / Kommissionierer / Quereinsteiger (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Aichtal-Lagermitarbeiter-Kommissionierer-Quereinsteiger-%28mwd%29-BW-72631/1461466433) · Aichtal, 72631, BW · seit 2026-12-07
+- [Minijob / Aushilfe Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Minijob-Aushilfe-Backwaren-%28mwd%29-BW-70499/1465382633) · Stuttgart, 70499, BW · seit 2026-12-12
+- [Minijob / Aushilfe Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Heilbronn-Minijob-Aushilfe-Backwaren-%28mwd%29-BW-74078/1464605733) · Heilbronn, 74078, BW · seit 2026-12-12
 - [Minijob / Aushilfe Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Tamm-Minijob-Aushilfe-Backwaren-%28mwd%29-BW-71732/1460639433) · Tamm, 71732, BW · seit 2026-12-07
 - [Minijob / Aushilfe Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Bad-Rappenau-Minijob-Aushilfe-Backwaren-%28mwd%29-BW-74906/1446513433) · Bad Rappenau, 74906, BW · seit 2026-12-07
-- [Minijob / Aushilfe Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ludwigsburg-Minijob-Aushilfe-Backwaren-%28mwd%29-BW-71636/1460639333) · Ludwigsburg, 71636, BW · seit 2026-12-07
 - [Minijob / Aushilfe Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Remseck-am-Neckar-Minijob-Aushilfe-Backwaren-%28mwd%29-BW-71686/1461248533) · Remseck am Neckar, 71686, BW · seit 2026-12-07
 - [Minijob / Aushilfe Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Laichingen-Minijob-Aushilfe-Backwaren-%28mwd%29-BW-89150/1451143033) · Laichingen, 89150, BW · seit 2026-12-07
+- [Minijob / Aushilfe Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leinfelden-Echterdingen-Minijob-Aushilfe-Verkauf-%28mwd%29-BW-70771/1465033933) · Leinfelden-Echterdingen, 70771, BW · seit 2026-12-12
 - [Minijob / Aushilfe Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Laichingen-Minijob-Aushilfe-Verkauf-%28mwd%29-BW-89150/1451143833) · Laichingen, 89150, BW · seit 2026-12-07
 - [Minijob Lagermitarbeiter / Kommissionierer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Aichtal-Minijob-Lagermitarbeiter-Kommissionierer-%28mwd%29-BW-72631/1463051133) · Aichtal, 72631, BW · seit 2026-12-07
 - [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-70435/1463477033) · Stuttgart, 70435, BW · seit 2026-12-07
 - [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Fellbach-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-70736/1463480533) · Fellbach, 70736, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Bad-Rappenau-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-74906/1440012533) · Bad Rappenau, 74906, BW · seit 2026-12-12
 - [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Markgr%C3%B6ningen-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-71706/1440106333) · Markgröningen, 71706, BW · seit 2026-12-07
 - [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Neckartenzlingen-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-72654/1457165933) · Neckartenzlingen, 72654, BW · seit 2026-12-07
 - [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Filderstadt-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-70794/1391264233) · Filderstadt, 70794, BW · seit 2026-12-07
@@ -450,9 +458,11 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Waiblingen-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-71332/1455091633) · Waiblingen, 71332, BW · seit 2026-12-07
 - [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Bad-Cannstatt-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-70376/1457154733) · Stuttgart-Bad Cannstatt, 70376, BW · seit 2026-12-07
 - [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Steinenbronn-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-71144/1460922533) · Steinenbronn, 71144, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Murr-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-71711/1438978933) · Murr, 71711, BW · seit 2026-12-12
 - [Mitarbeiter Warenverräumung (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kernen-im-Remstal-Mitarbeiter-Warenverr%C3%A4umung-%28mwd%29-BW-71394/1425148533) · Kernen im Remstal, 71394, BW · seit 2026-12-07
 - [Mitarbeiter Warenverräumung Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Laichingen-Mitarbeiter-Warenverr%C3%A4umung-Backwaren-%28mwd%29-BW-89150/1451144233) · Laichingen, 89150, BW · seit 2026-12-07
 - [Mitarbeiter Warenverräumung Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Remseck-am-Neckar-Mitarbeiter-Warenverr%C3%A4umung-Backwaren-%28mwd%29-BW-71686/1452191933) · Remseck am Neckar, 71686, BW · seit 2026-12-07
+- [Mitarbeiter Warenverräumung Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Mitarbeiter-Warenverr%C3%A4umung-Backwaren-%28mwd%29-BW-70192/1465032133) · Stuttgart, 70192, BW · seit 2026-12-12
 - [Mitarbeiter Warenverräumung Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Gaildorf-Mitarbeiter-Warenverr%C3%A4umung-Backwaren-%28mwd%29-BW-74405/1412175433) · Gaildorf, 74405, BW · seit 2026-12-07
 - [Mitarbeiter Warenverräumung Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wolfschlugen-Mitarbeiter-Warenverr%C3%A4umung-Backwaren-%28mwd%29-BW-72649/1434441133) · Wolfschlugen, 72649, BW · seit 2026-12-07
 - [Mitarbeiter Warenverräumung Backwaren (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/KirchheimTeck-Mitarbeiter-Warenverr%C3%A4umung-Backwaren-%28mwd%29-BW-73230/1442266233) · Kirchheim/Teck, 73230, BW · seit 2026-12-07
@@ -482,16 +492,17 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Gm%C3%BCnd-Studentenjob-Verkauf-%28mwd%29-BW-73529/1456951833) · Schwäbisch Gmünd, 73529, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leutenbach-Studentenjob-Verkauf-%28mwd%29-BW-71397/1458398233) · Leutenbach, 71397, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wernau-Studentenjob-Verkauf-%28mwd%29-BW-73249/1403393733) · Wernau, 73249, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leonberg-Studentenjob-Verkauf-%28mwd%29-BW-71229/1463903733) · Leonberg, 71229, BW · seit 2026-12-12
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Oberboihingen-Studentenjob-Verkauf-%28mwd%29-BW-72644/1421791533) · Oberboihingen, 72644, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Studentenjob-Verkauf-%28mwd%29-BW-70173/1461456933) · Stuttgart, 70173, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Remshalden-Studentenjob-Verkauf-%28mwd%29-BW-73630/1457092233) · Remshalden, 73630, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Wolfschlugen-Studentenjob-Verkauf-%28mwd%29-BW-72649/1405990033) · Wolfschlugen, 72649, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kornwestheim-Studentenjob-Verkauf-%28mwd%29-BW-70806/1458504133) · Kornwestheim, 70806, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Waiblingen-Studentenjob-Verkauf-%28mwd%29-BW-71332/1455046533) · Waiblingen, 71332, BW · seit 2026-12-07
-- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leingarten-Studentenjob-Verkauf-%28mwd%29-BW-74211/1408761533) · Leingarten, 74211, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%B6glingen-Studentenjob-Verkauf-%28mwd%29-BW-71696/1458396933) · Möglingen, 71696, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Studentenjob-Verkauf-%28mwd%29-BW-70565/1461458833) · Stuttgart, 70565, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Welzheim-Studentenjob-Verkauf-%28mwd%29-BW-73642/1456952633) · Welzheim, 73642, BW · seit 2026-12-07
+- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Murr-Studentenjob-Verkauf-%28mwd%29-BW-71711/1449410533) · Murr, 71711, BW · seit 2026-12-12
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Hemmingen-Studentenjob-Verkauf-%28mwd%29-BW-71282/1458504933) · Hemmingen, 71282, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leinfelden-Echterdingen-Studentenjob-Verkauf-%28mwd%29-BW-70771/1457119633) · Leinfelden-Echterdingen, 70771, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leinfelden-Echterdingen-Studentenjob-Verkauf-%28mwd%29-BW-70771/1454656333) · Leinfelden-Echterdingen, 70771, BW · seit 2026-12-07
@@ -501,7 +512,6 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Fellbach-Studentenjob-Verkauf-%28mwd%29-BW-70736/1453875133) · Fellbach, 70736, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Weinstadt-Studentenjob-Verkauf-%28mwd%29-BW-71384/1455049733) · Weinstadt, 71384, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Studentenjob-Verkauf-%28mwd%29-BW-70435/1463481633) · Stuttgart, 70435, BW · seit 2026-12-07
-- [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/G%C3%B6ppingen-Studentenjob-Verkauf-%28mwd%29-BW-73037/1390019033) · Göppingen, 73037, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Hall-Studentenjob-Verkauf-%28mwd%29-BW-74523/1456948733) · Schwäbisch Hall, 74523, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Kernen-im-Remstal-Studentenjob-Verkauf-%28mwd%29-BW-71394/1455043333) · Kernen im Remstal, 71394, BW · seit 2026-12-07
 - [Studentenjob Verkauf (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Schw%C3%A4bisch-Gm%C3%BCnd-Studentenjob-Verkauf-%28mwd%29-BW-73529/1457092833) · Schwäbisch Gmünd, 73529, BW · seit 2026-12-07
@@ -520,18 +530,17 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Verk%C3%A4ufer-%28mwd%29-BW-70178/1461439433) · Stuttgart, 70178, BW · seit 2026-12-07
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Vaihingen-Verk%C3%A4ufer-%28mwd%29-BW-70563/1462939533) · Stuttgart-Vaihingen, 70563, BW · seit 2026-12-07
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Vaihingen-an-der-Enz-Verk%C3%A4ufer-%28mwd%29-BW-71665/1444845833) · Vaihingen an der Enz, 71665, BW · seit 2026-12-07
-- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Maulbronn-Verk%C3%A4ufer-%28mwd%29-BW-75433/1457516833) · Maulbronn, 75433, BW · seit 2026-12-07
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ludwigsburg-Verk%C3%A4ufer-%28mwd%29-BW-71634/1431966533) · Ludwigsburg, 71634, BW · seit 2026-12-07
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Pliezhausen-Verk%C3%A4ufer-%28mwd%29-BW-72124/1429627333) · Pliezhausen, 72124, BW · seit 2026-12-07
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Leinfelden-Echterdingen-Verk%C3%A4ufer-%28mwd%29-BW-70771/1457119433) · Leinfelden-Echterdingen, 70771, BW · seit 2026-12-07
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Bietigheim-Bissingen-Verk%C3%A4ufer-%28mwd%29-BW-74321/1444841533) · Bietigheim-Bissingen, 74321, BW · seit 2026-12-07
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Oberboihingen-Verk%C3%A4ufer-%28mwd%29-BW-72644/1421777533) · Oberboihingen, 72644, BW · seit 2026-12-07
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-West-Verk%C3%A4ufer-%28mwd%29-BW-70197/1462981333) · Stuttgart-West, 70197, BW · seit 2026-12-07
+- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Murr-Verk%C3%A4ufer-%28mwd%29-BW-71711/1460638633) · Murr, 71711, BW · seit 2026-12-12
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Steinenbronn-Verk%C3%A4ufer-%28mwd%29-BW-71144/1434653633) · Steinenbronn, 71144, BW · seit 2026-12-07
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%B6gglingen-Verk%C3%A4ufer-%28mwd%29-BW-73563/1452948333) · Mögglingen, 73563, BW · seit 2026-12-07
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Stuttgart-Verk%C3%A4ufer-%28mwd%29-BW-70469/1455007933) · Stuttgart, 70469, BW · seit 2026-12-07
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Ditzingen-Verk%C3%A4ufer-%28mwd%29-BW-71254/1458510233) · Ditzingen, 71254, BW · seit 2026-12-07
-- [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/M%C3%BChlacker-Verk%C3%A4ufer-%28mwd%29-BW-75417/1460658333) · Mühlacker, 75417, BW · seit 2026-12-07
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Gaildorf-Verk%C3%A4ufer-%28mwd%29-BW-74405/1428192133) · Gaildorf, 74405, BW · seit 2026-12-07
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Salach-Verk%C3%A4ufer-%28mwd%29-BW-73084/1443625033) · Salach, 73084, BW · seit 2026-12-07
 - [Verkäufer (m/w/d)](https://jobs.aldi-sued.de/Karriere/job/Winnenden-Verk%C3%A4ufer-%28mwd%29-BW-71364/1440076233) · Winnenden, 71364, BW · seit 2026-12-07
@@ -739,6 +748,7 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Praktikum Konzeption eines Kostengünstigen Touch-Sensors](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-konzeption-eines-kostenguenstigen-touch-sensors-sf58437) · Waiblingen DE · seit 2026-11-22
 - [Praktikum Konzeptionelle Vorentwicklung Antriebe](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-konzeptionelle-vorentwicklung-antriebe-sf58490) · Waiblingen DE · seit 2026-11-22
 - [Praktikum Markenwelt und Besucherservice](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-markenwelt-und-besucherservice-sf56477) · Waiblingen DE · seit 2026-11-08
+- [Praktikum Marketing Automation](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-marketing-automation-sf58678) · Waiblingen DE · seit 2026-12-12
 - [Praktikum Messsystemanalyse Zündsysteme - Stabilität & Messprozessfähigkeit](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-messsystemanalyse-zuendsysteme-stabilitaet-and-messprozessfaehigkeit-sf57974) · Waiblingen DE · seit 2026-11-22
 - [Praktikum Modellierung realer Materialeigenschaften für die Simulation von E-Motoren](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-modellierung-realer-materialeigenschaften-fuer-die-simulation-von-e-motoren-sf53214) · Waiblingen DE · seit 2026-11-08
 - [Praktikum Modellierung von Lithium-Ionen-Hochleistungszellen](https://corporate.stihl.de/de/karriere/stellenangebote/job-details/praktikum-modellierung-von-lithium-ionen-hochleistungszellen-sf54485) · Waiblingen DE · seit 2026-11-08
@@ -1119,6 +1129,8 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Hauswirtschaftlichen Mitarbeiter (m/w/d) für die Kühlkommissionierung mit 39,0 Stunden pro Woche](https://rems-murr-jobs.de/job/hauswirtschaftlichen-mitarbeiter-mwd-fuer-die-kuehlkommissionierung-mit-390-stunden-pro-woche-1812328) · 71394 Kernen im Remstal Baden-Württemberg DE · seit 2026-12-10
 - [Heilerziehungspfleger (m/w/d) oder Pflegefachkraft (m/w/d) im Wohnverbund Lorch in Teilzeit](https://rems-murr-jobs.de/job/heilerziehungspfleger-mwd-oder-pflegefachkraft-mwd-im-wohnverbund-lorch-teilzeit-1809573) · 73547 Lorch Baden-Württemberg DE · seit 2026-12-04
 - [Heilerziehungspfleger (m/w/d) oder Pädagogische Fachkraft (m/w/d) in Voll- oder Teilzeit](https://rems-murr-jobs.de/job/heilerziehungspfleger-mwd-oder-paedagogische-fachkraft-mwd-voll-oder-teilzeit-1811524) · 73547 Lorch Baden-Württemberg DE · seit 2026-11-22
+- [Im Beruflichen Ausbildungszentrum (BAZ) Esslingen suchen wir ab sofort: einen pädagogischen Mitarbeiter, päd. Lehrkraft (m/w/d) im Bereich Küche als Honorarmitarbeiter bzw.  freier Mitarbeiter (m/w/d)](https://neckarfilsjobs.de/job/im-beruflichen-ausbildungszentrum-baz-esslingen-suchen-wir-ab-sofort-einen-paedagogischen-1806974) · 73728 Esslingen am Neckar Baden-Württemberg DE · seit 2026-12-12
+- [Im Beruflichen Ausbildungszentrum (BAZ) Esslingen suchen wir im Bereich Metall/ Handwerk Honorarmitarbeiter (m/w/d) bzw.  freier Mitarbeiter (m/w/d)](https://neckarfilsjobs.de/job/im-beruflichen-ausbildungszentrum-baz-esslingen-suchen-wir-im-bereich-metall-handwerk-1812378) · 73728 Esslingen am Neckar Baden-Württemberg DE · seit 2026-12-12
 - [Logopäde (m/w/d) in der Interdisziplinären Frühförderung](https://rems-murr-jobs.de/job/logopaede-mwd-der-interdisziplinaeren-fruehfoerderung-1811695) · 71364 Winnenden Baden-Württemberg DE · seit 2026-11-24
 - [Medizinische Fachangestellte (m/w/d) in Voll- oder Teilzeit](https://rems-murr-jobs.de/job/medizinische-fachangestellte-mwd-voll-oder-teilzeit-1811738) · 71394 Kernen im Remstal Baden-Württemberg DE · seit 2026-11-25
 - [Minijobber (m/w/d) auf dem Pferdehof der Remstal Werkstätten in Kernen](https://rems-murr-jobs.de/job/minijobber-mwd-auf-dem-pferdehof-der-remstal-werkstaetten-kernen-1811956) · 71394 Kernen im Remstal Baden-Württemberg DE · seit 2026-11-30
@@ -2880,6 +2892,8 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Ingenieur Elektrotechnik und GVEFK im technischen Facility Management (w/m/d)](https://jobs.lidl.de/jobs/ingenieur-elektrotechnik-und-gvefk-im-technischen-facility-management-w-m-d-bad-wimpfen-693435) · 74206 Bad Wimpfen DE · seit 2026-11-22
 - [Junior Analyst - Betriebskostenabrechnung (m/w/d)](https://jobs.lidl.de/jobs/junior-analyst-betriebskostenabrechnung-m-w-d-bad-wimpfen-778278) · 74206 Bad Wimpfen DE · seit 2026-12-08
 - [Sachbearbeiter Betriebskostenabrechnung (m/w/d)](https://jobs.lidl.de/jobs/sachbearbeiter-betriebskostenabrechnung-m-w-d-bad-wimpfen-751352) · 74206 Bad Wimpfen DE · seit 2026-11-22
+- [Sachbearbeiter Immobilien (m/w/d)](https://jobs.lidl.de/jobs/sachbearbeiter-immobilien-m-w-d-waldenburg-780589) · 74638 Waldenburg DE · seit 2026-12-12
+- [Sachbearbeiter Immobilien (m/w/d)](https://jobs.lidl.de/jobs/sachbearbeiter-immobilien-m-w-d-bad-wimpfen-780818) · 74206 Bad Wimpfen DE · seit 2026-12-12
 - [Senior Projektleiter Industriebau (m/w/d)](https://jobs.lidl.de/jobs/senior-projektleiter-industriebau-m-w-d-bad-wimpfen-741051) · 74206 Bad Wimpfen DE · seit 2026-11-27
 
 ### Lidl International Services
@@ -2919,6 +2933,7 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Controller Einkauf & Services (m/w/d)](https://jobs.lidl.de/jobs/controller-einkauf-amp-services-m-w-d-neckarsulm-777814) · 74167 Neckarsulm DE · seit 2026-12-04
 - [Controller International - Schwerpunkt Personal (m/w/d)](https://jobs.lidl.de/jobs/controller-international-schwerpunkt-personal-m-w-d-neckarsulm-748717) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Controller Logistik & Supply Chain (m/w/d)](https://jobs.lidl.de/jobs/controller-logistik-amp-supply-chain-m-w-d-neckarsulm-752867) · 74167 Neckarsulm DE · seit 2026-11-22
+- [Data Analyst Marketing (m/w/d)](https://jobs.lidl.de/jobs/data-analyst-marketing-m-w-d-neckarsulm-744539) · 74172 Neckarsulm DE · seit 2026-12-12
 - [Duales Studium BWL - Digital Commerce Management 2027](https://jobs.lidl.de/jobs/duales-studium-bwl-digital-commerce-management-2027-neckarsulm-690751) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Duales Studium BWL - Handelsmanagement / International Retail Management - Bereich Einkauf 2027](https://jobs.lidl.de/jobs/duales-studium-bwl-handelsmanagement-international-retail-management-bereich-einkauf-2027-neckarsulm-690848) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Duales Studium BWL - Handelsmanagement / International Retail Management 2027](https://jobs.lidl.de/jobs/duales-studium-bwl-handelsmanagement-international-retail-management-2027-neckarsulm-690768) · 74167 Neckarsulm DE · seit 2026-11-22
@@ -3019,6 +3034,7 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Senior HR Business Partner (m/w/d)](https://jobs.lidl.de/jobs/senior-hr-business-partner-m-w-d-neckarsulm-775275) · 74167 Neckarsulm DE · seit 2026-12-12
 - [Senior IT- und Projektcontroller (m/w/d)](https://jobs.lidl.de/jobs/senior-it-und-projektcontroller-m-w-d-neckarsulm-772725) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Senior Lead Wholesale-Verhandlungen & MVNO-Partnerschaften (m/w/d)](https://jobs.lidl.de/jobs/senior-lead-wholesale-verhandlungen-amp-mvno-partnerschaften-m-w-d-neckarsulm-730591) · 74172 Neckarsulm DE · seit 2026-11-22
+- [Senior Management Consultant / Inhouse Berater (m/w/d)](https://jobs.lidl.de/jobs/senior-management-consultant-inhouse-berater-m-w-d-neckarsulm-780604) · 74167 Neckarsulm DE · seit 2026-12-12
 - [Senior Manager Strategisches Portfoliomanagement (m/w/d)](https://jobs.lidl.de/jobs/senior-manager-strategisches-portfoliomanagement-m-w-d-neckarsulm-780269) · 74167 Neckarsulm DE · seit 2026-12-12
 - [Senior Prozessmanager Digitale Transformation Obst & Gemüse (m/w/d)](https://jobs.lidl.de/jobs/senior-prozessmanager-digitale-transformation-obst-amp-gemuese-m-w-d-neckarsulm-745924) · 74167 Neckarsulm DE · seit 2026-11-22
 - [Specialist HR Administration / SAP SuccessFactors International (m/w/d)](https://jobs.lidl.de/jobs/specialist-hr-administration-sap-successfactors-international-m-w-d-neckarsulm-754328) · 74167 Neckarsulm DE · seit 2026-11-22
@@ -3876,6 +3892,7 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Ausbildung Kaufmann im Einzelhandel / Verkäufer 2027 (m/w/d)](https://jobs.lidl.de/jobs/ausbildung-kaufmann-im-einzelhandel-verkaeufer-2027-m-w-d-heilbronn-747158) · 74074 Heilbronn DE · seit 2026-11-22
 - [Ausbildung Kaufmann im Einzelhandel / Verkäufer 2027 (m/w/d)](https://jobs.lidl.de/jobs/ausbildung-kaufmann-im-einzelhandel-verkaeufer-2027-m-w-d-heilbronn-758685) · 74078 Heilbronn DE · seit 2026-11-22
 - [Ausbildung Kaufmann im Einzelhandel / Verkäufer 2027 (m/w/d)](https://jobs.lidl.de/jobs/ausbildung-kaufmann-im-einzelhandel-verkaeufer-2027-m-w-d-pfedelbach-767083) · 74629 Pfedelbach DE · seit 2026-11-22
+- [Ausbildung Kaufmann im Einzelhandel / Verkäufer 2027 (m/w/d)](https://jobs.lidl.de/jobs/ausbildung-kaufmann-im-einzelhandel-verkaeufer-2027-m-w-d-heilbronn-747148) · 74081 Heilbronn DE · seit 2026-12-12
 - [Ausbildung Kaufmann im Einzelhandel / Verkäufer 2027 (m/w/d)](https://jobs.lidl.de/jobs/ausbildung-kaufmann-im-einzelhandel-verkaeufer-2027-m-w-d-backnang-767339) · 71522 Backnang DE · seit 2026-11-22
 - [Ausbildung Kaufmann im Einzelhandel / Verkäufer 2027 (m/w/d)](https://jobs.lidl.de/jobs/ausbildung-kaufmann-im-einzelhandel-verkaeufer-2027-m-w-d-kornwestheim-767098) · 70806 Kornwestheim DE · seit 2026-11-22
 - [Ausbildung Kaufmann im Einzelhandel / Verkäufer 2027 (m/w/d)](https://jobs.lidl.de/jobs/ausbildung-kaufmann-im-einzelhandel-verkaeufer-2027-m-w-d-untergruppenbach-758700) · 74199 Untergruppenbach DE · seit 2026-11-22
@@ -4187,12 +4204,14 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 
 ### MAHLE
 
+- [Abschlussarbeit Leistungselektronikentwicklung für Wireless Charging 22kW+ (m/w/d)](https://careers.mahle.com/job/Stuttgart-Abschlussarbeit-Leistungselektronikentwicklung-f%C3%BCr-Wireless-Charging-22kW%2B-%28mwd%29-70376/1439066233) · Stuttgart, DE, 70376 · seit 2026-12-12
 - [Abschlussarbeit Produktentwicklung - Elektrik/Elektronik (m/w/d)](https://careers.mahle.com/job/Stuttgart-Abschlussarbeit-Produktentwicklung-ElektrikElektronik-%28mwd%29-70469/1449832233) · Stuttgart, DE, 70469 · seit 2026-11-18
 - [Ausbildung: Industriemechaniker (m/w/d) 2027](https://careers.mahle.com/job/M%C3%BChlacker-Ausbildung-Industriemechaniker-%28mwd%29-2027-75417/1419092633) · Mühlacker, DE, 75417 · seit 2026-11-08
 - [Ausbildung: Industriemechaniker (m/w/d) 2027](https://careers.mahle.com/job/Markgr%C3%B6ningen-Ausbildung-Industriemechaniker-%28mwd%29-2027-71706/1405005433) · Markgröningen, DE, 71706 · seit 2026-11-18
 - [Ausbildung: Kaufleute für Digitalisierungsmanagement 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Ausbildung-Kaufleute-f%C3%BCr-Digitalisierungsmanagement-2027-%28mwd%29-70376/1388380133) · Stuttgart, DE, 70376 · seit 2026-12-07
 - [Ausbildung: Mechatroniker (m/w/d) 2027](https://careers.mahle.com/job/M%C3%BChlacker-Ausbildung-Mechatroniker-%28mwd%29-2027-75417/1419090033) · Mühlacker, DE, 75417 · seit 2026-11-08
 - [Ausbildung: Technischer Produktdesigner 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Ausbildung-Technischer-Produktdesigner-2027-%28mwd%29-70376/1388328633) · Stuttgart, DE, 70376 · seit 2026-11-19
+- [Doktorand Gesamtfahrzeugsimulation für Heavy-Duty- und Off-Highway-Anwendungen (m/w/d)](https://careers.mahle.com/job/Stuttgart-Doktorand-Gesamtfahrzeugsimulation-f%C3%BCr-Heavy-Duty-und-Off-Highway-Anwendungen-%28mwd%29-70376/1457871633) · Stuttgart, DE, 70376 · seit 2026-12-12
 - [Duales Studium: Allgemeines Wirtschaftsingenieurwesen 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Duales-Studium-Allgemeines-Wirtschaftsingenieurwesen-2027-%28mwd%29-70376/1388265633) · Stuttgart, DE, 70376 · seit 2026-12-01
 - [Duales Studium: Elektrotechnik und Informationstechnik - Elektronik 2027 (m/w/d)](https://careers.mahle.com/job/Stuttgart-Duales-Studium-Elektrotechnik-und-Informationstechnik-Elektronik-2027-%28mwd%29-70376/1388653833) · Stuttgart, DE, 70376 · seit 2026-12-01
 - [Kooperatives Studium (m/w/d): Mechatronik Plus 2027](https://careers.mahle.com/job/M%C3%BChlacker-Kooperatives-Studium-%28mwd%29-Mechatronik-Plus-2027-75417/1419093733) · Mühlacker, DE, 75417 · seit 2026-11-08
@@ -4200,17 +4219,24 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Leitung Entgeltabrechnung und betriebliche Altersversorgung (m/w/d)](https://careers.mahle.com/job/Stuttgart-Leitung-Entgeltabrechnung-und-betriebliche-Altersversorgung-%28mwd%29-70469/1464270433) · Stuttgart, DE, 70469 · seit 2026-12-09
 - [Praktikum Agentic A.I. im Software Development Lifecycle im Bereich Thermomanagement (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Agentic-A_I_-im-Software-Development-Lifecycle-im-Bereich-Thermomanagement-%28mwd%29-70469/1440350833) · Stuttgart, DE, 70469 · seit 2026-11-20
 - [Praktikum AI & Machine Learning für Automotive-Softwareprodukte (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-AI-&-Machine-Learning-f%C3%BCr-Automotive-Softwareprodukte-%28mwd%29-70469/1440350933) · Stuttgart, DE, 70469 · seit 2026-11-20
+- [Praktikum Business Development / Unternehmensstrategie (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Business-Development-Unternehmensstrategie-%28mwd%29-70376/1439073333) · Stuttgart, DE, 70376 · seit 2026-12-12
 - [Praktikum Business Development Industrial & Special Solutions (non-automotive) (m/w/d)](https://careers.mahle.com/job/Kornwestheim-Praktikum-Business-Development-Industrial-&-Special-Solutions-%28non-automotive%29-%28mwd%29-70806/1453928133) · Kornwestheim, DE, 70806 · seit 2026-11-08
 - [Praktikum Corporate Research - Zukunftstechnologien für Antriebsstrang und Fahrzeugsysteme (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Corporate-Research-Zukunftstechnologien-f%C3%BCr-Antriebsstrang-und-Fahrzeugsysteme-%28mwd%29-70376/1439077033) · Stuttgart, DE, 70376 · seit 2026-11-23
 - [Praktikum datengetriebene & KI-unterstützte Batteriemodellierung & -simulation (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-datengetriebene-&-KI-unterst%C3%BCtzte-Batteriemodellierung-&-simulation-%28mwd%29-70469/1439590533) · Stuttgart, DE, 70469 · seit 2026-11-20
 - [Praktikum Energie-, Facility-, Bauprojektmanagement (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Energie-%2C-Facility-%2C-Bauprojektmanagement-%28mwd%29-70376/1439064233) · Stuttgart, DE, 70376 · seit 2026-12-05
+- [Praktikum Engagement & Belonging (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Engagement-&-Belonging-%28mwd%29-70376/1439068533) · Stuttgart, DE, 70376 · seit 2026-12-12
 - [Praktikum Global SSC Talent Management - Learning Services (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Global-SSC-Talent-Management-Learning-Services-%28mwd%29-70376/1442387233) · Stuttgart, DE, 70376 · seit 2026-12-03
+- [Praktikum Hardware-Entwicklung, Validierung und Simulation, Wireless Charging 22kW+  (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Hardware-Entwicklung%2C-Validierung-und-Simulation%2C-Wireless-Charging-22kW%2B-%28mwd%29-70376/1439050533) · Stuttgart, DE, 70376 · seit 2026-12-12
+- [Praktikum im Rahmen einer kaufmännischen Umschulungsmaßnahme (praktischer Teil) m/w/d](https://careers.mahle.com/job/Stuttgart-Praktikum-im-Rahmen-einer-kaufm%C3%A4nnischen-Umschulungsma%C3%9Fnahme-%28praktischer-Teil%29-mwd-70376/860125001) · Stuttgart, DE, 70376 · seit 2026-12-12
 - [Praktikum Konzerndatenschutz (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Konzerndatenschutz-%28mwd%29-70376/1453449433) · Stuttgart, DE, 70376 · seit 2026-12-06
+- [Praktikum Machine Learning für energieeffiziente Fahrzeugregelung und Thermomanagement (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Machine-Learning-f%C3%BCr-energieeffiziente-Fahrzeugregelung-und-Thermomanagement-%28mwd%29-70469/1448932633) · Stuttgart, DE, 70469 · seit 2026-12-12
 - [Praktikum Markt- und Wettbewerbsbeobachtung (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Markt-und-Wettbewerbsbeobachtung-%28mwd%29-70376/1440980033) · Stuttgart, DE, 70376 · seit 2026-11-20
 - [Praktikum Metallographie im Zentralen Werkstofflabor (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Metallographie-im-Zentralen-Werkstofflabor-%28mwd%29-70376/1450317633) · Stuttgart, DE, 70376 · seit 2026-11-18
 - [Praktikum Personalbetreuung Stuttgart (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Personalbetreuung-Stuttgart-%28mwd%29-70376/1442635633) · Stuttgart, DE, 70376 · seit 2026-11-21
 - [Praktikum Produktentwicklung - Elektrik/Elektronik (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Produktentwicklung-ElektrikElektronik-%28mwd%29-70469/1449831233) · Stuttgart, DE, 70469 · seit 2026-11-18
+- [Praktikum Produktmanagement (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Produktmanagement-%28mwd%29-70469/1441853233) · Stuttgart, DE, 70469 · seit 2026-12-12
 - [Praktikum Qualitätsmanagement (m/w/d)](https://careers.mahle.com/job/Fellbach-Praktikum-Qualit%C3%A4tsmanagement-%28mwd%29-70736/1444435833) · Fellbach, DE, 70736 · seit 2026-11-08
+- [Praktikum Revision - Corporate Internal Audit Europe (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Revision-Corporate-Internal-Audit-Europe-%28mwd%29-70376/1439049533) · Stuttgart, DE, 70376 · seit 2026-12-12
 - [Praktikum Simulation Thermomanagement von Elektrofahrzeugen (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Simulation-Thermomanagement-von-Elektrofahrzeugen-%28mwd%29-70469/1439591033) · Stuttgart, DE, 70469 · seit 2026-11-20
 - [Praktikum Trend Scouting für Zukunftstechnologien im Automotive- und Non-Automotive-Umfeld (m/w/d)](https://careers.mahle.com/job/Stuttgart-Praktikum-Trend-Scouting-f%C3%BCr-Zukunftstechnologien-im-Automotive-und-Non-Automotive-Umfeld-%28mwd%29-70376/1439062033) · Stuttgart, DE, 70376 · seit 2026-11-20
 - [Schulpraktikum Mühlacker 2027 - Schwerpunkt technisch/gewerbliche Berufsausbildung (m/w/d)](https://careers.mahle.com/job/M%C3%BChlacker-Schulpraktikum-M%C3%BChlacker-2027-Schwerpunkt-technischgewerbliche-Berufsausbildung-%28mwd%29-75417/1419093233) · Mühlacker, DE, 75417 · seit 2026-11-08
@@ -5142,7 +5168,7 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Pflegedienstleiter*in (m/w/d)](https://neckarfilsjobs.de/job/pflegedienstleiterin-mwd-1810529) · 73312 Geislingen an der Steige Baden-Württemberg DE · seit 2026-12-04
 - [Pflegefachkraft* (m/w/d)](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-1811607) · 71155 Altdorf Baden-Württemberg DE · seit 2026-12-04
 - [Pflegefachkraft* (m/w/d)](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-1810994) · 72 Tübingen Baden-Württemberg DE · seit 2026-12-04
-- [Pflegefachkraft* (m/w/d)](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-1746953) · 71287 Weissach Baden-Württemberg DE · seit 2026-12-04
+- [Pflegefachkraft* (m/w/d)](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-1746953) · 71287 Weissach Baden-Württemberg DE · seit 2026-12-12
 - [Pflegefachkraft* (m/w/d)](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-1811551) · 72525 Münsingen Baden-Württemberg DE · seit 2026-12-04
 - [Pflegefachkraft* (m/w/d)](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-1810528) · 72119 Ammerbuch Baden-Württemberg DE · seit 2026-12-04
 - [Pflegefachkraft* (m/w/d) in Psychiatrie und Psychotherapie](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-psychiatrie-und-psychotherapie-1800494) · 72622 Nürtingen Baden-Württemberg DE · seit 2026-12-04
@@ -5487,6 +5513,8 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Akademisch qualifizierte Pflegefachperson (AQP) innerhalb des stationären Settings am Standort Gerokstraße](https://neckarfilsjobs.de/job/akademisch-qualifizierte-pflegefachperson-aqp-innerhalb-des-stationaeren-settings-am-standort-1811834) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Akademisch qualifizierte Pflegefachperson (AQP) innerhalb des stationären Settings am Standort Hohenheimer Straße](https://neckarfilsjobs.de/job/akademisch-qualifizierte-pflegefachperson-aqp-innerhalb-des-stationaeren-settings-am-standort-1811829) · 70184 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Akademisch qualifizierte Pflegefachperson mit zweijähriger Berufserfahrung (AQP+) am Standort Burgholzhof (m/w/d)](https://neckarfilsjobs.de/job/akademisch-qualifizierte-pflegefachperson-mit-zweijaehriger-berufserfahrung-aqp-am-standort-1812102) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-10
+- [Anlagenbuchhalter (m/w/d)](https://neckarfilsjobs.de/job/anlagenbuchhalter-mwd-1807020) · 72762 Reutlingen Baden-Württemberg DE · seit 2026-12-12
+- [Anästhesietechnischen Assistenten (m/w/d) oder Gesundheits- und Krankenpfleger (m/w/d)](https://neckarfilsjobs.de/job/anaesthesietechnischen-assistenten-mwd-oder-gesundheits-und-krankenpfleger-mwd-1798598) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
 - [Application Manager Digitalisierungs-Plattformen (m/w/d)](https://neckarfilsjobs.de/job/application-manager-digitalisierungs-plattformen-mwd-1811411) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Application Manager Medizinische Portale & Cloud-Systeme (m/w/d)](https://neckarfilsjobs.de/job/application-manager-medizinische-portale-cloud-systeme-mwd-1811378) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Applikationsmanager (m/w/d) Krankenhausinformationssystem](https://neckarfilsjobs.de/job/applikationsmanager-mwd-krankenhausinformationssystem-1811415) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
@@ -5496,22 +5524,26 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Applikationsmanager (m/w/d) SAP Basis](https://neckarfilsjobs.de/job/applikationsmanager-mwd-sap-basis-1811358) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Arbeitsvorbereitung / Prozessplanung (m/w/d) im Rohbau](https://neckarfilsjobs.de/job/arbeitsvorbereitung-prozessplanung-mwd-im-rohbau-1811487) · 70567 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Architekt:in (m/w/d) mit Schwerpunkt Ausführungsplanung - Standort Stuttgart](https://neckarfilsjobs.de/job/architektin-mwd-mit-schwerpunkt-ausfuehrungsplanung-standort-stuttgart-1812074) · 70567 Stuttgart Baden-Württemberg DE · seit 2026-12-10
+- [Arzt (m/w/d) in fortgeschrittener Weiterbildung Innere Medizin und Gastroenterologie](https://neckarfilsjobs.de/job/arzt-mwd-fortgeschrittener-weiterbildung-innere-medizin-und-gastroenterologie-1798662) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
 - [Assistenz (m/w/d) der Bereichsleitung Wohnen & Pflege](https://neckarfilsjobs.de/job/assistenz-mwd-der-bereichsleitung-wohnen-pflege-1811841) · 71065 Sindelfingen Baden-Württemberg DE · seit 2026-12-10
 - [Assistenz (m/w/d) der Gastronomieleitung](https://neckarfilsjobs.de/job/assistenz-mwd-der-gastronomieleitung-1811543) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Assistenzarzt (m/w/d) Allgemein- und Viszeralchirurgie](https://neckarfilsjobs.de/job/assistenzarzt-mwd-allgemein-und-viszeralchirurgie-1811453) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Assistenzarzt (m/w/d) Allgemeinmedizin / Unfallchirurgie / Innere Medizin für unser Zentrum für Alterstraumatologie](https://neckarfilsjobs.de/job/assistenzarzt-mwd-allgemeinmedizin-unfallchirurgie-innere-medizin-fuer-unser-zentrum-fuer-1811396) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Assistenzarzt (m/w/d) Allgemeinmedizin für unseren Weiterbildungsverbund Allgemeinmedizin Rems-Murr](https://neckarfilsjobs.de/job/assistenzarzt-mwd-allgemeinmedizin-fuer-unseren-weiterbildungsverbund-allgemeinmedizin-rems-murr-1807545) · 73614 Schorndorf Baden-Württemberg DE / 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
 - [Assistenzarzt (m/w/d) für die Herzchirurgie](https://neckarfilsjobs.de/job/assistenzarzt-mwd-fuer-die-herzchirurgie-1811374) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Assistenzarzt (m/w/d) in Weiterbildung - Unfallchirurgie und Orthopädie](https://neckarfilsjobs.de/job/assistenzarzt-mwd-weiterbildung-unfallchirurgie-und-orthopaedie-1811837) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-10
 - [Assistenzarzt (m/w/d) Innere Medizin / Hämatologie und Onkologie](https://neckarfilsjobs.de/job/assistenzarzt-mwd-innere-medizin-haematologie-und-onkologie-1811397) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Assistenzarzt (m/w/d) oder Facharzt (m/w/d) Pneumologie](https://neckarfilsjobs.de/job/assistenzarzt-mwd-oder-facharzt-mwd-pneumologie-1811452) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Assistenzarzt (m/w/d) zur Weiterbildung Orthopädie/Unfallchirurgie oder Spezielle Unfallchirurgie](https://neckarfilsjobs.de/job/assistenzarzt-mwd-zur-weiterbildung-orthopaedieunfallchirurgie-oder-spezielle-unfallchirurgie-1811449) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Assistenzarzt (m/w/w) in der Weiterbildung zum Facharzt (m/w/d) für Innere Medizin oder Allgemeinmedizin](https://neckarfilsjobs.de/job/assistenzarzt-mww-der-weiterbildung-zum-facharzt-mwd-fuer-innere-medizin-oder-allgemeinmedizin-1811450) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Assistenzarzt in Weiterbildung (m/w/d) - Radiologie](https://neckarfilsjobs.de/job/assistenzarzt-weiterbildung-mwd-radiologie-1808631) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
 - [Assistenzarzt oder Facharzt (m/w/d) für die Station Psychosomatische Medizin](https://neckarfilsjobs.de/job/assistenzarzt-oder-facharzt-mwd-fuer-die-station-psychosomatische-medizin-1811347) · 70184 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Auftragsverantwortlicher Produktion (w/m/d) - Laichingen](https://neckarfilsjobs.de/job/auftragsverantwortlicher-produktion-wmd-laichingen-1812055) · 89150 Laichingen Baden-Württemberg DE · seit 2026-12-12
 - [Ausbilder Baugeräteführer (m/w/d)](https://neckarfilsjobs.de/job/ausbilder-baugeraetefuehrer-mwd-1811749) · 73630 Remshalden Baden-Württemberg DE · seit 2026-12-10
 - [Azure Network Engineer (m/w/d)](https://neckarfilsjobs.de/job/azure-network-engineer-mwd-1810861) · 70565 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Bauleiter (m/w/d) Bauen im Bestand](https://neckarfilsjobs.de/job/bauleiter-mwd-bauen-im-bestand-1812011) · 70499 Stuttgart Baden-Württemberg DE / 90411 Nürnberg Bayern DE / 85055 Ingolstadt Bayern DE / 76131 Karlsruhe Baden-Württemberg DE · seit 2026-12-10
 - [BAULEITER (m/w/d) FERTIGTEILE](https://jobsinludwigsburg.de/job/bauleiter-mwd-fertigteile-1801959) · 04103 Leipzig Sachsen DE / 21079 Hamburg Hamburg DE / 33098 Paderborn Nordrhein-Westfalen DE / 70499 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [BAULEITER (m/w/d) FERTIGTEILE](https://neckarfilsjobs.de/job/bauleiter-mwd-fertigteile-1801959) · 04103 Leipzig Sachsen DE / 21079 Hamburg Hamburg DE / 33098 Paderborn Nordrhein-Westfalen DE / 70499 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Bauleiter (m/w/d) Schlüsselfertigbau](https://neckarfilsjobs.de/job/bauleiter-mwd-schluesselfertigbau-1812012) · 70499 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Bauleiter:in (m/w/d) Straßen- und Verkehrswegebau Reutlingen](https://neckarfilsjobs.de/job/bauleiterin-mwd-strassen-und-verkehrswegebau-reutlingen-1812287) · 72770 Reutlingen Baden-Württemberg DE · seit 2026-12-10
 - [Bautechniker/-in (m/w/d)](https://neckarfilsjobs.de/job/bautechniker-mwd-1812100) · 70176 Stuttgart Baden-Württemberg DE · seit 2026-12-10
@@ -5519,8 +5551,13 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Betreuungskraft (m/w/d) für die Kernzeitbetreuung und für die Betreuung im Mittagsband in der Pestalozzi-Schule](https://neckarfilsjobs.de/job/betreuungskraft-mwd-fuer-die-kernzeitbetreuung-und-fuer-die-betreuung-im-mittagsband-der-pestalozzi-1812229) · 70839 Gerlingen Baden-Württemberg DE · seit 2026-12-10
 - [Betreuungskraft - Haus Hasenberg (m/w/d)](https://neckarfilsjobs.de/job/betreuungskraft-haus-hasenberg-mwd-1812371) · 70197 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Betriebswirt/Sachbearbeiter für das Rechnungswesen (m/w/d)](https://neckarfilsjobs.de/job/betriebswirtsachbearbeiter-fuer-das-rechnungswesen-mwd-1812127) · 72555 Metzingen Baden-Württemberg DE · seit 2026-12-10
+- [BHKW- und Wärmepumpen-Spezialist (w/m/d)](https://neckarfilsjobs.de/job/bhkw-und-waermepumpen-spezialist-wmd-1812380) · 73730 Esslingen am Neckar Baden-Württemberg DE · seit 2026-12-12
 - [Business Development Manager - Performance Digital (m/f/d)](https://neckarfilsjobs.de/job/business-development-manager-performance-digital-mfd-1812009) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
+- [Cafeteria-Mitarbeiter*in (m/w/d)](https://neckarfilsjobs.de/job/cafeteria-mitarbeiterin-mwd-1811899) · 70174 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Cloud Architect- AWS (m/f/d)](https://neckarfilsjobs.de/job/cloud-architect-aws-mfd-1809766) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
+- [Commodity Manager - Contract Manufacturer HLA (m/f/d)](https://neckarfilsjobs.de/job/commodity-manager-contract-manufacturer-hla-mfd-1809761) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Community Health Nurse (m/w/d) im PORT Gesundheitszentrum Bosch Health Campus](https://neckarfilsjobs.de/job/community-health-nurse-mwd-im-port-gesundheitszentrum-bosch-health-campus-1811716) · 70184 Stuttgart Baden-Württemberg DE · seit 2026-12-10
+- [Digital ASIC Design Engineer (m/f/d)](https://neckarfilsjobs.de/job/digital-asic-design-engineer-mfd-1809764) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Direktorin / Direktor (m/w/d)](https://neckarfilsjobs.de/job/direktorin-direktor-mwd-1812172) · 70184 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Electronics Technician (Generalist) (m/f/d)](https://neckarfilsjobs.de/job/electronics-technician-generalist-mfd-1812249) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
 - [Elektriker bzw. Elektroniker (m/w/d) für DGUV-Prüfungen](https://neckarfilsjobs.de/job/elektriker-bzw-elektroniker-mwd-fuer-dguv-pruefungen-1811383) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
@@ -5531,31 +5568,48 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Elektrotechniker für Elektromontage (m/w/d)](https://neckarfilsjobs.de/job/elektrotechniker-fuer-elektromontage-mwd-1812106) · 74405 Gaildorf Baden-Württemberg DE · seit 2026-12-10
 - [Enterprise Application Administrator - Windows Plattform (m/w/x)](https://neckarfilsjobs.de/job/enterprise-application-administrator-windows-plattform-mwx-1810655) · 70567 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Entgeltabrechner / Payroll Specialist (m/w/d)](https://neckarfilsjobs.de/job/entgeltabrechner-payroll-specialist-mwd-1812016) · 74354 Besigheim Baden-Württemberg DE / 73463 Westhausen Baden-Württemberg DE · seit 2026-12-10
+- [Entwicklungsingenieur Elektronik / Hardware Engineer (m/w/d)](https://neckarfilsjobs.de/job/entwicklungsingenieur-elektronik-hardware-engineer-mwd-1810297) · 74354 Besigheim Baden-Württemberg DE · seit 2026-12-12
 - [Ergotherapeut (m/w/d) Abteilung für Geriatrie am Standort City](https://neckarfilsjobs.de/job/ergotherapeut-mwd-abteilung-fuer-geriatrie-am-standort-city-1811348) · 70184 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Ergotherapeut (m/w/d) für die Mobile Geriatrische Rehabilitation](https://neckarfilsjobs.de/job/ergotherapeut-mwd-fuer-die-mobile-geriatrische-rehabilitation-1811370) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Ergotherapeuten (m/w/d)](https://neckarfilsjobs.de/job/ergotherapeuten-mwd-1798669) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
+- [Examinierter Pflegehelfer (m/w/d) Stationär](https://neckarfilsjobs.de/job/examinierter-pflegehelfer-mwd-stationaer-1806819) · 70806 Kornwestheim Baden-Württemberg DE · seit 2026-12-12
+- [Expert Digital ASIC Design Engineer (m/f/d)](https://neckarfilsjobs.de/job/expert-digital-asic-design-engineer-mfd-1809767) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
+- [Expert:in Learning & Development (m/w/d)](https://neckarfilsjobs.de/job/expertin-learning-development-mwd-1811885) · 50679 Köln Nordrhein-Westfalen DE / 70372 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Expert:in Learning & Development (m/w/d)](https://rems-murr-jobs.de/job/expertin-learning-development-mwd-1811885) · 50679 Köln Nordrhein-Westfalen DE / 70372 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Experte (m/w/d) Bilanz- und Konzernbuchhaltung](https://neckarfilsjobs.de/job/experte-mwd-bilanz-und-konzernbuchhaltung-1809285) · 72762 Reutlingen Baden-Württemberg DE · seit 2026-12-12
 - [Exportsachbearbeiter (m/w/d) (z. B. Fremdsprachenkorrespondent, Industriekaufmann o. ä.) deutsch/englisch/französisch](https://neckarfilsjobs.de/job/exportsachbearbeiter-mwd-z-b-fremdsprachenkorrespondent-industriekaufmann-o-ae-1811717) · 70771 Leinfelden-Echterdingen Baden-Württemberg DE · seit 2026-12-10
 - [Fachangestellte (m/w/d) für Bäderbetriebe](https://neckarfilsjobs.de/job/fachangestellte-mwd-fuer-baederbetriebe-1810578) · 70839 Gerlingen Baden-Württemberg DE · seit 2026-12-12
 - [Facharzt (m/w/d) für Allgemeinmedizin / Innere Medizin in der hausärztlichen Zweigpraxis im PORT Gesundheitszentrum Bosch Health Campus RBK, Standort City](https://neckarfilsjobs.de/job/facharzt-mwd-fuer-allgemeinmedizin-innere-medizin-der-hausaerztlichen-zweigpraxis-im-port-1811345) · 70184 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Facharzt (m/w/d) für die Interdisziplinäre Notaufnahme](https://neckarfilsjobs.de/job/facharzt-mwd-fuer-die-interdisziplinaere-notaufnahme-1798660) · 71364 Winnenden Baden-Württemberg DE / 73614 Schorndorf Baden-Württemberg DE · seit 2026-12-12
+- [Facharzt (m/w/d) Orthopädie und Unfallchirurgie mit Perspektive auf die Ärztliche Leitung im MVZ](https://neckarfilsjobs.de/job/facharzt-mwd-orthopaedie-und-unfallchirurgie-mit-perspektive-auf-die-aerztliche-leitung-im-mvz-1798603) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
 - [Facharzt (m/w/d) und Assistenzarzt (m/w/d) Anästhesiologie](https://neckarfilsjobs.de/job/facharzt-mwd-und-assistenzarzt-mwd-anaesthesiologie-1811451) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Facharzt für Allgemein- und/oder Visceralchirurgie (m/w/d) MVZ](https://neckarfilsjobs.de/job/facharzt-fuer-allgemein-undoder-visceralchirurgie-mwd-mvz-1811355) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Fachbereichsleitung Qualitätssicherung (m/w/d)](https://neckarfilsjobs.de/job/fachbereichsleitung-qualitaetssicherung-mwd-1812098) · 70176 Stuttgart Baden-Württemberg DE · seit 2026-12-10
+- [Fachkraft für Arbeitssicherheit (m/w/d)](https://neckarfilsjobs.de/job/fachkraft-fuer-arbeitssicherheit-mwd-1812379) · 73230 Kirchheim unter Teck Baden-Württemberg DE · seit 2026-12-12
 - [Fachkrankenpfleger (m/w/d) für Anästhesie- und Intensivpflege mit Interesse an flexiblen Arbeitszeiten](https://neckarfilsjobs.de/job/fachkrankenpfleger-mwd-fuer-anaesthesie-und-intensivpflege-mit-interesse-flexiblen-arbeitszeiten-1811387) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Fachkrankenpfleger (m/w/d) Onkologie (mit Freistellung)](https://neckarfilsjobs.de/job/fachkrankenpfleger-mwd-onkologie-mit-freistellung-1798609) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
 - [Fachkrankenpfleger (m/w/d) Onkologie oder Gesundheits- und Krankenpfleger (m/w/d) für die interdisziplinäre Wahlleistungsstation für Häma/Onko, Gastro und Allgemein- und Viszeralchirurgie](https://neckarfilsjobs.de/job/fachkrankenpfleger-mwd-onkologie-oder-gesundheits-und-krankenpfleger-mwd-fuer-die-interdisziplinaere-1811445) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Fachkrankenpfleger (m/w/d) Onkologie sowie Gesundheits- und Krankenpfleger (m/w/d)](https://neckarfilsjobs.de/job/fachkrankenpfleger-mwd-onkologie-sowie-gesundheits-und-krankenpfleger-mwd-1811409) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Facility Manager (m/w/d)](https://neckarfilsjobs.de/job/facility-manager-mwd-1810810) · 70191 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Fahrer (m/w/d) von Kommunalfahrzeugen unterschiedlicher Fahrzeugklassen](https://neckarfilsjobs.de/job/fahrer-mwd-von-kommunalfahrzeugen-unterschiedlicher-fahrzeugklassen-1812225) · 70839 Gerlingen Baden-Württemberg DE · seit 2026-12-12
+- [Fallverantwortliche Pflegefachperson (m/w/d) für die unfallchirurgische und orthopädische Station](https://neckarfilsjobs.de/job/fallverantwortliche-pflegefachperson-mwd-fuer-die-unfallchirurgische-und-orthopaedische-station-1807691) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
 - [Fertigungsplaner (m/w/d)](https://neckarfilsjobs.de/job/fertigungsplaner-mwd-1811169) · 71332 Waiblingen Baden-Württemberg DE · seit 2026-12-12
 - [Filialleitung (m/w/d)](https://neckarfilsjobs.de/job/filialleitung-mwd-1811654) · 72589 Westerheim Baden-Württemberg DE · seit 2026-12-10
 - [Financial Accountant / Buchhalter (m/w/d) - Schwerpunkt Fixed Assets / Operational Accounting](https://neckarfilsjobs.de/job/financial-accountant-buchhalter-mwd-schwerpunkt-fixed-assets-operational-accounting-1812353) · 70435 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [FPGA Design Engineer (m/f/d)](https://neckarfilsjobs.de/job/fpga-design-engineer-mfd-1810415) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Geschäftsbereichsleiter Fremdverwaltung (m/w/d)](https://neckarfilsjobs.de/job/geschaeftsbereichsleiter-fremdverwaltung-mwd-1811771) · 71063 Sindelfingen Baden-Württemberg DE · seit 2026-12-10
 - [Gesundheits - und Krankenpflegekräfte (m/w/d) für die Weaningstation](https://neckarfilsjobs.de/job/gesundheits-und-krankenpflegekraefte-mwd-fuer-die-weaningstation-1811386) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Gesundheits- u. Krankenpfleger/Altenpfleger (m/w/d)  mit Fachweiterbildung "Zercur Geriatrie"](https://neckarfilsjobs.de/job/gesundheits-u-krankenpflegeraltenpfleger-mwd-mit-fachweiterbildung-zercur-geriatrie-1798687) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-12-12
 - [Gesundheits- und Krankenpflegehelfer (m/w/d) für unsere internistischen Akutstationen am Standort City](https://neckarfilsjobs.de/job/gesundheits-und-krankenpflegehelfer-mwd-fuer-unsere-internistischen-akutstationen-am-standort-city-1811431) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Gesundheits- und Krankenpfleger (m/w/d)  Operationstechnischer Assistent (m/w/d) für unser Ambulantes Gefäßzentrum Dr. Seiter](https://neckarfilsjobs.de/job/gesundheits-und-krankenpfleger-mwd-operationstechnischer-assistent-mwd-fuer-unser-ambulantes-1811350) · 70182 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Gesundheits- und Krankenpfleger (m/w/d) - Geriatrie und Ausbildungsstation](https://neckarfilsjobs.de/job/gesundheits-und-krankenpfleger-mwd-geriatrie-und-ausbildungsstation-1798699) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-12-12
+- [Gesundheits- und Krankenpfleger (m/w/d) - Innere Medizin und Gastroenterologie](https://neckarfilsjobs.de/job/gesundheits-und-krankenpfleger-mwd-innere-medizin-und-gastroenterologie-1798698) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-12-12
 - [Gesundheits- und Krankenpfleger (m/w/d) Altenpfleger (m/w/d) für unsere Station im Abdominalzentrum (Gastroenterologie und Allgemein-/Viszeralchirurgie)](https://neckarfilsjobs.de/job/gesundheits-und-krankenpfleger-mwd-altenpfleger-mwd-fuer-unsere-station-im-abdominalzentrum-1811405) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Gesundheits- und Krankenpfleger (m/w/d) für den Springerpool im IMC-Bereich](https://neckarfilsjobs.de/job/gesundheits-und-krankenpfleger-mwd-fuer-den-springerpool-im-imc-bereich-1811436) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Gesundheits- und Krankenpfleger (m/w/d) für den Springerpool im Intensiv-Bereich](https://neckarfilsjobs.de/job/gesundheits-und-krankenpfleger-mwd-fuer-den-springerpool-im-intensiv-bereich-1811419) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Gesundheits- und Krankenpfleger (m/w/d) für den Springerpool mit flexiblen Arbeitszeiten](https://neckarfilsjobs.de/job/gesundheits-und-krankenpfleger-mwd-fuer-den-springerpool-mit-flexiblen-arbeitszeiten-1811437) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Gesundheits- und Krankenpfleger (m/w/d) für die hämatologisch-onkologische Station in VZ und TZ](https://neckarfilsjobs.de/job/gesundheits-und-krankenpfleger-mwd-fuer-die-haematologisch-onkologische-station-vz-und-tz-1811428) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Gesundheits- und Krankenpfleger (m/w/d) für die Intensivstation/IMC und Stroke Unit](https://neckarfilsjobs.de/job/gesundheits-und-krankenpfleger-mwd-fuer-die-intensivstationimc-und-stroke-unit-1809385) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-12-12
 - [Gesundheits- und Krankenpfleger (m/w/d) für die kardiologische und gynäkologische Station mit Wahlleistungsbereich](https://neckarfilsjobs.de/job/gesundheits-und-krankenpfleger-mwd-fuer-die-kardiologische-und-gynaekologische-station-mit-1811360) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Gesundheits- und Krankenpfleger (m/w/d) für die onkologische Station in VZ und TZ](https://neckarfilsjobs.de/job/gesundheits-und-krankenpfleger-mwd-fuer-die-onkologische-station-vz-und-tz-1811406) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Gesundheits- und Krankenpfleger (m/w/d) für unser Ambulantes Gefäßzentrum Dr. Seiter](https://neckarfilsjobs.de/job/gesundheits-und-krankenpfleger-mwd-fuer-unser-ambulantes-gefaesszentrum-dr-seiter-1811349) · 70182 Stuttgart Baden-Württemberg DE · seit 2026-12-12
@@ -5583,9 +5637,12 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Gesundheits- und Krankenpfleger und Altenpfleger (m/w/d) für unsere Klinik für Geriatrische Rehabilitation](https://neckarfilsjobs.de/job/gesundheits-und-krankenpfleger-und-altenpfleger-mwd-fuer-unsere-klinik-fuer-geriatrische-1811444) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Gesundheits- und Krankenpfleger und Altenpfleger (m/w/d) für unsere Klinik für Geriatrische Rehabilitation am Standort City](https://neckarfilsjobs.de/job/gesundheits-und-krankenpfleger-und-altenpfleger-mwd-fuer-unsere-klinik-fuer-geriatrische-1811432) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Global Commodity Team Leader (CTL) (m/f/d) - ASIC & ASSP](https://neckarfilsjobs.de/job/global-commodity-team-leader-ctl-mfd-asic-assp-1812253) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
+- [Global Data Analyst (m/f/d)](https://neckarfilsjobs.de/job/global-data-analyst-mfd-1809935) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Global Logistics & SC Engineer (m/f/d)](https://neckarfilsjobs.de/job/global-logistics-sc-engineer-mfd-1812331) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Global Power User Maestro in Supply Chain (m/f/d)](https://neckarfilsjobs.de/job/global-power-user-maestro-supply-chain-mfd-1810612) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Global Senior Procurement Expert (m/f/d)](https://neckarfilsjobs.de/job/global-senior-procurement-expert-mfd-1811113) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
+- [Global Spare Parts Planner / Buyer (m/f/d)](https://neckarfilsjobs.de/job/global-spare-parts-planner-buyer-mfd-1810507) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
+- [Global Support Engineer (m/f/d)](https://neckarfilsjobs.de/job/global-support-engineer-mfd-1810512) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Global Support Engineer (m/f/d)](https://neckarfilsjobs.de/job/global-support-engineer-mfd-1812302) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
 - [Gärtner / Forstwirt / Landwirt (m/w/d) beim städtischen Bauhof](https://neckarfilsjobs.de/job/gaertner-forstwirt-landwirt-mwd-beim-staedtischen-bauhof-1812126) · 72622 Nürtingen Baden-Württemberg DE · seit 2026-12-10
 - [Gärtnermeister/in bzw. Gärtner/in mit Führungserfahrung als Stellvertretende Leitung (m/w/d) im Grünflächenmanagement im städtischen Baubetriebshof](https://neckarfilsjobs.de/job/gaertnermeisterin-bzw-gaertnerin-mit-fuehrungserfahrung-als-stellvertretende-leitung-mwd-im-1812228) · 70839 Gerlingen Baden-Württemberg DE · seit 2026-12-10
@@ -5609,10 +5666,13 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Land- und Baumaschinen- oder Kfz-Mechatroniker bzw. Mechaniker (m/w/d)](https://neckarfilsjobs.de/job/land-und-baumaschinen-oder-kfz-mechatroniker-bzw-mechaniker-mwd-1812227) · 70839 Gerlingen Baden-Württemberg DE · seit 2026-12-10
 - [Lead Dokumentenmanager (m/w/d)](https://neckarfilsjobs.de/job/lead-dokumentenmanager-mwd-1810931) · 10587 Berlin Berlin DE / 20097 Hamburg Hamburg DE / 60322 Frankfurt am Main Hessen DE / 70191 Stuttgart Baden-Württemberg DE / 50668 Köln Nordrhein-Westfalen DE · seit 2026-12-12
 - [Legal Counsel - Global Supply Chain (m/f/d)](https://neckarfilsjobs.de/job/legal-counsel-global-supply-chain-mfd-1811796) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
+- [Legal Counsel Vertrags- und Gesellschaftsrecht (m/f/d)](https://neckarfilsjobs.de/job/legal-counsel-vertrags-und-gesellschaftsrecht-mfd-1810465) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Lehrkraft für Auszubildende im Bereich Küche (w/m/d)](https://neckarfilsjobs.de/job/lehrkraft-fuer-auszubildende-im-bereich-kueche-wmd-1812222) · 70374 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Leiter Montage (m/w/d)](https://neckarfilsjobs.de/job/leiter-montage-mwd-1811705) · 74405 Gaildorf Baden-Württemberg DE · seit 2026-12-10
 - [Leiter:in der Straßenmeisterei (m/w/d), Abt. Verkehr und Straßen (Kennziffer 111/2026)](https://neckarfilsjobs.de/job/leiterin-der-strassenmeisterei-mwd-abt-verkehr-und-strassen-kennziffer-1112026-1812054) · 72072 Tübingen Baden-Württemberg DE · seit 2026-12-10
+- [Leitung (m/w/d) Medizincontrolling](https://neckarfilsjobs.de/job/leitung-mwd-medizincontrolling-1808239) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
 - [Leitung der Hauswirtschaft (m/w/d ) für die Bereiche Reinigung, Wäscheversorgung, Bettenaufbereitung und Hol- und Bringedienst in Vollzeit](https://neckarfilsjobs.de/job/leitung-der-hauswirtschaft-mwd-fuer-die-bereiche-reinigung-waescheversorgung-bettenaufbereitung-und-1811353) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Leitung Krankenhausapotheke (m/w/d)](https://neckarfilsjobs.de/job/leitung-krankenhausapotheke-mwd-1807225) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
 - [LKW Fahrer (m/w/d)](https://neckarfilsjobs.de/job/lkw-fahrer-mwd-1812332) · 71063 Sindelfingen Baden-Württemberg DE · seit 2026-12-12
 - [Logistics Coordinator (f/m/d) EMEA Milwaukee](https://neckarfilsjobs.de/job/logistics-coordinator-fmd-emea-milwaukee-1812145) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-10
 - [Ltd. Oberarzt (m/w/d) Pathologie](https://neckarfilsjobs.de/job/ltd-oberarzt-mwd-pathologie-1811395) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
@@ -5623,8 +5683,10 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Medizinische Fachangestellte (m/w/d) für die Schlafmedizinische Auswertung](https://neckarfilsjobs.de/job/medizinische-fachangestellte-mwd-fuer-die-schlafmedizinische-auswertung-1811371) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Medizinische Fachangestellte (m/w/d) Notaufnahmezentrum und Telefonvermittlung](https://neckarfilsjobs.de/job/medizinische-fachangestellte-mwd-notaufnahmezentrum-und-telefonvermittlung-1811439) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Medizinische Fachangestellte (m/w/d) oder Gesundheits- und Krankenpfleger (m/w/d) für die Abteilung für Kardiologie und Angiologie Herzkatheter](https://neckarfilsjobs.de/job/medizinische-fachangestellte-mwd-oder-gesundheits-und-krankenpfleger-mwd-fuer-die-abteilung-fuer-1811443) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Medizinische Fachangestellte (m/w/d) Unfallchirurgie und Orthophädie im MVZ](https://neckarfilsjobs.de/job/medizinische-fachangestellte-mwd-unfallchirurgie-und-orthophaedie-im-mvz-1810431) · 73614 Schorndorf Baden-Württemberg DE / 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
 - [Medizinische Fachangestellte für das Ambulante Operieren (m/w/d)](https://neckarfilsjobs.de/job/medizinische-fachangestellte-fuer-das-ambulante-operieren-mwd-1811426) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Medizinische/r Mitarbeiter/in (m/w/d) für die onkologische Ambulanz in Teilzeit (50%)](https://neckarfilsjobs.de/job/medizinischer-mitarbeiterin-mwd-fuer-die-onkologische-ambulanz-teilzeit-50-1812354) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Medizinischer Dokumentar / Tumordokumentar (m/w/d)](https://neckarfilsjobs.de/job/medizinischer-dokumentar-tumordokumentar-mwd-1812143) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Medizinischer Fachangestellter (m/w/d) für die Abteilung für Klinische Akut- und Notfallmedizin  / Bettenkoordination](https://neckarfilsjobs.de/job/medizinischer-fachangestellter-mwd-fuer-die-abteilung-fuer-klinische-akut-und-notfallmedizin-1811435) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Medizinischer Fachangestellter (m/w/d) für die Abteilung Pneumologie und Beatmungsmedizin](https://neckarfilsjobs.de/job/medizinischer-fachangestellter-mwd-fuer-die-abteilung-pneumologie-und-beatmungsmedizin-1811421) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Medizinischer Fachangestellter (m/w/d) für die Facharztsprechstunde](https://neckarfilsjobs.de/job/medizinischer-fachangestellter-mwd-fuer-die-facharztsprechstunde-1811438) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
@@ -5633,6 +5695,7 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Medizinischer Fachangestellter als Organisationsassistent (m/w/d) in der Kardiologie](https://neckarfilsjobs.de/job/medizinischer-fachangestellter-als-organisationsassistent-mwd-der-kardiologie-1812300) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Medizinischer Fachangestellter, MTA-F oder MTRA (m/w/d) für das Kardio-MRT](https://neckarfilsjobs.de/job/medizinischer-fachangestellter-mta-f-oder-mtra-mwd-fuer-das-kardio-mrt-1811447) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Medizinischer Fachangestellter, MTA-F oder MTRA (m/w/d) für das Kardio-MRT für den Spätdienst (14:00 - 22:00 Uhr)](https://neckarfilsjobs.de/job/medizinischer-fachangestellter-mta-f-oder-mtra-mwd-fuer-das-kardio-mrt-fuer-den-spaetdienst-1400-1811352) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Medizinischer Technologe Radiologie/ MTR (m/w/d) Schwerpunkt Mammographie und Intervention](https://neckarfilsjobs.de/job/medizinischer-technologe-radiologie-mtr-mwd-schwerpunkt-mammographie-und-intervention-1798595) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
 - [Medizintechniker (m/w/d)](https://neckarfilsjobs.de/job/medizintechniker-mwd-1811833) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Mischmeister (m/w/d)](https://neckarfilsjobs.de/job/mischmeister-mwd-1812048) · 72555 Metzingen Baden-Württemberg DE · seit 2026-12-10
 - [Mitarbeitende im Konsiliardienst Demenz/Delir (m/w/d)](https://neckarfilsjobs.de/job/mitarbeitende-im-konsiliardienst-demenzdelir-mwd-1811381) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
@@ -5641,20 +5704,26 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Mitarbeiter (m/w/d) im Bereich der Straßenunterhaltung](https://neckarfilsjobs.de/job/mitarbeiter-mwd-im-bereich-der-strassenunterhaltung-1812226) · 70839 Gerlingen Baden-Württemberg DE · seit 2026-12-10
 - [Mitarbeiter (m/w/d) im Vertriebsinnendienst](https://neckarfilsjobs.de/job/mitarbeiter-mwd-im-vertriebsinnendienst-1812299) · 72555 Metzingen Baden-Württemberg DE · seit 2026-12-10
 - [Mitarbeiter Buchhaltung / Rechnungswesen in Voll- oder Teilzeit (w/m/d)](https://neckarfilsjobs.de/job/mitarbeiter-buchhaltung-rechnungswesen-voll-oder-teilzeit-wmd-1812246) · 72636 Frickenhausen Baden-Württemberg DE · seit 2026-12-10
+- [Mitarbeiter Empfang & Office Assistenz (m/w/d)](https://neckarfilsjobs.de/job/mitarbeiter-empfang-office-assistenz-mwd-1810832) · 74354 Besigheim Baden-Württemberg DE · seit 2026-12-12
 - [Mitarbeiter für Mitgliedschaft und Versicherung (w/m/d)](https://rems-murr-jobs.de/job/mitarbeiter-fuer-mitgliedschaft-und-versicherung-wmd-1812372) · 71332 Waiblingen Baden-Württemberg DE · seit 2026-12-12
 - [Mitarbeiter für Mitgliedschaft und Versicherung (w/m/d)](https://neckarfilsjobs.de/job/mitarbeiter-fuer-mitgliedschaft-und-versicherung-wmd-1811110) · 71065 Sindelfingen Baden-Württemberg DE · seit 2026-12-12
 - [Mitarbeiter für Mitgliedschaft und Versicherung (w/m/d)](https://neckarfilsjobs.de/job/mitarbeiter-fuer-mitgliedschaft-und-versicherung-wmd-1811317) · 71634 Ludwigsburg Baden-Württemberg DE · seit 2026-12-12
+- [Mitarbeiter für Mitgliedschaft und Versicherung (w/m/d)](https://neckarfilsjobs.de/job/mitarbeiter-fuer-mitgliedschaft-und-versicherung-wmd-1812372) · 71332 Waiblingen Baden-Württemberg DE · seit 2026-12-12
 - [Mitarbeiter für Mitgliedschaft und Versicherung (w/m/d)](https://neckarfilsjobs.de/job/mitarbeiter-fuer-mitgliedschaft-und-versicherung-wmd-1811177) · 72764 Reutlingen Baden-Württemberg DE · seit 2026-12-12
 - [Mitarbeiter kaufmännischer Service (m/w/d)](https://neckarfilsjobs.de/job/mitarbeiter-kaufmaennischer-service-mwd-1810959) · 70794 Filderstadt Baden-Württemberg DE · seit 2026-12-12
 - [Mitarbeiter Technischer Einkauf (w/m/d)](https://neckarfilsjobs.de/job/mitarbeiter-technischer-einkauf-wmd-1812221) · 72636 Frickenhausen Baden-Württemberg DE · seit 2026-12-10
+- [Monteur (m/w/d) Kabelnetz](https://neckarfilsjobs.de/job/monteur-mwd-kabelnetz-1809102) · 72762 Reutlingen Baden-Württemberg DE · seit 2026-12-12
+- [Monteur (m/w/d) Strom Messeinrichtung](https://neckarfilsjobs.de/job/monteur-mwd-strom-messeinrichtung-1806064) · 72762 Reutlingen Baden-Württemberg DE · seit 2026-12-12
 - [Network & Security Engineer (m/w/d)](https://neckarfilsjobs.de/job/network-security-engineer-mwd-1811825) · 72661 Grafenberg Baden-Württemberg DE · seit 2026-12-10
 - [Oberarzt (m/w/d) für Gefäßchirurgie](https://neckarfilsjobs.de/job/oberarzt-mwd-fuer-gefaesschirurgie-1811369) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Oberarzt (m/w/d) in der Radiologie](https://neckarfilsjobs.de/job/oberarzt-mwd-der-radiologie-1811384) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Oberarzt (m/w/d) Laboratoriumsmedizin](https://neckarfilsjobs.de/job/oberarzt-mwd-laboratoriumsmedizin-1811363) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Oberarzt (m/w/d) Neurologie](https://neckarfilsjobs.de/job/oberarzt-mwd-neurologie-1798879) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
 - [Oberbauleiter (m/w/d) Bauen im Bestand](https://neckarfilsjobs.de/job/oberbauleiter-mwd-bauen-im-bestand-1812014) · 70499 Stuttgart Baden-Württemberg DE / 90411 Nürnberg Bayern DE / 85055 Ingolstadt Bayern DE / 76131 Karlsruhe Baden-Württemberg DE · seit 2026-12-10
 - [Oberbauleiter (m/w/d) Schlüsselfertigbau](https://neckarfilsjobs.de/job/oberbauleiter-mwd-schluesselfertigbau-1812013) · 70499 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Objektmanager/-in städtische Gebäude (m/w/d)](https://neckarfilsjobs.de/job/objektmanager-staedtische-gebaeude-mwd-1811831) · 70174 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [OP-Pflegekraft oder OTA (m/w/d) in Voll- oder Teilzeit](https://neckarfilsjobs.de/job/op-pflegekraft-oder-ota-mwd-voll-oder-teilzeit-1811429) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Oracle Functional Engineer / Power User - Supply Chain (m/f/d)](https://neckarfilsjobs.de/job/oracle-functional-engineer-power-user-supply-chain-mfd-1810245) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Ortsbaumeister / Stv. Amtsleitung  (m/w/d)](https://neckarfilsjobs.de/job/ortsbaumeister-stv-amtsleitung-mwd-1810935) · 71120 Grafenau Baden-Württemberg DE / 71120 Grafenau Baden-Württemberg DE · seit 2026-12-12
 - [Packaging Engineer (f/m/d) Milwaukee](https://neckarfilsjobs.de/job/packaging-engineer-fmd-milwaukee-1812144) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-10
 - [Personalcontroller (m/w/d)](https://neckarfilsjobs.de/job/personalcontroller-mwd-1811402) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
@@ -5664,22 +5733,42 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Pflegefachfrau / Pflegefachmann (m/w/d) für die hämatologisch-onkologische Station oder die hämatologisch-onkologische Intensivstation](https://neckarfilsjobs.de/job/pflegefachfrau-pflegefachmann-mwd-fuer-die-haematologisch-onkologische-station-oder-die-1811746) · 70176 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Pflegefachkraft (m/w/d)](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-1812129) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
 - [Pflegefachkraft (m/w/d)](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-1811059) · 70176 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachkraft (m/w/d)](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-1806810) · 70734 Fellbach Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachkraft (m/w/d) - Standortübergreifender Springerpool](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-standortuebergreifender-springerpool-1798882) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachkraft (m/w/d) für den Nachtdienst 90%](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-fuer-den-nachtdienst-90-1810351) · 71296 Heimsheim Baden-Württemberg DE · seit 2026-12-12
 - [Pflegefachkraft (m/w/d) für die ambulante Pflege in Teilzeit](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-fuer-die-ambulante-pflege-teilzeit-1810872) · 71296 Heimsheim Baden-Württemberg DE · seit 2026-12-12
 - [Pflegefachkraft (m/w/d) für die internistische Intermediate Care mit geriatrischem Schwerpunkt am Standort City](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-fuer-die-internistische-intermediate-care-mit-geriatrischem-schwerpunkt-am-1811413) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Pflegefachkraft (m/w/d) für die Tagespflege in Teilzeit (60 %), befristet bis 01/2028 (Elternzeitvertretung)](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-fuer-die-tagespflege-teilzeit-60-befristet-bis-012028-elternzeitvertretung-1811222) · 71296 Heimsheim Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachkraft (m/w/d) in der ambulanten Pflege](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-der-ambulanten-pflege-1805560) · 70176 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachkraft (m/w/d) in der ambulanten Pflege für die Region Fellbach](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-der-ambulanten-pflege-fuer-die-region-fellbach-1805562) · 70734 Fellbach Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachkraft (m/w/d) in der ambulanten Pflege für die Region Giebel](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-der-ambulanten-pflege-fuer-die-region-giebel-1805559) · 70469 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachkraft (m/w/d) in der ambulanten Pflege für die Region Zuffenhausen](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-der-ambulanten-pflege-fuer-die-region-zuffenhausen-1805567) · 70437 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachkraft (m/w/d) in Teilzeit/Vollzeit](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-teilzeitvollzeit-1810350) · 71296 Heimsheim Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachkraft (m/w/d) stationärer Bereich](https://neckarfilsjobs.de/job/pflegefachkraft-mwd-stationaerer-bereich-1804861) · 70806 Kornwestheim Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachkräfte (m/w/d) für die Mobilen Dienste](https://neckarfilsjobs.de/job/pflegefachkraefte-mwd-fuer-die-mobilen-dienste-1806805) · 70329 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachkräfte (m/w/d) für die Stationäre Pflege](https://neckarfilsjobs.de/job/pflegefachkraefte-mwd-fuer-die-stationaere-pflege-1804283) · 70329 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachperson (m/w/d) für die Interdisziplinäre Intensivstation](https://neckarfilsjobs.de/job/pflegefachperson-mwd-fuer-die-interdisziplinaere-intensivstation-1798637) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachperson (w/m/d) Neonatologie / pädiatrische Intensivpflege (Level 1)](https://neckarfilsjobs.de/job/pflegefachperson-wmd-neonatologie-paediatrische-intensivpflege-level-1-1800528) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachperson mit Pain Nurse Weiterbildung (m/w/d)](https://neckarfilsjobs.de/job/pflegefachperson-mit-pain-nurse-weiterbildung-mwd-1798655) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
+- [Pflegefachperson, MFA, OTA, (m/w/d) für unsere Endoskopie](https://neckarfilsjobs.de/job/pflegefachperson-mfa-ota-mwd-fuer-unsere-endoskopie-1798591) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-12-12
 - [Pflegehelfer (m/w/d)](https://neckarfilsjobs.de/job/pflegehelfer-mwd-1810780) · 70794 Filderstadt Baden-Württemberg DE · seit 2026-12-12
 - [Pflegehelfer (m/w/d) mit Gerontopsychiatrischem Schwerpunkt](https://neckarfilsjobs.de/job/pflegehelfer-mwd-mit-gerontopsychiatrischem-schwerpunkt-1812352) · 70176 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Pflegehelfer (m/w/d) stationär](https://neckarfilsjobs.de/job/pflegehelfer-mwd-stationaer-1812053) · 70806 Kornwestheim Baden-Württemberg DE · seit 2026-12-12
+- [Pflegepädagog:in (m/w/d)](https://neckarfilsjobs.de/job/pflegepaedagogin-mwd-1809931) · 70176 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Pflegepädagoge (m/w/d)](https://neckarfilsjobs.de/job/pflegepaedagoge-mwd-1798659) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
 - [Pflegerische Fallbegleitung (m/w/d)](https://neckarfilsjobs.de/job/pflegerische-fallbegleitung-mwd-1811489) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Physician Assistant (m/w/d) Allgemein- und Viszeralchirurgie](https://neckarfilsjobs.de/job/physician-assistant-mwd-allgemein-und-viszeralchirurgie-1811410) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Physician Assistant (m/w/d) für die Elektrophysiologie](https://neckarfilsjobs.de/job/physician-assistant-mwd-fuer-die-elektrophysiologie-1811748) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Physician Assistant (m/w/d) Herz- und Gefäßchirurgie](https://neckarfilsjobs.de/job/physician-assistant-mwd-herz-und-gefaesschirurgie-1811420) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Planungsingenieur/-in (m/w/d)](https://neckarfilsjobs.de/job/planungsingenieur-mwd-1812355) · 70736 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [PLM Windchill Specialist (m/f/d)](https://neckarfilsjobs.de/job/plm-windchill-specialist-mfd-1810200) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Post Doctoral Research Scientist - Bioinformatics (m/f/d)](https://neckarfilsjobs.de/job/post-doctoral-research-scientist-bioinformatics-mfd-1811376) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Praxisanleiter (m/w/d)](https://neckarfilsjobs.de/job/praxisanleiter-mwd-1806808) · 70176 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Praxisanleiter (m/w/d) für eine Station im Abdominalzentrum (Gastroenterologie und Allgemein-/Viszeralchirurgie)](https://neckarfilsjobs.de/job/praxisanleiter-mwd-fuer-eine-station-im-abdominalzentrum-gastroenterologie-und-allgemein-1811368) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Process Engineer - Engineering Excellence Center (m/f/d)](https://neckarfilsjobs.de/job/process-engineer-engineering-excellence-center-mfd-1811959) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
 - [Product Definition Expert - Digital Solutions (m/f/d)](https://neckarfilsjobs.de/job/product-definition-expert-digital-solutions-mfd-1812224) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
 - [Product Engineer (m/f/d)](https://neckarfilsjobs.de/job/product-engineer-mfd-1812250) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
+- [Product Engineer (m/f/d)](https://neckarfilsjobs.de/job/product-engineer-mfd-1810414) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Product Engineer (m/f/d)](https://neckarfilsjobs.de/job/product-engineer-mfd-1811583) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
 - [Product Marketing Manager (m/f/d)](https://neckarfilsjobs.de/job/product-marketing-manager-mfd-1811567) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
 - [Production Support Engineer (m/f/d)](https://neckarfilsjobs.de/job/production-support-engineer-mfd-1811112) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
@@ -5704,6 +5793,8 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Revisor (m/w/d)*](https://neckarfilsjobs.de/job/revisor-mwd-1811613) · 70597 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [S&OP Process Champion (m/f/d)](https://neckarfilsjobs.de/job/sop-process-champion-mfd-1812008) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
 - [Sachbearbeiter (m/w/d) - Technische Abteilung](https://neckarfilsjobs.de/job/sachbearbeiter-mwd-technische-abteilung-1811774) · 72072 Tübingen Baden-Württemberg DE · seit 2026-12-10
+- [Sachbearbeiter (m/w/d) Fachbereich Gewerbeaufsicht und Immissionsschutz](https://rems-murr-jobs.de/job/sachbearbeiter-mwd-fachbereich-gewerbeaufsicht-und-immissionsschutz-1812382) · 71332 Waiblingen Baden-Württemberg DE · seit 2026-12-12
+- [Sachbearbeiter (m/w/d) Leistungsgewährung SBG II](https://neckarfilsjobs.de/job/sachbearbeiter-mwd-leistungsgewaehrung-sbg-ii-1812373) · 71332 Waiblingen Baden-Württemberg DE · seit 2026-12-12
 - [Sachbearbeiter (m/w/d) Leistungsgewährung SBG II](https://rems-murr-jobs.de/job/sachbearbeiter-mwd-leistungsgewaehrung-sbg-ii-1812373) · 71332 Waiblingen Baden-Württemberg DE · seit 2026-12-12
 - [Sachbearbeiter/in Ernährung und Hauswirtschaft (m/w/d)](https://neckarfilsjobs.de/job/sachbearbeiterin-ernaehrung-und-hauswirtschaft-mwd-1812078) · 73033 Göppingen Baden-Württemberg DE · seit 2026-12-10
 - [Sachgebietsleiter/-in Querschnittsaufgaben und Basisinfrastruktur (m/w/d)](https://neckarfilsjobs.de/job/sachgebietsleiter-querschnittsaufgaben-und-basisinfrastruktur-mwd-1812099) · 70191 Stuttgart Baden-Württemberg DE · seit 2026-12-10
@@ -5712,8 +5803,12 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Schweißer (m/w/d)](https://neckarfilsjobs.de/job/schweisser-mwd-1811798) · 71665 Vaihingen an der Enz Baden-Württemberg DE · seit 2026-12-10
 - [Scrum Master (m/w/d) Agile Softwareentwicklung](https://neckarfilsjobs.de/job/scrum-master-mwd-agile-softwareentwicklung-1811840) · 72 Tübingen Baden-Württemberg DE / 50858 Köln Nordrhein-Westfalen DE · seit 2026-12-10
 - [Sekretär / Assistenz der Geschäftsführung (m/w/d)](https://neckarfilsjobs.de/job/sekretaer-assistenz-der-geschaeftsfuehrung-mwd-1810808) · 70191 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Selbstständige Berufsbetreuer:innen, Abt. Soziales](https://neckarfilsjobs.de/job/selbststaendige-berufsbetreuerinnen-abt-soziales-1801106) · 72072 Tübingen Baden-Württemberg DE · seit 2026-12-12
 - [Semiconductor Test Application Consultant (m/f/d)](https://neckarfilsjobs.de/job/semiconductor-test-application-consultant-mfd-1812050) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
+- [Senior Analog ASIC Design Engineer (m/f/d)](https://neckarfilsjobs.de/job/senior-analog-asic-design-engineer-mfd-1809765) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
+- [Senior Application Engineer (m/f/d)](https://neckarfilsjobs.de/job/senior-application-engineer-mfd-1809934) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Senior Contract and Claim Manager (m/w/d)](https://neckarfilsjobs.de/job/senior-contract-and-claim-manager-mwd-1810932) · 20097 Hamburg Hamburg DE / 70191 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Senior Digital ASIC Design Engineer Synthesis (m/f/d)](https://neckarfilsjobs.de/job/senior-digital-asic-design-engineer-synthesis-mfd-1809760) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Senior Internal Auditor (m/f/d)](https://neckarfilsjobs.de/job/senior-internal-auditor-mfd-1811702) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
 - [Senior Kalkulator (m/w/d) Elektrotechnik](https://neckarfilsjobs.de/job/senior-kalkulator-mwd-elektrotechnik-1810647) · 73054 Eislingen/Fils Baden-Württemberg DE · seit 2026-12-12
 - [Senior Sales Manager Defense (m/w/d)](https://neckarfilsjobs.de/job/senior-sales-manager-defense-mwd-1811582) · 08058 Zwickau Sachsen DE / 80995 München Bayern DE / 70771 Leinfelden-Echterdingen Baden-Württemberg DE / 22297 Hamburg Hamburg DE / 10587 Berlin Berlin DE / 38446 Wolfsburg Niedersachsen DE / 90441 N · seit 2026-12-10
@@ -5732,12 +5827,18 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [SPS-Programmierer / Automatisierungsingenieur (m/w/d)](https://neckarfilsjobs.de/job/sps-programmierer-automatisierungsingenieur-mwd-1812262) · 74321 Bietigheim-Bissingen Baden-Württemberg DE / 99086 Erfurt Thüringen DE · seit 2026-12-12
 - [Standesbeamter/-in Bezirksamt Bad Cannstatt (m/w/d)](https://neckarfilsjobs.de/job/standesbeamter-bezirksamt-bad-cannstatt-mwd-1812351) · 70372 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Stationsleitung (m/w/d) für die akutgeriatrische Stationen 6A/6B/IMC am Standort City](https://neckarfilsjobs.de/job/stationsleitung-mwd-fuer-die-akutgeriatrische-stationen-6a6bimc-am-standort-city-1811538) · 70184 Stuttgart Baden-Württemberg DE · seit 2026-12-10
+- [Stationsleitung für den Pflegefachbereich Geriatrie und Ausbildungsstation](https://neckarfilsjobs.de/job/stationsleitung-fuer-den-pflegefachbereich-geriatrie-und-ausbildungsstation-1808121) · 73614 Schorndorf Baden-Württemberg DE · seit 2026-12-12
 - [stellvertretende Einrichtungsleitung (m/w/d) für das Kinderhaus Bruhweg](https://neckarfilsjobs.de/job/stellvertretende-einrichtungsleitung-mwd-fuer-das-kinderhaus-bruhweg-1812132) · 70839 Gerlingen Baden-Württemberg DE · seit 2026-12-10
+- [Stellvertretende Stationsleitung (m/w/d) - Pflegebereich Palliativ](https://neckarfilsjobs.de/job/stellvertretende-stationsleitung-mwd-pflegebereich-palliativ-1808377) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
+- [Steuerberater / Prokurist (m/w/d) mit Partner-Beteiligung](https://neckarfilsjobs.de/job/steuerberater-prokurist-mwd-mit-partner-beteiligung-1810347) · 70173 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Steuerfachangestellter / Steuerfachwirt (m/w/d)](https://neckarfilsjobs.de/job/steuerfachangestellter-steuerfachwirt-mwd-1803880) · 73326 Deggingen Baden-Württemberg DE · seit 2026-12-12
 - [Strategic Sales Executive (m/w/d) - Digital Banking](https://neckarfilsjobs.de/job/strategic-sales-executive-mwd-digital-banking-1811747) · 70174 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Strategic Supplier Manager BLC (m/f/d)](https://neckarfilsjobs.de/job/strategic-supplier-manager-blc-mfd-1811960) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-10
 - [Studienassistenz / Study Nurse (m/w/d)](https://neckarfilsjobs.de/job/studienassistenz-study-nurse-mwd-1811412) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Supply and Inventory Planner (m/f/d)](https://neckarfilsjobs.de/job/supply-and-inventory-planner-mfd-1809061) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Support Mitarbeiter Vermessungslösungen / Vermessungstechnik (m/w/d)](https://neckarfilsjobs.de/job/support-mitarbeiter-vermessungsloesungen-vermessungstechnik-mwd-1811704) · 71522 Backnang Baden-Württemberg DE · seit 2026-12-10
 - [System Architect (m/f/d) for the SmarTest 8 hardware layer ART](https://neckarfilsjobs.de/job/system-architect-mfd-smartest-8-hardware-layer-art-1810767) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
+- [System Integration Engineer (m/f/d)](https://neckarfilsjobs.de/job/system-integration-engineer-mfd-1809899) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Systemarchitekt (m/f/d) für SmarTest 8 Software](https://neckarfilsjobs.de/job/systemarchitekt-mfd-fuer-smartest-8-software-1810725) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Systemingenieur (m/w/d), Schwerpunkt: DevOps Engineer Applikationsbetrieb](https://neckarfilsjobs.de/job/systemingenieur-mwd-schwerpunkt-devops-engineer-applikationsbetrieb-1811617) · 17033 Neubrandenburg Mecklenburg-Vorpommern DE / 73525 Schwäbisch Gmünd Baden-Württemberg DE / 19063 Schwerin Mecklenburg-Vorpommern DE / 18069 Rostock Mecklenburg-Vorpommern DE / 24109 Kiel Schleswig · seit 2026-12-10
 - [Tankschutzmonteur / Allround-Monteur (m/w/d)](https://neckarfilsjobs.de/job/tankschutzmonteur-allround-monteur-mwd-1811973) · 73329 Kuchen Baden-Württemberg DE · seit 2026-12-10
@@ -5746,11 +5847,14 @@ Stand: 2026-12-12T01:41:43+00:00 · 5155 Stellen aus 67 von 77 Quellen
 - [Teamleitung (m/w/d) Leistungsgewährung SGB II](https://neckarfilsjobs.de/job/teamleitung-mwd-leistungsgewaehrung-sgb-ii-1812128) · 71332 Waiblingen Baden-Württemberg DE · seit 2026-12-10
 - [Techniker (m/w/d)  der Fachrichtung MSR-Technik / Gebäudeautomation oder einer vergleichbaren Qualifikation](https://neckarfilsjobs.de/job/techniker-mwd-der-fachrichtung-msr-technik-gebaeudeautomation-oder-einer-vergleichbaren-1811377) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Technischer Controller (m/w/d) Infrastrukturprojekte](https://neckarfilsjobs.de/job/technischer-controller-mwd-infrastrukturprojekte-1811035) · 71634 Ludwigsburg Baden-Württemberg DE · seit 2026-12-12
+- [Technischer Mitarbeiter (m/w/d) Gebäudetechnik und Bauwesen](https://neckarfilsjobs.de/job/technischer-mitarbeiter-mwd-gebaeudetechnik-und-bauwesen-1812381) · 70184 Stuttgart Baden-Württemberg DE · seit 2026-12-12
+- [Test Solution Engineer - Research & Venture (m/f/d)](https://neckarfilsjobs.de/job/test-solution-engineer-research-venture-mfd-1810506) · 71034 Böblingen Baden-Württemberg DE · seit 2026-12-12
 - [Tourismuskaufmann (w/m/d)](https://neckarfilsjobs.de/job/tourismuskaufmann-wmd-1811316) · 71332 Waiblingen Baden-Württemberg DE · seit 2026-12-12
 - [Tourismuskaufmann (w/m/d)](https://neckarfilsjobs.de/job/tourismuskaufmann-wmd-1811751) · 73033 Göppingen Baden-Württemberg DE · seit 2026-12-10
 - [Tourismuskaufmann (w/m/d)](https://neckarfilsjobs.de/job/tourismuskaufmann-wmd-1811750) · 70190 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Trainee Strategy & Operations (w/m/d)](https://neckarfilsjobs.de/job/trainee-strategy-operations-wmd-1812005) · 70567 Stuttgart Baden-Württemberg DE · seit 2026-12-10
 - [Trainer (f/m/d)](https://neckarfilsjobs.de/job/trainer-fmd-1812056) · 71364 Winnenden Baden-Württemberg DE · seit 2026-12-12
+- [Umweltmanager/Abfallbeauftragter (m/w/d)](https://neckarfilsjobs.de/job/umweltmanagerabfallbeauftragter-mwd-1808186) · 72762 Reutlingen Baden-Württemberg DE · seit 2026-12-12
 - [Vorarbeiter / Polier / Kolonnenführer im Deponiebau (m/w/d)](https://neckarfilsjobs.de/job/vorarbeiter-polier-kolonnenfuehrer-im-deponiebau-mwd-1812079) · 72119 Ammerbuch Baden-Württemberg DE · seit 2026-12-10
 - [Werkstattleiter (m/w/d) für Heizung, Sanitär und Lüftung](https://neckarfilsjobs.de/job/werkstattleiter-mwd-fuer-heizung-sanitaer-und-lueftung-1811414) · 70376 Stuttgart Baden-Württemberg DE · seit 2026-12-12
 - [Werkstoffprüfer (m/w/d)](https://neckarfilsjobs.de/job/werkstoffpruefer-mwd-1811797) · 71299 Wimsheim Baden-Württemberg DE · seit 2026-12-10

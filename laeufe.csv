@@ -2085,3 +2085,79 @@ lauf,datum,quelle,label,adapter,status,stellen_lauf,neu,im_katalog,detail
 2026-12-12T01:41:43+00:00,2026-12-12,neckarfils_jobs,NeckarFilsJOBS,html,done,301,137,309,teilweise: Waiblingen timeout nach 363 Stellen · 194 schon über andere Jobiqo-Börse · 62 außerhalb 50 km um Waiblingen
 2026-12-12T01:41:43+00:00,2026-12-12,jobs_ludwigsburg,JOBSinLudwigsburg,html,done,14,4,18,695 schon über andere Jobiqo-Börse
 2026-12-12T01:41:43+00:00,2026-12-12,jobs_bb,jobsBB,html,robots_unavailable,0,0,0,timeout
+2026-12-12T18:15:30+00:00,2026-12-12,festo,Festo,html,done,13,0,13,
+2026-12-12T18:15:30+00:00,2026-12-12,bosch,Bosch,html,unsafe_target,0,0,0,Host nicht freigegeben: jobs.bosch.com
+2026-12-12T18:15:30+00:00,2026-12-12,aldi_sued,ALDI SÜD,aldi_map,done,422,15,422,
+2026-12-12T18:15:30+00:00,2026-12-12,dm,dm-drogerie markt,dm_sitemap,done,273,0,279,
+2026-12-12T18:15:30+00:00,2026-12-12,toom,toom Baumarkt,toom_search,done,25,0,25,
+2026-12-12T18:15:30+00:00,2026-12-12,rewe,REWE,rewe_search,done,189,0,222,
+2026-12-12T18:15:30+00:00,2026-12-12,penny,PENNY,penny_search,done,153,0,154,
+2026-12-12T18:15:30+00:00,2026-12-12,mercedes_benz,Mercedes-Benz,html,unsupported,0,0,0,"keine Anzeigenlinks auf https://jobs.mercedes-benz.com/ (3257 Zeichen, 0 Links, Titel «»)"
+2026-12-12T18:15:30+00:00,2026-12-12,stihl,STIHL,sitemap,done,115,1,119,5 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,mahle,MAHLE / MAHLE Aftermarket,html,done,28,9,40,
+2026-12-12T18:15:30+00:00,2026-12-12,diakonie_stetten,Diakonie Stetten,sitemap,done,60,0,62,
+2026-12-12T18:15:30+00:00,2026-12-12,robert_bosch_krankenhaus,Robert Bosch Krankenhaus,html,done,9,0,15,
+2026-12-12T18:15:30+00:00,2026-12-12,kaercher,Kärcher,html,done,65,0,71,
+2026-12-12T18:15:30+00:00,2026-12-12,rems_murr_kliniken,Rems-Murr-Kliniken · Winnenden / Schorndorf,html,done,10,0,10,
+2026-12-12T18:15:30+00:00,2026-12-12,landratsamt_rmk,Landratsamt Rems-Murr-Kreis,html,done,23,0,23,
+2026-12-12T18:15:30+00:00,2026-12-12,paulinenpflege,Paulinenpflege Winnenden,html,done,9,0,10,
+2026-12-12T18:15:30+00:00,2026-12-12,ksk_waiblingen,Kreissparkasse Waiblingen,html,done,6,0,7,
+2026-12-12T18:15:30+00:00,2026-12-12,stadt_waiblingen,Stadt Waiblingen,waiblingen_page,done,1,0,15,
+2026-12-12T18:15:30+00:00,2026-12-12,tesat,TESAT-Spacecom,workday,blocked,0,0,31,HTTP 429 von ag.wd3.myworkdayjobs.com
+2026-12-12T18:15:30+00:00,2026-12-12,airbus,"Airbus (Stuttgart, Laupheim, Backnang)",workday,done,1,0,4,teilweise: airbus blocked nach 3 Stellen · 2 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,zfp_winnenden,Klinikum Schloß Winnenden,bite,done,10,0,11,
+2026-12-12T18:15:30+00:00,2026-12-12,volksbank_stuttgart,Volksbank Stuttgart,html,done,8,0,8,
+2026-12-12T18:15:30+00:00,2026-12-12,klinikum_stuttgart,Klinikum Stuttgart · Bad Cannstatt,sitemap,done,63,0,72,
+2026-12-12T18:15:30+00:00,2026-12-12,stadt_schorndorf,Stadt Schorndorf,html,done,6,0,7,
+2026-12-12T18:15:30+00:00,2026-12-12,stadt_backnang,Stadt Backnang,interamt,done,16,0,16,
+2026-12-12T18:15:30+00:00,2026-12-12,frech,Oskar Frech / Frech-Gruppe,html,done,2,0,2,
+2026-12-12T18:15:30+00:00,2026-12-12,peter_hahn,Peter Hahn,sitemap,done,1,0,1,
+2026-12-12T18:15:30+00:00,2026-12-12,syntegon,Syntegon,sitemap,done,12,0,12,16 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,catalent,Catalent,phenom_widgets,done,11,0,12,
+2026-12-12T18:15:30+00:00,2026-12-12,sana_karl_olga,Sana · Karl-Olga-Krankenhaus,html,unsupported,0,0,0,"keine Anzeigenlinks auf https://jobs.sana.de/de/sites/CX_4025/jobs?lastSelectedFacet=ORGANIZATIONS&selectedOrganizationsFacet=300000012347373 (13150 Zeichen, 0 Links, Titel «Sana»)"
+2026-12-12T18:15:30+00:00,2026-12-12,loeffelhardt,Emil Löffelhardt,datafeed,done,10,0,10,7 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,rems,REMS,rems_list,done,3,0,3,1 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,stoba,stoba Backnang,html,done,5,0,5,
+2026-12-12T18:15:30+00:00,2026-12-12,deutsche_post,Deutsche Post / DHL,phenom_widgets,done,59,0,59,
+2026-12-12T18:15:30+00:00,2026-12-12,db_audiotechnik,d&b audiotechnik,workday,robots_unavailable,0,0,6,HTTP 429 von dbaudio.wd103.myworkdayjobs.com
+2026-12-12T18:15:30+00:00,2026-12-12,swr,SWR Stuttgart,html,unsupported,0,0,0,"keine Anzeigenlinks auf https://www.swr.de/unternehmen/karriere/stellenangebote-110.html (125231 Zeichen, 103 Links, Titel «Jobs SWR | Stellenangebote»)"
+2026-12-12T18:15:30+00:00,2026-12-12,tti,TTI / AEG / Milwaukee,workday,robots_unavailable,0,0,23,HTTP 429 von ttiemea.wd3.myworkdayjobs.com
+2026-12-12T18:15:30+00:00,2026-12-12,burger_schloz,Burger Schloz Automobile,carsonal,done,9,0,9,
+2026-12-12T18:15:30+00:00,2026-12-12,kloepfer,Klöpfer,html,done,4,0,4,
+2026-12-12T18:15:30+00:00,2026-12-12,judo,JUDO Wasseraufbereitung,sitemap,done,20,0,20,19 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,riva,RIVA-Gruppe / Mpire,personio,done,18,0,19,
+2026-12-12T18:15:30+00:00,2026-12-12,wirmachendruck,WIRmachenDRUCK,dvinci,done,10,0,11,1 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,eisenmann,Eisenmann Services / Personal-Service,eisenmann_sections,done,3,0,3,
+2026-12-12T18:15:30+00:00,2026-12-12,baeckerei_maurer,Bäckerei Maurer,html,done,15,0,15,
+2026-12-12T18:15:30+00:00,2026-12-12,elanders,Elanders Waiblingen,html,done,10,0,10,
+2026-12-12T18:15:30+00:00,2026-12-12,scutum,Scutum Sicherheit,html,unsafe_target,0,0,0,Host nicht freigegeben: www.scutum-group.com
+2026-12-12T18:15:30+00:00,2026-12-12,brunold,Brunold Automobile,html,done,1,0,1,
+2026-12-12T18:15:30+00:00,2026-12-12,kuebler,KÜBLER Workwear,html,unsupported,0,0,0,"keine Anzeigenlinks auf https://kuebler.karriere.vision/jobs (1683 Zeichen, 0 Links, Titel «Online-Bewerbermanagement»)"
+2026-12-12T18:15:30+00:00,2026-12-12,swoboda,Swoboda,html,done,0,0,0,13 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,mulfinger,Autohaus Walter Mulfinger,html,done,4,0,4,1 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,foehl,Adolf Föhl,html,done,7,0,7,
+2026-12-12T18:15:30+00:00,2026-12-12,stadtwerke_waiblingen,Stadtwerke Waiblingen,myjobboard,done,9,0,9,
+2026-12-12T18:15:30+00:00,2026-12-12,fessmann,FESSMANN,html,done,2,0,2,
+2026-12-12T18:15:30+00:00,2026-12-12,soehnle,Soehnle Industrial Solutions,html,done,14,0,14,
+2026-12-12T18:15:30+00:00,2026-12-12,benz_sport,Gotthilf Benz Turngeräte,benz_sections,done,6,0,6,
+2026-12-12T18:15:30+00:00,2026-12-12,riani,RIANI,html,done,5,0,5,2 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,dusyma,Dusyma,easyhr,done,8,0,8,
+2026-12-12T18:15:30+00:00,2026-12-12,stadtwerke_schorndorf,Stadtwerke Schorndorf,html,robots_denied,0,0,0,
+2026-12-12T18:15:30+00:00,2026-12-12,awrm,Abfallwirtschaft Rems-Murr,html,done,1,0,2,
+2026-12-12T18:15:30+00:00,2026-12-12,murrelektronik,Murrelektronik,murr,done,25,0,27,2 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,pfisterer,PFISTERER,html,done,22,0,25,11 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,hahn_automobile,Hahn Automobile,hahn,done,9,0,10,
+2026-12-12T18:15:30+00:00,2026-12-12,klingele,Klingele Paper & Packaging,html,done,6,0,6,29 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,harro_hoefliger,Harro Höfliger,harro_next,done,10,0,15,
+2026-12-12T18:15:30+00:00,2026-12-12,socco,SOCCO,html,done,17,0,17,8 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,persona,persona service,persona_sitemap,done,232,0,235,682 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,lidl,Lidl,lidl_sitemap,done,1190,5,1205,414 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,kaufland,Kaufland,kaufland_sitemap,done,307,0,309,310 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,gpm,GPM Personalservice,persy_exchange,done,227,0,227,13 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,liebert,Liebert GmbH,persy_exchange,done,85,0,99,12 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,iits,iits-consulting,personio,done,3,0,3,
+2026-12-12T18:15:30+00:00,2026-12-12,zvw,Zeitungsverlag Waiblingen,html,done,2,2,2,
+2026-12-12T18:15:30+00:00,2026-12-12,rems_murr_jobs,Rems-Murr-JOBS,html,done,732,1,757,8 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,neckarfils_jobs,NeckarFilsJOBS,html,done,373,80,389,teilweise: Waiblingen timeout nach 456 Stellen · 308 schon über andere Jobiqo-Börse · 83 außerhalb 50 km um Waiblingen
+2026-12-12T18:15:30+00:00,2026-12-12,jobs_ludwigsburg,JOBSinLudwigsburg,html,done,12,0,18,693 schon über andere Jobiqo-Börse
+2026-12-12T18:15:30+00:00,2026-12-12,jobs_bb,jobsBB,html,timeout,0,0,0,robots.txt verlangt 10s Wartezeit zwischen Abrufen (jobsbb.de)
